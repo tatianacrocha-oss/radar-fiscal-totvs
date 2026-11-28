@@ -11,7 +11,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:43:29",
+      "coletado_em": "2026-11-28T18:35:07",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "a9b85ebff2d35b2f": {
@@ -27,7 +27,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-27T19:43:29",
+      "coletado_em": "2026-11-28T18:35:07",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "74129502b829908e": {
@@ -45,7 +45,7 @@
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-27T19:43:29",
+      "coletado_em": "2026-11-28T18:35:07",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "e5fc5ae97dc8d1c2": {
@@ -59,7 +59,7 @@
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:43:29",
+      "coletado_em": "2026-11-28T18:35:07",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "08398f1e2c89c97b": {
@@ -206,55 +206,6 @@
       "coletado_em": "2026-11-20T18:55:02",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
-    "b081958b5f7506fe": {
-      "id": "b081958b5f7506fe",
-      "titulo": "Publicado o Perguntas e Respostas da NFS-e",
-      "resumo": "O material foi compilado com base nas dúvidas recebidas de Municípios, contribuintes e empresas de desenvolvimento",
-      "link": "https://www.gov.br/nfse/pt-br/noticias/publicado-o-perguntas-e-respostas-da-nfs-e",
-      "fonte": "NFS-e Nacional (CGNFS-e)",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "16/09/2026",
-      "impacto": "médio",
-      "tags": [
-        "NFSe"
-      ],
-      "coletado_em": "2026-10-29T17:11:22",
-      "primeira_vez_em": "2026-09-17T15:43:04"
-    },
-    "07af53545ad6a955": {
-      "id": "07af53545ad6a955",
-      "titulo": "Nota Técnica 2026.009 v.1.00 - Publicada em 09/09/2026",
-      "resumo": "Divulga correção em regra de validação",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=ADlgg2xjMZI=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "09/09/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-10-29T17:11:29",
-      "primeira_vez_em": "2026-09-17T15:43:10"
-    },
-    "81db86e8434c0e4f": {
-      "id": "81db86e8434c0e4f",
-      "titulo": "Nota Técnica 2026.006 v.1.00 - Publicada em 25/08/2026",
-      "resumo": "Divulga especificação técnica para vinculação entre NF-e e transação financeira sujeita ao split payment",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=k7zG06n5M6I=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "25/08/2026",
-      "impacto": "médio",
-      "tags": [
-        "NFe",
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-10-29T17:11:29",
-      "primeira_vez_em": "2026-09-17T15:43:10"
-    },
     "a271f22fd8b60fbd": {
       "id": "a271f22fd8b60fbd",
       "titulo": "Nota Técnica 2026.002 v.1.00 - Publicada em 10/06/2026",
@@ -268,7 +219,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:34",
+      "coletado_em": "2026-11-28T18:36:14",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "c3ebc4e3910e68c9": {
@@ -284,7 +235,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:34",
+      "coletado_em": "2026-11-28T18:36:14",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "cf3d354183a6412b": {
@@ -300,7 +251,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:34",
+      "coletado_em": "2026-11-28T18:36:14",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "77284a5831435b93": {
@@ -316,7 +267,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:36",
+      "coletado_em": "2026-11-28T18:36:16",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "8edf3d8590ef2ea3": {
@@ -332,7 +283,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:36",
+      "coletado_em": "2026-11-28T18:36:16",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "db0e168e9dc70ff3": {
@@ -364,7 +315,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:38",
+      "coletado_em": "2026-11-28T18:36:17",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "f3fce5f00b2dda14": {
@@ -380,7 +331,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:39",
+      "coletado_em": "2026-11-28T18:36:19",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "6cff987543c8c065": {
@@ -394,7 +345,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:45:41",
+      "coletado_em": "2026-11-28T18:37:19",
       "primeira_vez_em": "2026-09-17T15:43:33"
     },
     "f94584d6e23d07ae": {
@@ -410,7 +361,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:48:16",
+      "coletado_em": "2026-11-28T18:39:59",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "c4bd59e18d311f35": {
@@ -426,7 +377,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-27T19:48:16",
+      "coletado_em": "2026-11-28T18:39:59",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "ce7ddd9753d793fb": {
@@ -442,7 +393,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-27T19:48:18",
+      "coletado_em": "2026-11-28T18:40:01",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "da3b5c5a1cc32cf3": {
@@ -458,7 +409,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-27T19:48:18",
+      "coletado_em": "2026-11-28T18:40:01",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "be8638660c3332cb": {
@@ -472,7 +423,7 @@
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:48:19",
+      "coletado_em": "2026-11-28T18:40:03",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "5794323834606a06": {
@@ -488,7 +439,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-27T19:48:19",
+      "coletado_em": "2026-11-28T18:40:03",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "bc7500769f467d84": {
@@ -504,7 +455,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-27T19:48:19",
+      "coletado_em": "2026-11-28T18:40:03",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "552f0735a0423c26": {
@@ -518,7 +469,7 @@
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:48:21",
+      "coletado_em": "2026-11-28T18:40:04",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     "58e10eba2750e488": {
@@ -534,7 +485,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-27T19:48:22",
+      "coletado_em": "2026-11-28T18:40:06",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     "a4607235adf1b80f": {
@@ -550,7 +501,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-27T19:48:23",
+      "coletado_em": "2026-11-28T18:40:08",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     "b676f2adf3c22d0a": {
@@ -566,7 +517,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-27T19:48:25",
+      "coletado_em": "2026-11-28T18:40:09",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     "5af4c5ee52d4ce9c": {
@@ -580,7 +531,7 @@
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:48:26",
+      "coletado_em": "2026-11-28T18:40:11",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "a454d4d897b3839f": {
@@ -594,7 +545,7 @@
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:48:26",
+      "coletado_em": "2026-11-28T18:40:11",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "23085cc0899edc3f": {
@@ -608,7 +559,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:48:26",
+      "coletado_em": "2026-11-28T18:40:11",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "fd3d7b1235ebc490": {
@@ -624,7 +575,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-11-27T19:48:26",
+      "coletado_em": "2026-11-28T18:40:11",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "98a8cf0b506f52a9": {
@@ -638,7 +589,7 @@
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:48:26",
+      "coletado_em": "2026-11-28T18:40:11",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "7ce12346e4b886ec": {
@@ -652,7 +603,7 @@
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:48:26",
+      "coletado_em": "2026-11-28T18:40:11",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "2d256ec029c6add1": {
@@ -668,7 +619,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-27T19:48:29",
+      "coletado_em": "2026-11-28T18:40:14",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     "e31b387cddf7fd5d": {
@@ -682,7 +633,7 @@
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:48:30",
+      "coletado_em": "2026-11-28T18:40:16",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "c067fe8403247755": {
@@ -698,7 +649,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-27T19:48:30",
+      "coletado_em": "2026-11-28T18:40:16",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "4cb90c79835b4cd1": {
@@ -714,7 +665,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-27T19:48:32",
+      "coletado_em": "2026-11-28T18:40:17",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "485fb61a2a751098": {
@@ -728,7 +679,7 @@
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:48:32",
+      "coletado_em": "2026-11-28T18:40:17",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "0b1cf5b29af11e57": {
@@ -744,7 +695,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-27T19:48:32",
+      "coletado_em": "2026-11-28T18:40:17",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "63dff167c306e0a2": {
@@ -822,7 +773,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:33",
+      "coletado_em": "2026-11-28T18:36:12",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     "4b70d64501a39e0c": {
@@ -838,7 +789,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:33",
+      "coletado_em": "2026-11-28T18:36:12",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     "21a7f1ac3d421137": {
@@ -889,7 +840,7 @@
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-11-27T19:43:44",
+      "coletado_em": "2026-11-28T18:35:23",
       "primeira_vez_em": "2026-10-01T11:05:37"
     },
     "1145066e44f69ff9": {
@@ -926,39 +877,6 @@
       "coletado_em": "2026-11-13T18:17:31",
       "primeira_vez_em": "2026-10-01T15:54:20"
     },
-    "335a609a89ca67bc": {
-      "id": "335a609a89ca67bc",
-      "titulo": "Nota Técnica 2026.007 v.1.10 - Publicada em 01/10/2026",
-      "resumo": "Regras de validação e atualiza regras existentes da NF-e/NFC-e para verificação dos cadastros na Lista Centralizada de Contribuintes da RFB (LCC-RFB) e no Cadastro Centralizado de Contribuintes (CCC).",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=fpJlwzhffcQ=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "01/10/2026",
-      "impacto": "médio",
-      "tags": [
-        "NFe",
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-10-29T17:11:29",
-      "primeira_vez_em": "2026-10-02T11:04:31"
-    },
-    "99f71ca3624af8c6": {
-      "id": "99f71ca3624af8c6",
-      "titulo": "Nota Técnica 2026.008 v.1.00 - Publicada em 01/10/2026",
-      "resumo": "Divulga alteração de leiaute e regras de validação",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=qAoMot6VyiY=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "01/10/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-10-29T17:11:29",
-      "primeira_vez_em": "2026-10-02T11:04:31"
-    },
     "12c3af8f5ccd9f28": {
       "id": "12c3af8f5ccd9f28",
       "titulo": "Nota Técnica 2026.002 v.1.11 - Publicada em 01/10/2026",
@@ -973,25 +891,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:33",
-      "primeira_vez_em": "2026-10-02T11:04:31"
-    },
-    "529e8feb3d37e80e": {
-      "id": "529e8feb3d37e80e",
-      "titulo": "Nota Técnica 2025.002 v.1.52 - Publicada em 01/10/2026",
-      "resumo": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=HXPO8VLbh4o=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "01/10/2026",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "NFe",
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-10-29T17:11:29",
+      "coletado_em": "2026-11-28T18:36:12",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     "6afe4e6cc35198ae": {
@@ -1008,7 +908,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:33",
+      "coletado_em": "2026-11-28T18:36:12",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     "c1366c3e91745dce": {
@@ -1024,7 +924,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:34",
+      "coletado_em": "2026-11-28T18:36:14",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     "a7086811f0b75d7a": {
@@ -1057,7 +957,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-27T19:43:44",
+      "coletado_em": "2026-11-28T18:35:23",
       "primeira_vez_em": "2026-10-04T17:21:33"
     },
     "5f6e7fb8370f435f": {
@@ -1088,7 +988,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-11-27T19:43:44",
+      "coletado_em": "2026-11-28T18:35:23",
       "primeira_vez_em": "2026-10-07T11:05:57"
     },
     "a881467e852d7257": {
@@ -1107,16 +1007,16 @@
     },
     "4d16eb417e6f99c9": {
       "id": "4d16eb417e6f99c9",
-      "titulo": "Notícias Sefaz-CE realiza 1ª simulação estudantil do país sobre gestão fazendária 24/11/2026 – 08h41",
-      "resumo": "Notícias Sefaz-CE realiza 1ª simulação estudantil do país sobre gestão fazendária 24/11/2026 – 08h41",
+      "titulo": "Notícias Investimentos públicos do Ceará superam R$ 6 bilhões, destaca secretário durante Semana Fazendária 27/11/2026 – 17h18",
+      "resumo": "Notícias Investimentos públicos do Ceará superam R$ 6 bilhões, destaca secretário durante Semana Fazendária 27/11/2026 – 17h18",
       "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
       "fonte": "SEFAZ CE",
       "esfera": "estadual",
       "uf": "CE",
-      "data_publicacao": "24/11/2026",
+      "data_publicacao": "27/11/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:45:41",
+      "coletado_em": "2026-11-28T18:37:19",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1f588e686ac5fd39": {
@@ -1130,7 +1030,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:45:41",
+      "coletado_em": "2026-11-28T18:37:19",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "2ff2ed7a2b94c51d": {
@@ -1164,20 +1064,6 @@
       "impacto": "médio",
       "tags": [],
       "coletado_em": "2026-11-01T16:59:22",
-      "primeira_vez_em": "2026-10-09T11:07:36"
-    },
-    "57000d58717ab66b": {
-      "id": "57000d58717ab66b",
-      "titulo": "Publicado há 4 semanas 30 de Setembro de 2026 14:34 Notícias em Destaque Paraná conquista nota máxima da Fitch Ratings pelo terceiro ano consecutivo Compartilhe:",
-      "resumo": "Publicado há 4 semanas 30 de Setembro de 2026 14:34 Notícias em Destaque Paraná conquista nota máxima da Fitch Ratings pelo terceiro ano consecutivo Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Parana-conquista-nota-maxima-da-Fitch-Ratings-pelo-terceiro-ano-consecutivo",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:13:15",
       "primeira_vez_em": "2026-10-09T11:07:36"
     },
     "51cb81327da52f5e": {
@@ -1297,7 +1183,7 @@
       "data_publicacao": "19/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:43:29",
+      "coletado_em": "2026-11-28T18:35:07",
       "primeira_vez_em": "2026-10-19T17:15:00"
     },
     "956f42d9152f269f": {
@@ -1376,20 +1262,6 @@
       "coletado_em": "2026-11-15T17:31:52",
       "primeira_vez_em": "2026-10-23T15:33:27"
     },
-    "c72c36e3114f4440": {
-      "id": "c72c36e3114f4440",
-      "titulo": "PGFN lança edital para negociar dívidas de FGTS e contribuições sociais de até R$ 45 milhões",
-      "resumo": "Débitos rescisórios que antes precisavam ser pagos de forma integral na primeira prestação agora podem ser parcelados em até 12 prestações mensais",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/pgfn-lanca-edital-para-negociar-dividas-de-fgts-e-contribuicoes-sociais-de-ate-r-45-milhoes",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "23/10/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:11:24",
-      "primeira_vez_em": "2026-10-24T14:10:14"
-    },
     "c97b75bb2fc6fa0d": {
       "id": "c97b75bb2fc6fa0d",
       "titulo": "Tributo a Elas grava podcast em homenagem às mulheres",
@@ -1418,36 +1290,6 @@
       "coletado_em": "2026-11-04T18:20:08",
       "primeira_vez_em": "2026-10-26T17:03:20"
     },
-    "d89c481b0b4ffb9e": {
-      "id": "d89c481b0b4ffb9e",
-      "titulo": "Sefaz cria unidade específica para coordenar implementação da Reforma Tributária no Espírito Santo",
-      "resumo": "Sefaz cria unidade específica para coordenar implementação da Reforma Tributária no Espírito Santo",
-      "link": "https://sefaz.es.gov.br/sefaz-cria-unidade-especifica-para-coordenar-implementacao-da-reforma-tributaria-no-espirito-santo",
-      "fonte": "SEFAZ ES",
-      "esfera": "estadual",
-      "uf": "ES",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-10-29T17:12:19",
-      "primeira_vez_em": "2026-10-26T17:04:32"
-    },
-    "347e4b3b1ff09a8c": {
-      "id": "347e4b3b1ff09a8c",
-      "titulo": "Consumidor de Belo Horizonte ganha R$ 50 mil no sorteio número 100 da Nota Fiscal Mineira Centésima extração do programa ocorreu na manhã desta segunda-feira (19/10), na sede da SEF/MG",
-      "resumo": "Consumidor de Belo Horizonte ganha R$ 50 mil no sorteio número 100 da Nota Fiscal Mineira Centésima extração do programa ocorreu na manhã desta segunda-feira (19/10), na sede da SEF/MG",
-      "link": "https://www.fazenda.mg.gov.br/noticias/2026/2026.10.19_NFM_Sorteio_100/",
-      "fonte": "SEFAZ MG",
-      "esfera": "estadual",
-      "uf": "MG",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:12:45",
-      "primeira_vez_em": "2026-10-26T17:05:06"
-    },
     "b476d8fb9b97d3e1": {
       "id": "b476d8fb9b97d3e1",
       "titulo": "Anexo VIII versão 1.02.00 (26/10/2026) - Correlação entre Item de Serv., NBS, cClassTrib e cIndOp (AnexoVII)",
@@ -1462,34 +1304,6 @@
       "coletado_em": "2026-11-20T18:55:02",
       "primeira_vez_em": "2026-10-27T16:06:03"
     },
-    "7e55af4f30df37cd": {
-      "id": "7e55af4f30df37cd",
-      "titulo": "Receita Federal leva à OCDE debate sobre tecnologias de privacidade e inteligência artificial",
-      "resumo": "Evento reuniu administrações tributárias e institutos internacionais e abordou tecnologias de preservação de privacidade e seu uso com IA",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/receita-federal-leva-a-ocde-debate-sobre-tecnologias-de-privacidade-e-inteligencia-artificial",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "26/10/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:11:24",
-      "primeira_vez_em": "2026-10-27T16:06:07"
-    },
-    "26ee46fef36ccb81": {
-      "id": "26ee46fef36ccb81",
-      "titulo": "Espírito Santo e Piauí apresentam os maiores crescimentos das receitas correntes no 4º bimestre de 2026",
-      "resumo": "Na outra ponta, Sergipe e Amazonas apresentam os menores crescimentos das suas receitas correntes no período",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/espirito-santo-e-piaui-apresentam-os-maiores-crescimentos-das-receitas-correntes-no-4o-bimestre-de-2026",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "26/10/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:11:24",
-      "primeira_vez_em": "2026-10-27T16:06:07"
-    },
     "c9d1b0b003f0572b": {
       "id": "c9d1b0b003f0572b",
       "titulo": "Nota Técnica NT2023.002_v1.02 - Publicada em 27/10/2026",
@@ -1503,7 +1317,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:33",
+      "coletado_em": "2026-11-28T18:36:12",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     "2022a6d348e22197": {
@@ -1590,34 +1404,6 @@
       "coletado_em": "2026-11-02T20:34:51",
       "primeira_vez_em": "2026-10-28T16:52:52"
     },
-    "33e7324c97ea3c29": {
-      "id": "33e7324c97ea3c29",
-      "titulo": "Receita Federal destaca Programa Confia em seminário regional sobre conformidade cooperativa na Guatemala",
-      "resumo": "Experiência brasileira em conformidade cooperativa ganha destaque em seminário internacional promovido pelo BID na Guatemala",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/receita-federal-destaca-programa-confia-em-seminario-regional-sobre-conformidade-cooperativa-na-guatemala",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "27/10/2026",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:11:24",
-      "primeira_vez_em": "2026-10-28T16:52:52"
-    },
-    "0c5ec7625449ee6e": {
-      "id": "0c5ec7625449ee6e",
-      "titulo": "Três estados ultrapassam no segundo quadrimestre o limite da despesa com pessoal estabelecido pela LRF",
-      "resumo": "Paraíba, Rio Grande do Norte e Acre foram os entes que excederam os 49% previstos na lei para gastos com pessoal pelo Poder Executivo, aponta o Tesouro Nacional",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/tres-estados-ultrapassam-no-segundo-quadrimestre-o-limite-da-despesa-com-pessoal-estabelecido-pela-lrf",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "27/10/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:11:24",
-      "primeira_vez_em": "2026-10-28T16:52:52"
-    },
     "f1f55e6a5414bb73": {
       "id": "f1f55e6a5414bb73",
       "titulo": "Alteração em datas de implantação de Notas Técnicas:",
@@ -1629,7 +1415,7 @@
       "data_publicacao": "27/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:48:18",
+      "coletado_em": "2026-11-28T18:40:01",
       "primeira_vez_em": "2026-10-28T16:56:05"
     },
     "9b0c0323e366e671": {
@@ -1645,7 +1431,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-27T19:43:44",
+      "coletado_em": "2026-11-28T18:35:23",
       "primeira_vez_em": "2026-10-29T17:11:19"
     },
     "16a47ae948ca95ee": {
@@ -1735,93 +1521,6 @@
       "impacto": "médio",
       "tags": [],
       "coletado_em": "2026-11-02T20:34:55",
-      "primeira_vez_em": "2026-10-29T17:11:27"
-    },
-    "13db745d510e89be": {
-      "id": "13db745d510e89be",
-      "titulo": "Senadores reafirmam resultado das eleições",
-      "resumo": "Senadores reafirmaram o resultado da eleição presidencial de domingo (25) durante a sessão deliberativa desta quarta-feira (28). O líder do governo no Congresso Nacional, senador Randolfe Rodrigues (PT-AP), disse que qualquer sinalização em contrário “não é uma conspiração contra o PT ou contra o presidente Lula, mas é uma conspiração contra o Brasil”. — Este Plenário tem que partir primeiro de um consenso: por mais absurdo que seja questionar isso, este Plenário tem que proclamar em alto e bom som: o presidente eleito da República Federativa do Brasil é Luiz Inácio Lula da Silva — afirmou. O senador Alessandro Vieira (MDB-SE) lembrou que o PL, partido que disputou o segundo turno das eleições contra o PT, já reconheceu o resultado oficial. Alessandro criticou uma carta publicada nas redes sociais pelo senador Flávio Bolsonaro (PL-RJ), em que o candidato derrotado à Presidência da República classifica o resultado das urnas como uma “fraude eleitoral”. — A gente precisa encerrar, de uma vez por todas, as coisas no Brasil, esse circuito ridículo. O partido do candidato a presidente derrotado reconheceu (o resultado das eleições). Os governadores ligados ao candidato derrotado reconheceram. E nós todos somos políticos. Já aqui há uma larga jornada. Isso não faz sentido. Agora, causa um prejuízo imenso para o Brasil esse tipo de situação — afirmou Alessandro. A senadora Eliziane Gama (PSD-MA) disse que o Brasil vive um momento marcante com a reeleição do presidente Lula. Ela lamentou o fato de Flávio Bolsonaro ter ido para os Estados Unidos, o que classificou como uma decisão “inaceitável”. O senador Veneziano Vital do Rêgo (MDB-PB) disse que “os fujões são antipatriotas”. Para o senador Carlos Portinho (PL-RJ), há brasileiros “exilados” no exterior por não acreditarem na Justiça do país. — Assisti atentamente à manifestação de todos anteriormente, inclusive da senadora Teresa Leitão [PT-PE], especialmente quando ela fala que haverá um Brasil para todos. Infelizmente, as palavras não correspondem aos gestos de momento, na medida em que há brasileiros exilados, há brasileiros fora do nosso país, sim, exilados, que não acreditam numa Justiça. Quando a gente fala que a gente tem brasileiros que querem um governo para todos, não é o que parece — afirmou.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/10/28/senadores-reafirmam-resultado-das-eleicoes",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-10-28T22:45:33Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:11:27",
-      "primeira_vez_em": "2026-10-29T17:11:27"
-    },
-    "301072a0cf34bda4": {
-      "id": "301072a0cf34bda4",
-      "titulo": "Senado fará sessão especial em homenagem a atletas brasileiros",
-      "resumo": "Uma sessão especial no Plenário do Senado vai celebrar o Dia do Atleta, comemorado anualmente em 21 de dezembro. Requerimento para a homenagem foi aprovado nesta quarta-feira (28) pelo Plenário. A data da cerimônia será definida pela Secretaria-Geral da Mesa. Solicitada pela senadora Leany Lemos (PSB-DF), a sessão será destinada a homenagear a atuação dos seguintes atletas brasileiros: a medalhista olímpica e senadora licenciada Leila Barros, da qual Leany Lemos é 1ª suplente; o campeão mundial de futebol e senador Romário (sem partido-RJ); a multicampeã e seis vezes a melhor jogadora do mundo de futebol Marta Vieira da Silva; a campeã olímpica de ginástica artística Rebeca Andrade; o ex-número 1 do mundo e tricampeão de Roland Garros Gustavo Kuerten; o campeão olímpico de natação e ex-recordista mundial César Cielo; o multicampeão de basquete masculino Oscar Schmidt, in memorian. No requerimento da sessão (RQS 732/2026), Leany Lemos destaca que o esporte ocupa lugar de destaque na história, na cultura e na identidade nacional. A senadora argumenta que a celebração do Dia do Atleta é uma ocasião oportuna para o reconhecimento da contribuição dos esportistas ao desenvolvimento do esporte nacional. “A data também enseja uma reflexão sobre a importância do esporte como instrumento de inclusão social, promoção da cidadania e formação de novas gerações, bem como sobre a necessidade de preservar e valorizar o legado daqueles que, por suas trajetórias e conquistas, desempenharam papel relevante na história esportiva brasileira”, destaca Leany.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/10/28/senado-fara-sessao-especial-em-homenagem-a-atletas-brasileiros",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-10-28T22:43:19Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:11:27",
-      "primeira_vez_em": "2026-10-29T17:11:27"
-    },
-    "802f6b2198f0fef5": {
-      "id": "802f6b2198f0fef5",
-      "titulo": "Aprovada ampliação do adicional de fronteira para servidores federais",
-      "resumo": "A medida provisória que aumenta o valor da indenização paga a servidores federais em regiões de fronteira e amplia o alcance do benefício para mais carreiras e localidades foi aprovada em Plenário nesta quarta-feira (28). O projeto de lei de conversão derivado da MP 1.375/2026 eleva o valor do chamado adicional de fronteira de R$ 91 para R$ 191 por dia, a partir de 1º de janeiro de 2027, sendo permitidas correções periódicas pelo Executivo. O projeto segue para sanção presidencial. Passam a ter direito à vantagem servidores do INSS, de agências reguladoras, da Suframa, fiscais agropecuários, professores e técnicos de instituições federais de ensino, além de policiais civis e servidores dos antigos territórios federais do Amapá, Roraima e Rondônia. O texto também inclui os municípios da Amazônia Legal entre as localidades estratégicas elegíveis à indenização. Dessa forma, estende o pagamento mesmo para cidades fora da faixa de fronteira, desde que enfrentem dificuldades de fixação de pessoal e atuem no combate a crimes transfronteiriços. A definição dos locais beneficiados caberá ao Ministério da Gestão e da Inovação em Serviços Públicos. Uma vez reconhecida a localidade, o pagamento será concedido a todos os servidores das carreiras listadas que trabalhem no local, sem necessidade de comprovação individual de atuação direta em campo. Na exposição de motivos da medida provisória, o Executivo afirma que a norma busca garantir a segurança jurídica e assegurar aos órgãos “o estímulo à fixação de efetivo e a continuidade do desempenho dessas atividades por esses servidores”. O texto recebeu relatório favorável do senador Eduardo Gomes (PL-TO). Ele defendeu a ampliação da indenização para carreiras submetidas a condições semelhantes e a inclusão da Amazônia Legal entre as localidades alcançadas. O relator argumentou que os desafios da presença do Estado nessas regiões, a dificuldade de manter servidores e a exposição a crimes transfronteiriços não se restringem à faixa de fronteira. Segurança e infraestrutura Na discussão da matéria, senadores defenderam a ampliação do benefício e ressaltaram as dificuldades e peculiaridades da atuação em áreas de fronteira. Chico Rodrigues (PSB-RR) lembrou a falta de infraestrutura e condições “potencialmente insalubres” que tornam menos atrativa a presença de profissionais essenciais em localidades estratégicas. Para Eduardo Braga (MDB-AM), o eleitor manifestou sua preocupação com a segurança pública, mas a falta de policiais em áreas de fronteira dificulta o combate ao tráfico de drogas e armas. Alessandro Vieira (MDB-SE) louvou o mérito da medida provisória, mas ressalvou que a inclusão de “jabutis” no texto e a falta de estudo de impacto orçamentário poderão levar a questionamentos sobre a constitucionalidade da norma. Plínio Valério (PSDB-AM) e senadora Teresa Leitão (PT-PE) criticaram a falta de celeridade da Câmara dos Deputados na análise das medidas provisórias. Sérgio Petecão (PSD-AC) chamou a atenção para a importância do adicional como incentivo à presença de policiais federais em seu estado. Jayme Campos (União-MT) cobrou condições dignas de trabalho para quem defende a sociedade. Roberta Acioly (Republicanos-RR) classificou a norma como reconhecimento de uma longa luta pela valorização dos servidores na Amazônia. Omar Aziz (PSD-AM) disse que é preciso fazer justiça a quem se arrisca diariamente para a proteção das fronteiras. Depois da aprovação, Eduardo Gomes saudou o que classificou como valorização da carreira pública. — Na nossa coincidência feliz de votar esta matéria no Dia do Servidor Público [comemorado em 28 de outubro], há que falar do que esta Casa tem se debruçado nos últimos anos para garantir um tratamento adequado à carreira pública. O presidente do Senado, Davi Alcolumbre, sublinhou a importância da proposta para os servidores do Amapá. — É uma pauta de valorização do serviço público e de reconhecimento do papel estratégico da presença dos servidores nos rincões do Brasil. Outras mudanças O texto traz ainda um conjunto relevante de regras voltadas aos antigos territórios. Ele enquadra técnicos em educação na carreira federal correspondente, amplia o reingresso de pessoas com vínculo comprovado com a administração e convalida reajustes e vantagens já concedidos a aposentados, pensionistas e servidores ativos dos quadros em extinção, garantindo que não haverá devolução de valores anteriores. Servidores dessas regiões que aderiram a programas de desligamento voluntário também ganham o direito de integrar o quadro em extinção da União. Entre as demais alterações, a proposta autoriza o uso de recursos do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização (Fundaf) para custear despesas de saúde e ressarcimentos para servidores e dependentes da Receita Federal. O texto também altera a gestão de cargos do Executivo para engenheiros, arquitetos, economistas, estatísticos e geólogos, passa a exigir nível superior para o cargo de técnico do Banco Central e transforma 254 cargos vagos do Ministério da Fazenda em 50 cargos de inspetor na CVM, sem aumento de despesas.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/10/28/aprovada-ampliacao-do-adicional-de-fronteira-para-servidores-federais",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-10-28T22:28:26Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:11:27",
-      "primeira_vez_em": "2026-10-29T17:11:27"
-    },
-    "6b7dbf5f1a0507e1": {
-      "id": "6b7dbf5f1a0507e1",
-      "titulo": "Paim celebra vitória de Lula e homenageia eleitores",
-      "resumo": "O senador Paulo Paim (PT-RS) celebrou a reeleição do presidente Luiz Inácio Lula da Silva e exaltou a participação popular durante o processo eleitoral. Em pronunciamento no Plenário nesta quarta-feira (28), o senador disse que o resultado das urnas representa a escolha da população pela democracia. — O povo fez a sua escolha: escolheu a democracia. E a democracia é isto: o direito de votar, de escolher, de divergir, de participar e de seguir lutando por um Brasil melhor — disse. Paim homenageou idosos e pessoas com deficiência que enfrentaram dificuldades para votar, além de destacar a participação de jovens, mulheres, trabalhadores e movimentos populares. O senador também agradeceu às lideranças políticas e sociais que participaram da campanha e ressaltou a importância do envolvimento da população no processo eleitoral. Ao tratar dos desafios do próximo governo, Paim defendeu o combate à fome e à pobreza, a proteção das pessoas em situação de vulnerabilidade, a valorização dos idosos, a ampliação de oportunidades para os jovens e o enfrentamento ao racismo e a outras formas de discriminação. Ele também destacou a necessidade de diálogo, respeito às instituições e participação popular. O parlamentar defendeu ainda o avanço de propostas voltadas à segurança pública e à gratuidade do transporte coletivo aos sábados e feriados. Para Paim, a vitória eleitoral marca o início de uma nova etapa de trabalho e compromisso com a população. — Vi a emoção nos olhos das pessoas e a alegria dos que estavam ali com suas famílias. Vi trabalhadores, aposentados, jovens e mulheres celebrando o direito de participar. Vi gente que não desistiu de acreditar na força do povo e na força do voto. Que a democracia seja o nosso caminho e a solidariedade a nossa prática! Os próximos quatro anos serão de muito trabalho, justiça social e conquistas — afirmou. Vitória Clementino, sob supervisão de Dante Accioly",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/10/28/paim-celebra-vitoria-de-lula-e-homenageia-eleitores",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-10-28T21:29:15Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:11:27",
-      "primeira_vez_em": "2026-10-29T17:11:27"
-    },
-    "d10524f0635d54f3": {
-      "id": "d10524f0635d54f3",
-      "titulo": "Pacote de apoio a agricultura, transporte e aviação vai à sanção",
-      "resumo": "O Senado aprovou nesta quarta-feira (28), em regime de urgência, um pacote de medidas financeiras para incentivar a agricultura, o transporte e a aviação. A proposta beneficia produtores de cana-de-açúcar da Região Nordeste atingidos pelo tarifaço americano ou por eventos climáticos extremos. Também prevê financiamento para renovação de frota de transporte, crédito para tecnologia no campo, seguro de crédito para aviação civil e capital de giro para infraestrutura. Relatado em Plenário pelo senador Fernando Dueire (PSD-PE), o projeto de lei (PL) 5.649/2026 será encaminhado à sanção presidencial. O texto do deputado Augusto Coutinho (Republicanos-PE) visa preservar dispositivos previstos na Medida Provisória (MP) 1.374/2026 – cujo prazo de vigência venceu nesta quarta (28). Subvenção O apoio financeiro poderá ser concedido por meio de pagamento de subvenção econômica, no valor de R$ 12 por tonelada de cana-de-açúcar produzida e comprovadamente entregue a usinas, destilarias ou cooperativas localizadas na Região Nordeste durante a safra 2025/2026, mediante comprovação por nota fiscal eletrônica. O apoio será concedido aos produtores diretamente ou por intermédio de suas cooperativas ou associações, em função da quantidade de cana-de-açúcar comercializada. O benefício contempla produtores - pessoas físicas ou jurídicas - que forneçam cana-de-açúcar a usinas, destilarias ou cooperativas localizadas na região, devidamente cadastrados perante os órgãos competentes. O projeto destina até R$ 14,5 bilhões para empréstimos voltados à compra de caminhões, ônibus, micro-ônibus e furgões (novos ou seminovos). Os beneficiários incluem caminhoneiros autônomos, MEIs e empresas do setor de transportes. Nesse ponto, o PL 5.649/2026 incorpora dispositivo da MP 1.353/2026, que perdeu eficácia em 27 de agosto. O texto permite ainda usar até R$ 10 bilhões do superávit do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) para financiar equipamentos e tecnologias inovadoras na produção agrícola. A proposta inclui operações do setor aéreo (como financiamento de combustível e insumos) nas regras do Seguro de Crédito à Exportação via Fundo de Garantia à Exportação (FGE). Por fim, o projeto permite o financiamento de capital de giro associado a investimentos em obras e projetos de infraestrutura. Discussão Fernando Dueire deu parecer contrário a destaque do senador Carlos Portinho (PL-RJ), que incluía regiões produtoras do Norte e Noroeste fluminenses produtoras de cana-de-açúcar e café no escopo do projeto, aprovado na Câmara dos Deputados na terça-feira (27). O relator ponderou que a emenda de mérito obrigaria o retorno da matéria à Câmara dos Deputados, e defendeu a inclusão das demais regiões produtoras por meio de outros projetos. A posição de Dueire foi acatada pelo autor do destaque. O presidente do Senado, Davi Alcolumbre, disse que a emenda defendida por Portinho deverá ser debatida posteriormente pelas lideranças partidárias. Ao ler seu relatório em Plenário, Fernando Dueire destacou que o projeto autoriza a concessão de subvenção econômica aos produtores independentes de cana-de-açúcar do Nordeste afetados por tarifas impostas pelos Estados Unidos ou por eventos climáticos extremos, visando preservar a renda, a produção e os empregos do setor sucroenergético. Com relação à adequação orçamentária e financeira, Fernando Dueire ressaltou que a lei autoriza programas que já vêm sendo executados pelo Poder Executivo. Redução de custos Líder do governo, a senadora Teresa Leitão (PT-PE) defendeu a aprovação do projeto. — Os recursos destinados à renovação da frota já foram integralmente consumidos, distribuídos em mais de 19 mil contratos e 1.966 municípios de todas as regiões do país. Foram R$ 19 bilhões para empresas do transporte e quase R$ 1 bilhão a transportadores autônomos, permitindo troca de veículos antigos por frota mais segura e menos poluente, reduzindo custos logísticos e impulsionando a indústria nacional – afirmou. O senador Veneziano Vital do Rêgo (MDB-PB), por sua vez, destacou que uma parte da economia da Paraíba depende do setor sucroalcooleiro. — As consequências e as repercussões são as mais variadas. A principal é a manutenção de milhares de empregos, de que o setor precisa – disse. Já a senadora Eliziane Gama (PSD-MA) disse que o projeto de lei demonstra a responsabilidade do governo para com os produtores agrícolas.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/10/28/pacote-de-apoio-a-agricultura-transporte-e-aviacao-vai-a-sancao-presidencial",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-10-28T21:22:48Z",
-      "impacto": "médio",
-      "tags": [
-        "NFe",
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-10-29T17:11:27",
-      "primeira_vez_em": "2026-10-29T17:11:27"
-    },
-    "70b371dcc7b74387": {
-      "id": "70b371dcc7b74387",
-      "titulo": "Senado analisa proibição a cursos à distância em saúde e educação física",
-      "resumo": "Começou a tramitar no Senado um projeto de lei que proíbe a oferta de educação à distância (EaD) para cursos de graduação nas áreas da saúde e de educação física. O projeto (PL 5.628/2026) inclui a proibição na Lei de Diretrizes e Bases da Educação Nacional (LDB). A medida reforça restrições que já tinham sido estabelecidas em normas do governo — tais normas impedem o EaD para cursos como medicina, enfermagem, odontologia e psicologia, entre outros. Outra novidade do PL 5.628/2026, em relação a essas normas, é a citação explícita de cursos de graduação em educação física entre os que não podem ser ensinados à distância. Histórico A proposta foi apresentada há dez anos na Câmara por Rodrigo Pacheco (MG), quando ele ainda exercia o mandato de deputado federal. Posteriormente, Pacheco se tornou senador e, em setembro deste ano, ele deixou o Senado para assumir o cargo de ministro do Tribunal de Contas da União (TCU). Na Câmara, o projeto tramitou com outro código: PL 5.414/2016. O texto original só tratava dos cursos da área da saúde — os de educação física foram incluídos depois pelos deputados federais. No mês passado, a matéria foi finalmente aprovada pela Câmara. O deputado federal Orlando Silva (PCdoB-SP), relator da proposta, declarou que os cursos de saúde \"exigem o desenvolvimento de habilidades ligadas ao contato direto com o paciente, materiais biológicos ou o ambiente clínico\". \"O modelo EaD, mesmo que preveja momentos práticos, pode se mostrar deficiente em proporcionar experiência supervisionada indispensável para a segurança do paciente e a qualidade dos serviços prestados pelos profissionais de saúde\", argumentou Orlando. O texto não especifica quais cursos integram a área da saúde nem distingue bacharelados de licenciaturas em educação física. O texto ainda será distribuído às comissões temáticas do Senado. O que já está em vigor As restrições aos cursos à distância não são novas. O Decreto 12.456/2025 determina que os cursos de direito, medicina, enfermagem, odontologia e psicologia devem ser oferecidos exclusivamente na modalidade presencial. Essa norma também proíbe a oferta de graduações à distância na área da saúde e de cursos de licenciatura. A Portaria 921/2025, do Ministério da Educação, por sua vez, estabelece regras de transição para instituições que ofereciam cursos de enfermagem a distância, agora em processo de extinção. A portaria permite que essas instituições solicitem autorização para oferecer os cursos na modalidade presencial.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/10/28/senado-analisa-proibicao-a-cursos-a-distancia-em-saude-e-educacao-fisica",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-10-28T21:22:13Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-10-29T17:11:27",
       "primeira_vez_em": "2026-10-29T17:11:27"
     },
     "db89d4c0c4282287": {
@@ -2017,7 +1716,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:33",
+      "coletado_em": "2026-11-28T18:36:12",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "f613b9d7c5d7894f": {
@@ -2034,7 +1733,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:33",
+      "coletado_em": "2026-11-28T18:36:12",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "c331ed445295693a": {
@@ -2051,7 +1750,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:33",
+      "coletado_em": "2026-11-28T18:36:12",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "017acb4bb587164e": {
@@ -2069,7 +1768,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-11-27T19:44:33",
+      "coletado_em": "2026-11-28T18:36:12",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "a06b2f52b19faa20": {
@@ -2087,7 +1786,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:33",
+      "coletado_em": "2026-11-28T18:36:12",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "e34bd541cdfcab47": {
@@ -2103,7 +1802,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:34",
+      "coletado_em": "2026-11-28T18:36:14",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     "ddaabbaff7082b26": {
@@ -2119,7 +1818,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-27T19:44:36",
+      "coletado_em": "2026-11-28T18:36:16",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     "349221150d5a7d10": {
@@ -2224,7 +1923,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-27T19:48:18",
+      "coletado_em": "2026-11-28T18:40:01",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     "d2e13a6d9d9cb7d7": {
@@ -2431,7 +2130,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-27T19:48:36",
+      "coletado_em": "2026-11-28T18:40:22",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     "7268b4a834ca5548": {
@@ -3182,7 +2881,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-27T19:43:29",
+      "coletado_em": "2026-11-28T18:35:07",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     "4379728a759f423b": {
@@ -3734,7 +3433,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-27T19:43:44",
+      "coletado_em": "2026-11-28T18:35:23",
       "primeira_vez_em": "2026-11-12T18:38:39"
     },
     "393f750456ef74db": {
@@ -3962,7 +3661,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-27T19:43:29",
+      "coletado_em": "2026-11-28T18:35:07",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     "c37f1dad29849ecc": {
@@ -4161,7 +3860,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:46:23",
+      "coletado_em": "2026-11-28T18:38:04",
       "primeira_vez_em": "2026-11-13T18:19:35"
     },
     "639ff5b1820f25f7": {
@@ -5318,7 +5017,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-23T22:22:20",
+      "coletado_em": "2026-11-28T18:38:50",
       "primeira_vez_em": "2026-11-18T19:14:17"
     },
     "0fb08ed2d2a84256": {
@@ -5332,7 +5031,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-23T22:22:20",
+      "coletado_em": "2026-11-28T18:38:50",
       "primeira_vez_em": "2026-11-18T19:14:17"
     },
     "43262fa7ed5aa000": {
@@ -5346,7 +5045,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-23T22:22:20",
+      "coletado_em": "2026-11-28T18:38:50",
       "primeira_vez_em": "2026-11-18T19:14:17"
     },
     "a9facf6f597fffd6": {
@@ -5377,7 +5076,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-11-27T19:43:44",
+      "coletado_em": "2026-11-28T18:35:23",
       "primeira_vez_em": "2026-11-19T19:15:48"
     },
     "0cef82ae198a8bab": {
@@ -5605,7 +5304,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-23T22:22:20",
+      "coletado_em": "2026-11-28T18:38:50",
       "primeira_vez_em": "2026-11-19T19:18:53"
     },
     "031f2505da1b271e": {
@@ -5636,7 +5335,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-11-27T19:43:44",
+      "coletado_em": "2026-11-28T18:35:23",
       "primeira_vez_em": "2026-11-20T18:55:00"
     },
     "2de9707b1aadc402": {
@@ -5809,7 +5508,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-23T22:22:20",
+      "coletado_em": "2026-11-28T18:38:50",
       "primeira_vez_em": "2026-11-20T18:57:49"
     },
     "62254b6b272cc2aa": {
@@ -6476,7 +6175,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:45:59",
+      "coletado_em": "2026-11-28T18:37:37",
       "primeira_vez_em": "2026-11-25T20:20:28"
     },
     "2f634879d7b9adea": {
@@ -6507,7 +6206,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:46:23",
+      "coletado_em": "2026-11-28T18:38:04",
       "primeira_vez_em": "2026-11-25T20:20:59"
     },
     "3fedcab98ee08e2d": {
@@ -6707,7 +6406,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:45:59",
+      "coletado_em": "2026-11-28T18:37:37",
       "primeira_vez_em": "2026-11-26T19:57:42"
     },
     "cfca7871a6606ff4": {
@@ -6724,7 +6423,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-11-27T19:43:44",
+      "coletado_em": "2026-11-28T18:35:23",
       "primeira_vez_em": "2026-11-27T19:43:44"
     },
     "b5caaf9658b67379": {
@@ -6741,13 +6440,13 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-11-27T19:43:44",
+      "coletado_em": "2026-11-28T18:35:23",
       "primeira_vez_em": "2026-11-27T19:43:44"
     },
     "8ff60cc15fff1f4e": {
       "id": "8ff60cc15fff1f4e",
       "titulo": "Pesquisa do Senado sobre violência contra a mulher ganha prêmio de design",
-      "resumo": "A 11ª edição da Pesquisa Nacional de Violência contra a Mulher, realizada pelo Instituto DataSenado e pelo Observatório da Mulher contra a Violência (também vinculado ao Senado), foi premiada pelo Design for a Better World Award na categoria design gráfico. A premiação, que aconteceu na quinta-feira (26), em Curitiba, avaliou a identidade visual e a forma como as informações aparecem na pesquisa. Dados estatísticos, por exemplo, são apresentados com recursos gráficos e visuais que têm o objetivo de facilitar sua compreensão. O projeto do design da pesquisa foi desenvolvido pela Casa Grida, que foi contratada pelo Instituto Natura — o qual, por sua vez, tem um acordo de cooperação com o Observatório da Mulher contra a Violência. De acordo com o Centro Brasil Design, que promove o Design for a Better World Award, \"o projeto editorial da 11ª Pesquisa Nacional de Violência contra a Mulher (...) apresenta os resultados da edição em uma linguagem clara e acessível. Cores marcantes, formas geométricas e elementos simbólicos compõem uma identidade que combina sensibilidade e rigor\". A entidade também destaca que \"gráficos, indicadores e hierarquias visuais conduzem a leitura e ajudam a compreender dados sobre agressões, redes de apoio e barreiras à denúncia\". Transformação A coordenadora do da Mulher contra a Violência, Maria Teresa Firmino Prado Mauro, representou o Senado na cerimônia. Ela recebeu o prêmio, que é chamado de Troféu Curupira. Para Maria Teresa, que participou da concepção da iniciativa e da coordenação de suas etapas de implementação, esse reconhecimento \"resulta de um trabalho coletivo e da convicção de que a informação pode transformar realidades\". A gerente de Políticas Públicas do Instituto Natura, Beatriz Accioly Lins, ressaltou a importância de \"traduzir\" dados complexos em informações claras e acessíveis. — Quando os dados são inteligíveis, mais pessoas conseguem compreender o que eles revelam e usar esse conhecimento no debate público e na formulação de políticas — afirmou Beatriz. A pesquisa Criada em 2005, a Pesquisa Nacional de Violência contra a Mulher é uma das principais referências estatísticas sobre o tema no país. Ao longo de duas décadas, esse levantamento realizou mais de 56 mil entrevistas, tratando de temas como as diferentes formas de agressão e os obstáculos enfrentados pelas vítimas na busca por ajuda e acesso a uma rede de proteção. A 11ª edição, realizada no ano passado, ouviu 21.641 mulheres em todos os 26 estados do país e no Distrito Federal. Os indicadores produzidos com a pesquisa podem ser utilizados no trabalho legislativo, na formulação de políticas de governo e nos debates promovidos pela sociedade civil. Esses dados também alimentam o Mapa Nacional da Violência de Gênero, plataforma desenvolvida pelo Observatório da Mulher contra a Violência em parceria com o Instituto Natura e a organização Gênero e Número.",
+      "resumo": "A 11ª edição da Pesquisa Nacional de Violência contra a Mulher, realizada pelo Instituto DataSenado e pelo Observatório da Mulher contra a Violência (também vinculado ao Senado), foi premiada pelo Design for a Better World Award na categoria design gráfico. A premiação, que aconteceu na quinta-feira (26), em Curitiba, reconhece projetos que utilizam o design para promover transformações sociais. Foram consideradas a identidade visual e a forma como as informações aparecem na pesquisa. Dados estatísticos, por exemplo, são apresentados com recursos visuais que têm o objetivo de facilitar a sua compreensão. O projeto do design gráfico da pesquisa foi desenvolvido pela Casa Grida, que foi contratada pelo Instituto Natura — o qual, por sua vez, tem um acordo de cooperação com o Observatório da Mulher contra a Violência. De acordo com o Centro Brasil Design, que promove o Design for a Better World Award, \"o projeto editorial da 11ª Pesquisa Nacional de Violência contra a Mulher (...) apresenta os resultados da edição em uma linguagem clara e acessível. Cores marcantes, formas geométricas e elementos simbólicos compõem uma identidade que combina sensibilidade e rigor\". A entidade também destaca que \"gráficos, indicadores e hierarquias visuais conduzem a leitura e ajudam a compreender dados sobre agressões, redes de apoio e barreiras à denúncia\". Transformação A coordenadora do Observatório da Mulher contra a Violência, Maria Teresa Firmino Prado Mauro, representou o Senado na cerimônia — foi ela quem recebeu o prêmio, que é chamado de Troféu Curupira. Para Maria Teresa, que participou da concepção da iniciativa e da coordenação de suas etapas de implementação, esse reconhecimento \"resulta de um trabalho coletivo e da convicção de que a informação pode transformar realidades\". A gerente de Políticas Públicas do Instituto Natura, Beatriz Accioly Lins, ressaltou a importância de transformar dados complexos em informações claras e acessíveis. — Quando os dados são inteligíveis, mais pessoas conseguem compreender o que eles revelam e usar esse conhecimento no debate público e na formulação de políticas — afirmou Beatriz. A pesquisa Criada em 2005, a Pesquisa Nacional de Violência contra a Mulher é uma das principais referências estatísticas sobre o tema no país. Ao longo de duas décadas, esse levantamento realizou mais de 56 mil entrevistas, tratando de temas como as diferentes formas de agressão, os obstáculos enfrentados pelas vítimas na busca por ajuda e o acesso a uma rede de proteção. A 11ª edição, realizada no ano passado, ouviu 21.641 mulheres em todos os 26 estados do país e no Distrito Federal. Os indicadores produzidos com a pesquisa podem ser utilizados no trabalho legislativo, na formulação de políticas de governo e nos debates promovidos pela sociedade civil. Esses dados também alimentam o Mapa Nacional da Violência de Gênero, plataforma desenvolvida pelo Observatório da Mulher contra a Violência em parceria com o Instituto Natura e a organização Gênero e Número.",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/11/27/pesquisa-do-senado-sobre-violencia-contra-a-mulher-ganha-premio-de-design",
       "fonte": "Senado Federal",
       "esfera": "federal",
@@ -6755,7 +6454,7 @@
       "data_publicacao": "2026-11-27T19:36:11Z",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-11-27T19:44:31",
+      "coletado_em": "2026-11-28T18:36:10",
       "primeira_vez_em": "2026-11-27T19:44:31"
     },
     "531efc6beff775b9": {
@@ -6769,7 +6468,7 @@
       "data_publicacao": "2026-11-27T18:06:03Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:44:31",
+      "coletado_em": "2026-11-28T18:36:10",
       "primeira_vez_em": "2026-11-27T19:44:31"
     },
     "0e39df09a532eeb5": {
@@ -6783,7 +6482,7 @@
       "data_publicacao": "2026-11-27T16:53:50Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:44:31",
+      "coletado_em": "2026-11-28T18:36:10",
       "primeira_vez_em": "2026-11-27T19:44:31"
     },
     "93c0d8c460f1e58b": {
@@ -6799,7 +6498,7 @@
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-11-27T19:44:31",
+      "coletado_em": "2026-11-28T18:36:10",
       "primeira_vez_em": "2026-11-27T19:44:31"
     },
     "1d0f2024353fbe57": {
@@ -6827,7 +6526,7 @@
       "data_publicacao": "Fri, 27 Nov 2026 18:04:55 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:44:45",
+      "coletado_em": "2026-11-28T18:36:28",
       "primeira_vez_em": "2026-11-27T19:44:45"
     },
     "d6e9e10b5ca5ada8": {
@@ -6841,7 +6540,7 @@
       "data_publicacao": "Fri, 27 Nov 2026 17:36:13 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:44:45",
+      "coletado_em": "2026-11-28T18:36:28",
       "primeira_vez_em": "2026-11-27T19:44:45"
     },
     "5b716f7556780eca": {
@@ -6860,7 +6559,7 @@
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-11-27T19:44:45",
+      "coletado_em": "2026-11-28T18:36:28",
       "primeira_vez_em": "2026-11-27T19:44:45"
     },
     "a1ecdf0945a610ff": {
@@ -6876,7 +6575,7 @@
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-11-27T19:44:45",
+      "coletado_em": "2026-11-28T18:36:28",
       "primeira_vez_em": "2026-11-27T19:44:45"
     },
     "5cb805b080d2f868": {
@@ -6890,7 +6589,7 @@
       "data_publicacao": "Fri, 27 Nov 2026 15:00:54 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:44:45",
+      "coletado_em": "2026-11-28T18:36:28",
       "primeira_vez_em": "2026-11-27T19:44:45"
     },
     "09e43627beb9d887": {
@@ -6920,8 +6619,120 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-27T19:45:59",
+      "coletado_em": "2026-11-28T18:37:37",
       "primeira_vez_em": "2026-11-27T19:45:59"
+    },
+    "383686a39ac760ec": {
+      "id": "383686a39ac760ec",
+      "titulo": "Mulheres cientistas recebem homenagem no Senado e pedem apoio à pesquisa",
+      "resumo": "O Senado homenageou as mulheres cientistas brasileiras, na tarde desta sexta-feira (27), em uma sessão especial que reconheceu a contribuição delas para a produção de conhecimento, a inovação e o desenvolvimento do país. A sessão foi pedida e presidida pela senadora Leany Lemos (PSB-DF). Ela lembrou que as mulheres só conquistaram o direito de entrar no ensino superior no Brasil em 1879. Segundo a senadora, desde então elas continuam a enfrentar dificuldades no exercício da cidadania e na produção de conhecimento. — Apesar da enorme contribuição da comunidade de mulheres para o avanço da ciência em nosso país, nós ainda conhecemos pouco e celebramos pouco suas conquistas e suas contribuições — afirmou a senadora. Para Leany Lemos, divulgar conquistas e histórias de mulheres cientistas pode inspirar meninas e jovens mulheres a seguir o caminho da inovação e do conhecimento. A senadora também disse que a sessão especial ajuda a refletir sobre como a ciência pode melhorar as condições de vida e contribuir para a construção de sociedades mais justas e inclusivas. Para o senador Izalci Lucas (PL-DF), as mulheres cientistas merecem toda a homenagem e todo o respeito. Ele citou Jaqueline Góes de Jesus, que coordenou o sequenciamento genético do novo coronavírus no Brasil, e Bertha Lutz, especialista em zoologia e pioneira na catalogação de anfíbios. Segundo o senador, é preciso aproximar a ciência da população e ampliar a presença feminina na produção científica. — Quando investimos em pesquisa científica, estamos investindo em melhores tratamentos para as doenças, em novas oportunidades de emprego e renda e, principalmente, em qualidade de vida para a população brasileira — declarou Izalci. Espaços de poder Na visão da ministra da Ciência, Tecnologia e Inovação, Luciana Santos, reconhecer as mulheres que fazem ciência é reconhecer a capacidade, a inteligência, a dedicação e a competência de milhares de brasileiras que ajudam a transformar o país todos os dias. Ela disse que as mulheres têm lutado, ao longo dos anos, para ocupar espaços de poder e de liderança, e elogiou a homenagem do Senado. — Como primeira mulher ministra da Ciência, fico muito feliz de ver este reconhecimento. Garantir a presença feminina na ciência não é apenas uma questão de igualdade, é uma condição para que o Brasil aproveite plenamente seu potencial e construa um futuro mais soberano e mais inclusivo — registrou a ministra. Meninas e jovens A professora Claudia Bauzer Medeiros, doutora em ciência da computação, agradeceu a homenagem. Ela afirmou que existe “beleza e alegria” em fazer ciência para ajudar no desenvolvimento do país e que a ciência se faz com sacrifício, trabalho e colaboração. A professora disse esperar que meninas e jovens mulheres se interessem pela produção científica e pela inovação. A professora Mariângela Hungria, doutora em agronomia e pesquisadora da Empresa Brasileira de Pesquisa Agropecuária (Embrapa), disse que um dos aspectos mais importantes de uma homenagem como essa é inspirar as novas gerações de meninas que gostam de ciência. — Que as meninas de hoje possam chegar muito mais longe do que nós chegamos! E que, para elas, ser mulher nunca seja uma barreira para a realização de um sonho — desejou a pesquisadora. Homenageadas Leany Lemos homenageou 18 mulheres cientistas como símbolos da produção científica nacional e como inspiração para as novas gerações. A pesquisadora Keti Tenenblat, doutora em matemática e referência internacional em geometria, estava presente e recebeu um diploma comemorativo em nome de todas as homenageadas. As homenageadas foram: Bianca Zadrozny, doutora em ciência da computação e pesquisadora da IBM, com trabalhos em inteligência artificial aplicada ao clima; Carolina Horta Andrade, pesquisadora do uso de inteligência artificial na descoberta de medicamentos; Celina Maria Turchi Martelli, epidemiologista da Fundação Oswaldo Cruz (Fiocruz) em Pernambuco, que liderou os estudos que associaram o vírus zika à microcefalia; Clarisse Sieckenius de Souza, professora emérita da Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), criadora da engenharia semiótica e pioneira nos estudos de interação humano-computador; Claudia Bauzer Medeiros, cientista da computação, professora da Universidade Estadual de Campinas (Unicamp) e referência internacional em bancos de dados científicos; Débora Peres Menezes, professora de física da Universidade Federal de Santa Catarina (UFSC); Ester Cerdeira Sabino, imunologista da Universidade de São Paulo (USP), que liderou com Jaqueline Goes de Jesus o primeiro sequenciamento do Sars-CoV-2 no país; Helena Nader, biomédica, doutora em ciências biológicas e primeira mulher a presidir a Academia Brasileira de Ciências; Jaqueline Goes de Jesus, biomédica, doutora em patologia humana, que coordenou o sequenciamento do genoma do novo coronavírus no Brasil; Keti Tenenblat, matemática, referência internacional em geometria e ex-presidente da Sociedade Brasileira de Matemática; Lygia da Veiga Pereira, geneticista da USP, pioneira nas pesquisas com células-tronco embrionárias humanas no Brasil; Márcia Cristina Bernardes Barbosa, professora de física da Universidade Federal do Rio Grande do Sul (UFRGS); Marcia de Almeida Ferraz, veterinária, especialista em biologia celular e reprodução assistida; Mariangela Hungria, pesquisadora da Empresa Brasileira de Pesquisa Agropecuária (Embrapa), referência mundial em microbiologia agrícola e vencedora do World Food Prize de 2025; Mayana Zatz, geneticista da USP, laureada com o Prêmio México de Ciência e Tecnologia e com o Prêmio L'Oréal-Unesco Para Mulheres na Ciência; Niède Guidon (in memoriam), arqueóloga, doutora em pré-história e pioneira na pesquisa arqueológica na Serra da Capivara, no Piauí; Roseli de Deus Lopes, professora da Escola Politécnica da USP; Sonia Guimarães, física, especialista em semicondutores e primeira professora negra do Instituto Tecnológico de Aeronáutica (ITA). Por videoconferência, Mayana Zatz e Sônia Guimarães agradeceram a homenagem e cobraram mais apoio do poder público à ciência, além do reajuste das bolsas de pesquisa. — Oportunidade e incentivo são muito importantes. Fico muito agradecida por essa homenagem — disse Sônia Guimarães. Datas A sessão especial fez referência a duas datas: o Dia Nacional da Ciência e Tecnologia, celebrado em 16 de outubro, e o Dia Mundial da Ciência pela Paz e pelo Desenvolvimento, comemorado em 10 de novembro.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/27/mulheres-cientistas-recebem-homenagem-no-senado-e-pedem-apoio-a-pesquisa",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-11-27T20:13:18Z",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-11-28T18:36:10",
+      "primeira_vez_em": "2026-11-28T18:36:10"
+    },
+    "2c574aa678d08db6": {
+      "id": "2c574aa678d08db6",
+      "titulo": "Estatuto dos Cães e Gatos no Plenário",
+      "resumo": "Estatuto dos Cães e Gatos no Plenário",
+      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/11/estatuto-dos-caes-e-gatos-no-plenario",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-11-27T19:45:17Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-11-28T18:36:10",
+      "primeira_vez_em": "2026-11-28T18:36:10"
+    },
+    "391be4878f0cc2a5": {
+      "id": "391be4878f0cc2a5",
+      "titulo": "Muito além do desconto: 7 empresas que transformaram a Black Friday em fenômeno de vendas",
+      "resumo": "De marcas que desafiam a lógica do consumo tradicional a gigantes da tecnologia e do varejo brasileiro, confira como estratégias criativas garantiram resultados bilionários na principal data do comércio mundial.",
+      "link": "https://jornalcontabil.com.br/noticia/muito-alem-do-desconto-7-empresas-que-transformaram-a-black-friday-em-fenomeno-de-vendas/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Fri, 27 Nov 2026 19:59:13 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-11-28T18:36:28",
+      "primeira_vez_em": "2026-11-28T18:36:28"
+    },
+    "62d6f600bd018bfc": {
+      "id": "62d6f600bd018bfc",
+      "titulo": "16:30 Geral Estado pagará 13º salário em 16 de dezembro e folha mensal no dia 29 Compartilhe:",
+      "resumo": "16:30 Geral Estado pagará 13º salário em 16 de dezembro e folha mensal no dia 29 Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Estado-pagara-13o-salario-em-16-de-dezembro-e-folha-mensal-no-dia-29",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-11-28T18:38:50",
+      "primeira_vez_em": "2026-11-28T18:38:50"
+    },
+    "a3c81df26f68e684": {
+      "id": "a3c81df26f68e684",
+      "titulo": "17:51 Notícias em Destaque Agente de Ouvidoria da Sefa recebe reconhecimento da CGE na categoria Agente de Transparência Compartilhe:",
+      "resumo": "17:51 Notícias em Destaque Agente de Ouvidoria da Sefa recebe reconhecimento da CGE na categoria Agente de Transparência Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Agente-de-Ouvidoria-da-Sefa-recebe-reconhecimento-da-CGE-na-categoria-Agente-de",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-11-28T18:38:50",
+      "primeira_vez_em": "2026-11-28T18:38:50"
+    },
+    "894019a17df6e318": {
+      "id": "894019a17df6e318",
+      "titulo": "08:46 Cidadania fiscal Fazenda participa de reuniões nacionais de Educação Fiscal em Fortaleza Compartilhe:",
+      "resumo": "08:46 Cidadania fiscal Fazenda participa de reuniões nacionais de Educação Fiscal em Fortaleza Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-participa-de-reunioes-nacionais-de-Educacao-Fiscal-em-Fortaleza",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-11-28T18:38:50",
+      "primeira_vez_em": "2026-11-28T18:38:50"
+    },
+    "a330f3cbbf29e89c": {
+      "id": "a330f3cbbf29e89c",
+      "titulo": "15:18 Geral Receita Estadual disponibiliza plataforma de inteligência artificial a todos os auditores fiscais Compartilhe:",
+      "resumo": "15:18 Geral Receita Estadual disponibiliza plataforma de inteligência artificial a todos os auditores fiscais Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Receita-Estadual-disponibiliza-plataforma-de-inteligencia-artificial-todos-os-auditores",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-11-28T18:38:50",
+      "primeira_vez_em": "2026-11-28T18:38:50"
+    },
+    "1db9ae12277b2c10": {
+      "id": "1db9ae12277b2c10",
+      "titulo": "14:44 Notícias em Destaque Conselho de Contribuintes do Paraná tem novo representante da FECOMÉRCIO Compartilhe:",
+      "resumo": "14:44 Notícias em Destaque Conselho de Contribuintes do Paraná tem novo representante da FECOMÉRCIO Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Conselho-de-Contribuintes-do-Parana-tem-novo-representante-da-FECOMERCIO",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-11-28T18:38:50",
+      "primeira_vez_em": "2026-11-28T18:38:50"
     }
   }
 }
