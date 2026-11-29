@@ -1,5 +1,5 @@
 const RADAR_DADOS = {
-  "geradoEm": "2026-11-28T18:40:22",
+  "geradoEm": "2026-11-29T19:01:53",
   "noticias": [
     {
       "id": "609f3786f63814cd",
@@ -14,7 +14,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-28T18:40:22",
+      "coletado_em": "2026-11-29T19:01:53",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     {
@@ -30,7 +30,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-28T18:40:17",
+      "coletado_em": "2026-11-29T19:01:49",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -44,7 +44,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:40:17",
+      "coletado_em": "2026-11-29T19:01:49",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -60,7 +60,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-28T18:40:17",
+      "coletado_em": "2026-11-29T19:01:49",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -74,7 +74,7 @@ const RADAR_DADOS = {
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:40:16",
+      "coletado_em": "2026-11-29T19:01:47",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -90,7 +90,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-28T18:40:16",
+      "coletado_em": "2026-11-29T19:01:47",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -106,7 +106,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-28T18:40:14",
+      "coletado_em": "2026-11-29T19:01:46",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     {
@@ -120,7 +120,7 @@ const RADAR_DADOS = {
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:40:11",
+      "coletado_em": "2026-11-29T19:01:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -134,7 +134,7 @@ const RADAR_DADOS = {
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:40:11",
+      "coletado_em": "2026-11-29T19:01:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -148,7 +148,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:40:11",
+      "coletado_em": "2026-11-29T19:01:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -164,7 +164,7 @@ const RADAR_DADOS = {
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-11-28T18:40:11",
+      "coletado_em": "2026-11-29T19:01:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -178,7 +178,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:40:11",
+      "coletado_em": "2026-11-29T19:01:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -192,7 +192,7 @@ const RADAR_DADOS = {
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:40:11",
+      "coletado_em": "2026-11-29T19:01:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -208,7 +208,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-28T18:40:09",
+      "coletado_em": "2026-11-29T19:01:41",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     {
@@ -224,7 +224,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-28T18:40:08",
+      "coletado_em": "2026-11-29T19:01:39",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     {
@@ -240,7 +240,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-28T18:40:06",
+      "coletado_em": "2026-11-29T19:01:38",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     {
@@ -254,7 +254,7 @@ const RADAR_DADOS = {
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:40:04",
+      "coletado_em": "2026-11-29T19:01:36",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     {
@@ -268,7 +268,7 @@ const RADAR_DADOS = {
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:40:03",
+      "coletado_em": "2026-11-29T19:01:35",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -284,7 +284,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-28T18:40:03",
+      "coletado_em": "2026-11-29T19:01:35",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -300,7 +300,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-28T18:40:03",
+      "coletado_em": "2026-11-29T19:01:35",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -316,7 +316,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-28T18:40:01",
+      "coletado_em": "2026-11-29T19:01:33",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -332,7 +332,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-28T18:40:01",
+      "coletado_em": "2026-11-29T19:01:33",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -346,7 +346,7 @@ const RADAR_DADOS = {
       "data_publicacao": "27/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:40:01",
+      "coletado_em": "2026-11-29T19:01:33",
       "primeira_vez_em": "2026-10-28T16:56:05"
     },
     {
@@ -362,7 +362,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-28T18:40:01",
+      "coletado_em": "2026-11-29T19:01:33",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     {
@@ -378,7 +378,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:39:59",
+      "coletado_em": "2026-11-29T19:01:31",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -394,7 +394,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-28T18:39:59",
+      "coletado_em": "2026-11-29T19:01:31",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -408,7 +408,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:50",
+      "coletado_em": "2026-11-29T19:00:23",
       "primeira_vez_em": "2026-11-18T19:14:17"
     },
     {
@@ -422,7 +422,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:50",
+      "coletado_em": "2026-11-29T19:00:23",
       "primeira_vez_em": "2026-11-18T19:14:17"
     },
     {
@@ -436,7 +436,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:50",
+      "coletado_em": "2026-11-29T19:00:23",
       "primeira_vez_em": "2026-11-18T19:14:17"
     },
     {
@@ -450,7 +450,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:50",
+      "coletado_em": "2026-11-29T19:00:23",
       "primeira_vez_em": "2026-11-19T19:18:53"
     },
     {
@@ -464,7 +464,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:50",
+      "coletado_em": "2026-11-29T19:00:23",
       "primeira_vez_em": "2026-11-20T18:57:49"
     },
     {
@@ -478,7 +478,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:50",
+      "coletado_em": "2026-11-29T19:00:23",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -492,13 +492,13 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:50",
+      "coletado_em": "2026-11-29T19:00:23",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
       "id": "894019a17df6e318",
-      "titulo": "08:46 Cidadania fiscal Fazenda participa de reuniões nacionais de Educação Fiscal em Fortaleza Compartilhe:",
-      "resumo": "08:46 Cidadania fiscal Fazenda participa de reuniões nacionais de Educação Fiscal em Fortaleza Compartilhe:",
+      "titulo": "Anteontem 26 de Novembro de 2026 08:46 Cidadania fiscal Fazenda participa de reuniões nacionais de Educação Fiscal em Fortaleza Compartilhe:",
+      "resumo": "Anteontem 26 de Novembro de 2026 08:46 Cidadania fiscal Fazenda participa de reuniões nacionais de Educação Fiscal em Fortaleza Compartilhe:",
       "link": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-participa-de-reunioes-nacionais-de-Educacao-Fiscal-em-Fortaleza",
       "fonte": "SEFAZ PR",
       "esfera": "estadual",
@@ -506,7 +506,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:50",
+      "coletado_em": "2026-11-29T19:00:23",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -520,7 +520,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:50",
+      "coletado_em": "2026-11-29T19:00:23",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -534,7 +534,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:50",
+      "coletado_em": "2026-11-29T19:00:23",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -548,7 +548,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:04",
+      "coletado_em": "2026-11-29T18:59:30",
       "primeira_vez_em": "2026-11-13T18:19:35"
     },
     {
@@ -562,7 +562,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:38:04",
+      "coletado_em": "2026-11-29T18:59:30",
       "primeira_vez_em": "2026-11-25T20:20:59"
     },
     {
@@ -576,7 +576,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:37:37",
+      "coletado_em": "2026-11-29T18:59:03",
       "primeira_vez_em": "2026-11-25T20:20:28"
     },
     {
@@ -590,7 +590,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:37:37",
+      "coletado_em": "2026-11-29T18:59:03",
       "primeira_vez_em": "2026-11-26T19:57:42"
     },
     {
@@ -604,7 +604,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:37:37",
+      "coletado_em": "2026-11-29T18:59:03",
       "primeira_vez_em": "2026-11-27T19:45:59"
     },
     {
@@ -618,7 +618,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:37:19",
+      "coletado_em": "2026-11-29T18:58:45",
       "primeira_vez_em": "2026-09-17T15:43:33"
     },
     {
@@ -632,7 +632,7 @@ const RADAR_DADOS = {
       "data_publicacao": "27/11/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:37:19",
+      "coletado_em": "2026-11-29T18:58:45",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     {
@@ -646,7 +646,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:37:19",
+      "coletado_em": "2026-11-29T18:58:45",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     {
@@ -660,7 +660,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 27 Nov 2026 18:04:55 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:36:28",
+      "coletado_em": "2026-11-29T18:57:53",
       "primeira_vez_em": "2026-11-27T19:44:45"
     },
     {
@@ -674,7 +674,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 27 Nov 2026 17:36:13 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:36:28",
+      "coletado_em": "2026-11-29T18:57:53",
       "primeira_vez_em": "2026-11-27T19:44:45"
     },
     {
@@ -693,7 +693,7 @@ const RADAR_DADOS = {
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-11-28T18:36:28",
+      "coletado_em": "2026-11-29T18:57:53",
       "primeira_vez_em": "2026-11-27T19:44:45"
     },
     {
@@ -709,7 +709,7 @@ const RADAR_DADOS = {
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-11-28T18:36:28",
+      "coletado_em": "2026-11-29T18:57:53",
       "primeira_vez_em": "2026-11-27T19:44:45"
     },
     {
@@ -723,7 +723,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 27 Nov 2026 15:00:54 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:36:28",
+      "coletado_em": "2026-11-29T18:57:53",
       "primeira_vez_em": "2026-11-27T19:44:45"
     },
     {
@@ -737,7 +737,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 27 Nov 2026 19:59:13 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:36:28",
+      "coletado_em": "2026-11-29T18:57:53",
       "primeira_vez_em": "2026-11-28T18:36:28"
     },
     {
@@ -753,7 +753,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:19",
+      "coletado_em": "2026-11-29T18:57:47",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     {
@@ -769,7 +769,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:17",
+      "coletado_em": "2026-11-29T18:57:45",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     {
@@ -785,7 +785,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:16",
+      "coletado_em": "2026-11-29T18:57:44",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     {
@@ -801,7 +801,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:16",
+      "coletado_em": "2026-11-29T18:57:44",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     {
@@ -817,7 +817,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:16",
+      "coletado_em": "2026-11-29T18:57:44",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     {
@@ -833,7 +833,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:14",
+      "coletado_em": "2026-11-29T18:57:42",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -849,7 +849,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:14",
+      "coletado_em": "2026-11-29T18:57:42",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -865,7 +865,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:14",
+      "coletado_em": "2026-11-29T18:57:42",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -881,7 +881,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:14",
+      "coletado_em": "2026-11-29T18:57:42",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     {
@@ -897,7 +897,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:14",
+      "coletado_em": "2026-11-29T18:57:42",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     {
@@ -913,7 +913,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:12",
+      "coletado_em": "2026-11-29T18:57:40",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     {
@@ -929,7 +929,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:12",
+      "coletado_em": "2026-11-29T18:57:40",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     {
@@ -946,7 +946,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:12",
+      "coletado_em": "2026-11-29T18:57:40",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     {
@@ -963,7 +963,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:12",
+      "coletado_em": "2026-11-29T18:57:40",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     {
@@ -979,7 +979,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:12",
+      "coletado_em": "2026-11-29T18:57:40",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     {
@@ -995,7 +995,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:12",
+      "coletado_em": "2026-11-29T18:57:40",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     {
@@ -1012,7 +1012,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:12",
+      "coletado_em": "2026-11-29T18:57:40",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     {
@@ -1029,7 +1029,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:12",
+      "coletado_em": "2026-11-29T18:57:40",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     {
@@ -1047,7 +1047,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-11-28T18:36:12",
+      "coletado_em": "2026-11-29T18:57:40",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     {
@@ -1065,7 +1065,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-28T18:36:12",
+      "coletado_em": "2026-11-29T18:57:40",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     {
@@ -1079,7 +1079,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-11-27T19:36:11Z",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-11-28T18:36:10",
+      "coletado_em": "2026-11-29T18:57:38",
       "primeira_vez_em": "2026-11-27T19:44:31"
     },
     {
@@ -1093,7 +1093,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-11-27T18:06:03Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:36:10",
+      "coletado_em": "2026-11-29T18:57:38",
       "primeira_vez_em": "2026-11-27T19:44:31"
     },
     {
@@ -1107,7 +1107,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-11-27T16:53:50Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:36:10",
+      "coletado_em": "2026-11-29T18:57:38",
       "primeira_vez_em": "2026-11-27T19:44:31"
     },
     {
@@ -1123,7 +1123,7 @@ const RADAR_DADOS = {
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-11-28T18:36:10",
+      "coletado_em": "2026-11-29T18:57:38",
       "primeira_vez_em": "2026-11-27T19:44:31"
     },
     {
@@ -1137,7 +1137,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-11-27T20:13:18Z",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-11-28T18:36:10",
+      "coletado_em": "2026-11-29T18:57:38",
       "primeira_vez_em": "2026-11-28T18:36:10"
     },
     {
@@ -1151,7 +1151,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-11-27T19:45:17Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:36:10",
+      "coletado_em": "2026-11-29T18:57:38",
       "primeira_vez_em": "2026-11-28T18:36:10"
     },
     {
@@ -1170,7 +1170,7 @@ const RADAR_DADOS = {
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-11-28T18:35:23",
+      "coletado_em": "2026-11-29T18:56:51",
       "primeira_vez_em": "2026-10-01T11:05:37"
     },
     {
@@ -1186,7 +1186,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-28T18:35:23",
+      "coletado_em": "2026-11-29T18:56:51",
       "primeira_vez_em": "2026-10-04T17:21:33"
     },
     {
@@ -1203,7 +1203,7 @@ const RADAR_DADOS = {
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-11-28T18:35:23",
+      "coletado_em": "2026-11-29T18:56:51",
       "primeira_vez_em": "2026-10-07T11:05:57"
     },
     {
@@ -1219,7 +1219,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-28T18:35:23",
+      "coletado_em": "2026-11-29T18:56:51",
       "primeira_vez_em": "2026-10-29T17:11:19"
     },
     {
@@ -1235,7 +1235,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-28T18:35:23",
+      "coletado_em": "2026-11-29T18:56:51",
       "primeira_vez_em": "2026-11-12T18:38:39"
     },
     {
@@ -1252,7 +1252,7 @@ const RADAR_DADOS = {
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-11-28T18:35:23",
+      "coletado_em": "2026-11-29T18:56:51",
       "primeira_vez_em": "2026-11-19T19:15:48"
     },
     {
@@ -1269,7 +1269,7 @@ const RADAR_DADOS = {
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-11-28T18:35:23",
+      "coletado_em": "2026-11-29T18:56:51",
       "primeira_vez_em": "2026-11-20T18:55:00"
     },
     {
@@ -1286,7 +1286,7 @@ const RADAR_DADOS = {
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-11-28T18:35:23",
+      "coletado_em": "2026-11-29T18:56:51",
       "primeira_vez_em": "2026-11-27T19:43:44"
     },
     {
@@ -1303,7 +1303,7 @@ const RADAR_DADOS = {
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-11-28T18:35:23",
+      "coletado_em": "2026-11-29T18:56:51",
       "primeira_vez_em": "2026-11-27T19:43:44"
     },
     {
@@ -1317,7 +1317,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:35:07",
+      "coletado_em": "2026-11-29T18:56:37",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1333,7 +1333,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-28T18:35:07",
+      "coletado_em": "2026-11-29T18:56:37",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1351,7 +1351,7 @@ const RADAR_DADOS = {
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-28T18:35:07",
+      "coletado_em": "2026-11-29T18:56:37",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1365,7 +1365,7 @@ const RADAR_DADOS = {
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:35:07",
+      "coletado_em": "2026-11-29T18:56:37",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1379,7 +1379,7 @@ const RADAR_DADOS = {
       "data_publicacao": "19/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-28T18:35:07",
+      "coletado_em": "2026-11-29T18:56:37",
       "primeira_vez_em": "2026-10-19T17:15:00"
     },
     {
@@ -1396,7 +1396,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-28T18:35:07",
+      "coletado_em": "2026-11-29T18:56:37",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     {
@@ -1412,7 +1412,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-28T18:35:07",
+      "coletado_em": "2026-11-29T18:56:37",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     {
@@ -6720,20 +6720,6 @@ const RADAR_DADOS = {
       ],
       "coletado_em": "2026-10-31T15:54:49",
       "primeira_vez_em": "2026-09-29T11:04:53"
-    },
-    {
-      "id": "05f49f34ca2a4766",
-      "titulo": "12:19 Orçamento Fazenda celebra recordes e conquistas de 2026 em evento de apresentação de resultado orçamentário Compartilhe:",
-      "resumo": "12:19 Orçamento Fazenda celebra recordes e conquistas de 2026 em evento de apresentação de resultado orçamentário Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-celebra-recordes-e-conquistas-de-2026-em-evento-de-apresentacao-de-resultado",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-10-30T16:54:36",
-      "primeira_vez_em": "2026-10-10T11:05:40"
     }
   ],
   "reforma": {
