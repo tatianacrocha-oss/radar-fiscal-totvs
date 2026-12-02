@@ -11,7 +11,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:48:23",
+      "coletado_em": "2026-12-02T08:21:39",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "a9b85ebff2d35b2f": {
@@ -27,7 +27,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-30T23:48:23",
+      "coletado_em": "2026-12-02T08:21:39",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "74129502b829908e": {
@@ -45,7 +45,7 @@
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-30T23:48:23",
+      "coletado_em": "2026-12-02T08:21:39",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "e5fc5ae97dc8d1c2": {
@@ -59,7 +59,7 @@
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:48:23",
+      "coletado_em": "2026-12-02T08:21:39",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "08398f1e2c89c97b": {
@@ -73,7 +73,7 @@
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-20T18:54:55",
+      "coletado_em": "2026-12-02T08:21:40",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "246d24ac1d0cd774": {
@@ -87,7 +87,7 @@
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-20T18:54:55",
+      "coletado_em": "2026-12-02T08:21:40",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "0c1964e9f04584db": {
@@ -104,7 +104,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-20T18:55:02",
+      "coletado_em": "2026-12-02T08:21:45",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "046e01fae8b56c6d": {
@@ -118,7 +118,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-20T18:55:02",
+      "coletado_em": "2026-12-02T08:21:45",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "f6ee5f1d56c00209": {
@@ -135,7 +135,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-20T18:55:02",
+      "coletado_em": "2026-12-02T08:21:45",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "d00ea00b82d8e1fa": {
@@ -153,7 +153,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-20T18:55:02",
+      "coletado_em": "2026-12-02T08:21:45",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "09a31ac05b22905c": {
@@ -167,7 +167,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-20T18:55:02",
+      "coletado_em": "2026-12-02T08:21:45",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "e03b66d584fbef2c": {
@@ -185,7 +185,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-20T18:55:02",
+      "coletado_em": "2026-12-02T08:21:45",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "2112c58dfa782067": {
@@ -203,7 +203,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-20T18:55:02",
+      "coletado_em": "2026-12-02T08:21:45",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "a271f22fd8b60fbd": {
@@ -219,7 +219,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:29",
+      "coletado_em": "2026-12-02T08:21:55",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "c3ebc4e3910e68c9": {
@@ -235,7 +235,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:29",
+      "coletado_em": "2026-12-02T08:21:55",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "cf3d354183a6412b": {
@@ -251,7 +251,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:29",
+      "coletado_em": "2026-12-02T08:21:55",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "77284a5831435b93": {
@@ -267,7 +267,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:31",
+      "coletado_em": "2026-12-02T08:21:57",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "8edf3d8590ef2ea3": {
@@ -283,7 +283,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:31",
+      "coletado_em": "2026-12-02T08:21:57",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "db0e168e9dc70ff3": {
@@ -315,7 +315,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:33",
+      "coletado_em": "2026-12-02T08:21:59",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "f3fce5f00b2dda14": {
@@ -331,7 +331,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:35",
+      "coletado_em": "2026-12-02T08:22:00",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "6cff987543c8c065": {
@@ -361,7 +361,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:53:14",
+      "coletado_em": "2026-12-02T08:25:13",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "c4bd59e18d311f35": {
@@ -377,7 +377,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-30T23:53:14",
+      "coletado_em": "2026-12-02T08:25:13",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "ce7ddd9753d793fb": {
@@ -393,7 +393,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-30T23:53:15",
+      "coletado_em": "2026-12-02T08:25:14",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "da3b5c5a1cc32cf3": {
@@ -409,7 +409,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-30T23:53:15",
+      "coletado_em": "2026-12-02T08:25:14",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "be8638660c3332cb": {
@@ -423,7 +423,7 @@
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:53:17",
+      "coletado_em": "2026-12-02T08:25:16",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "5794323834606a06": {
@@ -439,7 +439,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-30T23:53:17",
+      "coletado_em": "2026-12-02T08:25:16",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "bc7500769f467d84": {
@@ -455,7 +455,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-30T23:53:17",
+      "coletado_em": "2026-12-02T08:25:16",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "552f0735a0423c26": {
@@ -469,7 +469,7 @@
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:53:18",
+      "coletado_em": "2026-12-02T08:25:17",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     "58e10eba2750e488": {
@@ -485,7 +485,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-30T23:53:20",
+      "coletado_em": "2026-12-02T08:25:18",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     "a4607235adf1b80f": {
@@ -501,7 +501,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-30T23:53:21",
+      "coletado_em": "2026-12-02T08:25:19",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     "b676f2adf3c22d0a": {
@@ -517,7 +517,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-30T23:53:23",
+      "coletado_em": "2026-12-02T08:25:21",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     "5af4c5ee52d4ce9c": {
@@ -531,7 +531,7 @@
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:53:24",
+      "coletado_em": "2026-12-02T08:25:23",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "a454d4d897b3839f": {
@@ -545,7 +545,7 @@
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:53:24",
+      "coletado_em": "2026-12-02T08:25:23",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "23085cc0899edc3f": {
@@ -559,7 +559,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:53:24",
+      "coletado_em": "2026-12-02T08:25:23",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "fd3d7b1235ebc490": {
@@ -575,7 +575,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-11-30T23:53:24",
+      "coletado_em": "2026-12-02T08:25:23",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "98a8cf0b506f52a9": {
@@ -589,7 +589,7 @@
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:53:24",
+      "coletado_em": "2026-12-02T08:25:23",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "7ce12346e4b886ec": {
@@ -603,7 +603,7 @@
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:53:24",
+      "coletado_em": "2026-12-02T08:25:23",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "2d256ec029c6add1": {
@@ -619,7 +619,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-30T23:53:27",
+      "coletado_em": "2026-12-02T08:25:25",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     "e31b387cddf7fd5d": {
@@ -633,7 +633,7 @@
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:53:29",
+      "coletado_em": "2026-12-02T08:25:27",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "c067fe8403247755": {
@@ -649,7 +649,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-30T23:53:29",
+      "coletado_em": "2026-12-02T08:25:27",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "4cb90c79835b4cd1": {
@@ -665,7 +665,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-30T23:53:30",
+      "coletado_em": "2026-12-02T08:25:28",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "485fb61a2a751098": {
@@ -679,7 +679,7 @@
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:53:30",
+      "coletado_em": "2026-12-02T08:25:28",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "0b1cf5b29af11e57": {
@@ -695,7 +695,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-11-30T23:53:30",
+      "coletado_em": "2026-12-02T08:25:28",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "63dff167c306e0a2": {
@@ -773,7 +773,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:27",
+      "coletado_em": "2026-12-02T08:21:54",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     "4b70d64501a39e0c": {
@@ -789,7 +789,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:27",
+      "coletado_em": "2026-12-02T08:21:54",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     "c2291b33ecd78178": {
@@ -824,7 +824,7 @@
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-11-30T23:48:38",
+      "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-10-01T11:05:37"
     },
     "1145066e44f69ff9": {
@@ -842,7 +842,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-20T18:55:02",
+      "coletado_em": "2026-12-02T08:21:45",
       "primeira_vez_em": "2026-10-01T15:54:19"
     },
     "b22c32886dc039f5": {
@@ -875,7 +875,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:27",
+      "coletado_em": "2026-12-02T08:21:54",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     "6afe4e6cc35198ae": {
@@ -892,7 +892,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:27",
+      "coletado_em": "2026-12-02T08:21:54",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     "c1366c3e91745dce": {
@@ -908,7 +908,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:29",
+      "coletado_em": "2026-12-02T08:21:55",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     "a7086811f0b75d7a": {
@@ -925,7 +925,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-20T18:55:02",
+      "coletado_em": "2026-12-02T08:21:45",
       "primeira_vez_em": "2026-10-03T11:59:05"
     },
     "5b5a92e25b015235": {
@@ -941,7 +941,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-30T23:48:38",
+      "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-10-04T17:21:33"
     },
     "5f6e7fb8370f435f": {
@@ -972,7 +972,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-11-30T23:48:38",
+      "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-10-07T11:05:57"
     },
     "a881467e852d7257": {
@@ -991,19 +991,18 @@
     },
     "4d16eb417e6f99c9": {
       "id": "4d16eb417e6f99c9",
-      "titulo": "Notícias Reforma Tributária: Sefaz-CE promove debate sobre mudanças para o Simples Nacional 30/11/2026 – 16h46",
-      "resumo": "Notícias Reforma Tributária: Sefaz-CE promove debate sobre mudanças para o Simples Nacional 30/11/2026 – 16h46",
+      "titulo": "Notícias Comsefaz reúne secretários de Fazenda em Fortaleza para debater impactos da reforma tributária e agenda federativa de 2027 01/12/2026 – 14h36",
+      "resumo": "Notícias Comsefaz reúne secretários de Fazenda em Fortaleza para debater impactos da reforma tributária e agenda federativa de 2027 01/12/2026 – 14h36",
       "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
       "fonte": "SEFAZ CE",
       "esfera": "estadual",
       "uf": "CE",
-      "data_publicacao": "30/11/2026",
+      "data_publicacao": "01/12/2026",
       "impacto": "alto",
       "tags": [
-        "Reforma Tributária",
-        "Simples Nacional"
+        "Reforma Tributária"
       ],
-      "coletado_em": "2026-11-30T23:50:36",
+      "coletado_em": "2026-12-02T08:22:36",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1f588e686ac5fd39": {
@@ -1017,7 +1016,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:50:36",
+      "coletado_em": "2026-12-02T08:22:36",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "2ff2ed7a2b94c51d": {
@@ -1037,20 +1036,6 @@
         "Prazo/Obrigação"
       ],
       "coletado_em": "2026-11-19T19:18:53",
-      "primeira_vez_em": "2026-10-09T11:07:36"
-    },
-    "2c1752ded177c298": {
-      "id": "2c1752ded177c298",
-      "titulo": "Publicado há 4 semanas 1 de Outubro de 2026 14:41 Orçamento Orçamento recorde: Governo encaminha Anteprojeto de Lei Orçamentária de 2027 à Assembleia Legislativa Compartilhe:",
-      "resumo": "Publicado há 4 semanas 1 de Outubro de 2026 14:41 Orçamento Orçamento recorde: Governo encaminha Anteprojeto de Lei Orçamentária de 2027 à Assembleia Legislativa Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Orcamento-recorde-Governo-encaminha-Anteprojeto-de-Lei-Orcamentaria-de-2027-Assembleia",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-01T16:59:22",
       "primeira_vez_em": "2026-10-09T11:07:36"
     },
     "51cb81327da52f5e": {
@@ -1156,7 +1141,7 @@
       "data_publicacao": "19/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:48:23",
+      "coletado_em": "2026-12-02T08:21:39",
       "primeira_vez_em": "2026-10-19T17:15:00"
     },
     "956f42d9152f269f": {
@@ -1173,7 +1158,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-20T18:55:03",
+      "coletado_em": "2026-12-02T08:21:46",
       "primeira_vez_em": "2026-10-19T17:15:08"
     },
     "f1c44e8aebf8b124": {
@@ -1190,7 +1175,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-20T18:55:03",
+      "coletado_em": "2026-12-02T08:21:46",
       "primeira_vez_em": "2026-10-21T15:44:21"
     },
     "3c4c53772c467a58": {
@@ -1274,7 +1259,7 @@
       "data_publicacao": "26/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-20T18:55:02",
+      "coletado_em": "2026-12-02T08:21:45",
       "primeira_vez_em": "2026-10-27T16:06:03"
     },
     "c9d1b0b003f0572b": {
@@ -1290,7 +1275,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:27",
+      "coletado_em": "2026-12-02T08:21:54",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     "2022a6d348e22197": {
@@ -1388,7 +1373,7 @@
       "data_publicacao": "27/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:53:15",
+      "coletado_em": "2026-12-02T08:25:14",
       "primeira_vez_em": "2026-10-28T16:56:05"
     },
     "9b0c0323e366e671": {
@@ -1404,7 +1389,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-30T23:48:38",
+      "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-10-29T17:11:19"
     },
     "16a47ae948ca95ee": {
@@ -1423,7 +1408,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-20T18:55:03",
+      "coletado_em": "2026-12-02T08:21:46",
       "primeira_vez_em": "2026-10-29T17:11:22"
     },
     "dae67137aa14b7f9": {
@@ -1553,7 +1538,7 @@
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-11-20T18:55:03",
+      "coletado_em": "2026-12-02T08:21:46",
       "primeira_vez_em": "2026-10-30T16:52:26"
     },
     "12463e97cf805749": {
@@ -1689,7 +1674,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:27",
+      "coletado_em": "2026-12-02T08:21:54",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "f613b9d7c5d7894f": {
@@ -1706,7 +1691,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:27",
+      "coletado_em": "2026-12-02T08:21:54",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "c331ed445295693a": {
@@ -1723,7 +1708,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:27",
+      "coletado_em": "2026-12-02T08:21:54",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "017acb4bb587164e": {
@@ -1741,7 +1726,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-11-30T23:49:27",
+      "coletado_em": "2026-12-02T08:21:54",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "a06b2f52b19faa20": {
@@ -1759,7 +1744,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:27",
+      "coletado_em": "2026-12-02T08:21:54",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "e34bd541cdfcab47": {
@@ -1775,7 +1760,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:29",
+      "coletado_em": "2026-12-02T08:21:55",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     "ddaabbaff7082b26": {
@@ -1791,7 +1776,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-11-30T23:49:31",
+      "coletado_em": "2026-12-02T08:21:57",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     "349221150d5a7d10": {
@@ -1896,7 +1881,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-30T23:53:15",
+      "coletado_em": "2026-12-02T08:25:14",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     "d2e13a6d9d9cb7d7": {
@@ -1912,7 +1897,7 @@
       "tags": [
         "NFSe"
       ],
-      "coletado_em": "2026-11-20T18:55:03",
+      "coletado_em": "2026-12-02T08:21:46",
       "primeira_vez_em": "2026-11-01T16:57:18"
     },
     "779a3325a96a698f": {
@@ -2078,16 +2063,16 @@
     },
     "a7d35459de90aef7": {
       "id": "a7d35459de90aef7",
-      "titulo": "Comunicados Tabela Selic Novembro/2026 03/11/2026 – 09h06",
-      "resumo": "Comunicados Tabela Selic Novembro/2026 03/11/2026 – 09h06",
+      "titulo": "Comunicados Tabela Selic Dezembro/2026 01/12/2026 – 15h58",
+      "resumo": "Comunicados Tabela Selic Dezembro/2026 01/12/2026 – 15h58",
       "link": "https://www.ce.gov.br/sefaz/categoria/comunicados/",
       "fonte": "SEFAZ CE",
       "esfera": "estadual",
       "uf": "CE",
-      "data_publicacao": "03/11/2026",
+      "data_publicacao": "01/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-06T17:46:14",
+      "coletado_em": "2026-12-02T08:22:36",
       "primeira_vez_em": "2026-11-03T18:11:07"
     },
     "609f3786f63814cd": {
@@ -2103,7 +2088,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-30T23:53:34",
+      "coletado_em": "2026-12-02T08:25:31",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     "7268b4a834ca5548": {
@@ -2399,7 +2384,7 @@
       "data_publicacao": "04/11/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-20T18:55:04",
+      "coletado_em": "2026-12-02T08:21:47",
       "primeira_vez_em": "2026-11-05T18:23:24"
     },
     "dc8d6d14a746c2b1": {
@@ -2854,7 +2839,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-11-30T23:48:23",
+      "coletado_em": "2026-12-02T08:21:39",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     "4379728a759f423b": {
@@ -3406,7 +3391,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-30T23:48:38",
+      "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-11-12T18:38:39"
     },
     "393f750456ef74db": {
@@ -3634,7 +3619,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-11-30T23:48:23",
+      "coletado_em": "2026-12-02T08:21:39",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     "c37f1dad29849ecc": {
@@ -3833,7 +3818,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:51:19",
+      "coletado_em": "2026-12-02T08:23:19",
       "primeira_vez_em": "2026-11-13T18:19:35"
     },
     "639ff5b1820f25f7": {
@@ -3852,7 +3837,7 @@
         "NFSe",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-11-20T18:55:03",
+      "coletado_em": "2026-12-02T08:21:46",
       "primeira_vez_em": "2026-11-14T16:47:06"
     },
     "770ce1a6a274fa63": {
@@ -4718,7 +4703,7 @@
         "Reforma Tributária",
         "NFSe"
       ],
-      "coletado_em": "2026-11-20T18:55:03",
+      "coletado_em": "2026-12-02T08:21:46",
       "primeira_vez_em": "2026-11-18T19:11:11"
     },
     "ec358868bb1d111d": {
@@ -4990,7 +4975,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:52:06",
+      "coletado_em": "2026-12-02T08:24:04",
       "primeira_vez_em": "2026-11-18T19:14:17"
     },
     "0fb08ed2d2a84256": {
@@ -5004,7 +4989,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:52:06",
+      "coletado_em": "2026-12-02T08:24:04",
       "primeira_vez_em": "2026-11-18T19:14:17"
     },
     "43262fa7ed5aa000": {
@@ -5018,7 +5003,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:52:06",
+      "coletado_em": "2026-12-02T08:24:04",
       "primeira_vez_em": "2026-11-18T19:14:17"
     },
     "a9facf6f597fffd6": {
@@ -5049,7 +5034,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-11-30T23:48:38",
+      "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-11-19T19:15:48"
     },
     "0cef82ae198a8bab": {
@@ -5277,7 +5262,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:52:06",
+      "coletado_em": "2026-12-02T08:24:04",
       "primeira_vez_em": "2026-11-19T19:18:53"
     },
     "031f2505da1b271e": {
@@ -5308,7 +5293,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-11-30T23:48:38",
+      "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-11-20T18:55:00"
     },
     "2de9707b1aadc402": {
@@ -5481,7 +5466,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:52:06",
+      "coletado_em": "2026-12-02T08:24:04",
       "primeira_vez_em": "2026-11-20T18:57:49"
     },
     "62254b6b272cc2aa": {
@@ -6148,7 +6133,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:50:55",
+      "coletado_em": "2026-12-02T08:22:54",
       "primeira_vez_em": "2026-11-25T20:20:28"
     },
     "2f634879d7b9adea": {
@@ -6179,7 +6164,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:51:19",
+      "coletado_em": "2026-12-02T08:23:19",
       "primeira_vez_em": "2026-11-25T20:20:59"
     },
     "3fedcab98ee08e2d": {
@@ -6379,7 +6364,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:50:55",
+      "coletado_em": "2026-12-02T08:22:54",
       "primeira_vez_em": "2026-11-26T19:57:42"
     },
     "cfca7871a6606ff4": {
@@ -6396,7 +6381,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-11-30T23:48:38",
+      "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-11-27T19:43:44"
     },
     "b5caaf9658b67379": {
@@ -6592,7 +6577,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:50:55",
+      "coletado_em": "2026-12-02T08:22:54",
       "primeira_vez_em": "2026-11-27T19:45:59"
     },
     "383686a39ac760ec": {
@@ -6648,7 +6633,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:52:06",
+      "coletado_em": "2026-12-02T08:24:04",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "a3c81df26f68e684": {
@@ -6662,7 +6647,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:52:06",
+      "coletado_em": "2026-12-02T08:24:04",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "894019a17df6e318": {
@@ -6676,7 +6661,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:52:06",
+      "coletado_em": "2026-12-02T08:24:04",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "a330f3cbbf29e89c": {
@@ -6690,7 +6675,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:52:06",
+      "coletado_em": "2026-12-02T08:24:04",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "1db9ae12277b2c10": {
@@ -6704,7 +6689,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:52:06",
+      "coletado_em": "2026-12-02T08:24:04",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "96724021e07b49dd": {
@@ -6718,7 +6703,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:48:38",
+      "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-11-30T23:48:38"
     },
     "032912a238df8394": {
@@ -6912,6 +6897,351 @@
       ],
       "coletado_em": "2026-11-30T23:49:41",
       "primeira_vez_em": "2026-11-30T23:49:41"
+    },
+    "70f1a4c89d6625a2": {
+      "id": "70f1a4c89d6625a2",
+      "titulo": "CGNFS-e informa: disponibilizado no ambiente de testes o Release 2 das evoluções da Nota Técnica 009",
+      "resumo": "CGNFS-e informa: disponibilizado no ambiente de testes o Release 2 das evoluções da Nota Técnica 009",
+      "link": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009",
+      "fonte": "NFS-e Nacional (CGNFS-e)",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "25/11/2026",
+      "impacto": "médio",
+      "tags": [
+        "NFSe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-02T08:21:46",
+      "primeira_vez_em": "2026-12-02T08:21:46"
+    },
+    "06075eb3bd5a19e2": {
+      "id": "06075eb3bd5a19e2",
+      "titulo": "PGFN no IV Seminário Nacional de Tributação do Agronegócio",
+      "resumo": "Procuradoria destacou desafios do contencioso no agronegócio com a reforma tributária",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-no-iv-seminario-nacional-de-tributacao-do-agronegocio",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "01/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária"
+      ],
+      "coletado_em": "2026-12-02T08:21:47",
+      "primeira_vez_em": "2026-12-02T08:21:47"
+    },
+    "98e0a59def964aea": {
+      "id": "98e0a59def964aea",
+      "titulo": "PGFN apresenta iniciativas para promover equidade de gênero e raça",
+      "resumo": "Anelize Almeida, procuradora-geral, participou do V Congresso Internacional de Tributação e Gênero",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-apresenta-iniciativas-para-promover-equidade-de-genero-e-raca",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "30/11/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:47",
+      "primeira_vez_em": "2026-12-02T08:21:47"
+    },
+    "3d0e3f16a23a44ec": {
+      "id": "3d0e3f16a23a44ec",
+      "titulo": "Retomado atendimento na unidade da PGFN em Alagoas",
+      "resumo": "Retomado atendimento na unidade da PGFN em Alagoas",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/retomado-atendimento-na-unidade-da-pgfn-em-alagoas",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "30/11/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:47",
+      "primeira_vez_em": "2026-12-02T08:21:47"
+    },
+    "9494116a0a59006c": {
+      "id": "9494116a0a59006c",
+      "titulo": "PGFN prorroga vencimentos de dívidas e suspende cobranças em Tupanciretã (RS) por calamidade pública",
+      "resumo": "Medidas valem para contribuintes domiciliados no município gaúcho e incluem adiamento de parcelas para 2027 e suspensão de protestos por 90 dias",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-prorroga-vencimentos-de-dividas-e-suspende-cobrancas-em-tupancireta-rs-por-calamidade-publica",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "25/11/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:47",
+      "primeira_vez_em": "2026-12-02T08:21:47"
+    },
+    "84bf671cf4b22063": {
+      "id": "84bf671cf4b22063",
+      "titulo": "Atendimento suspenso na unidade da PGFN em Alagoas",
+      "resumo": "Incêndio atingiu prédio e área precisou ser isolada",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/atendimento-suspenso-na-unidade-da-pgfn-em-alagoas",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "23/11/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:47",
+      "primeira_vez_em": "2026-12-02T08:21:47"
+    },
+    "2a79e86184b37de7": {
+      "id": "2a79e86184b37de7",
+      "titulo": "Receita abre consulta pública sobre produtos da Zona Franca e alíquotas do IPI a partir de 2027",
+      "resumo": "As contribuições podem ser enviadas a partir desta terça-feira. 1º/12, até a quarta-feira da próxima semana, 9/12",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-abre-consulta-publica-sobre-produtos-da-zona-franca-e-aliquotas-do-ipi-a-partir-de-2027",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "01/12/2026",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:48",
+      "primeira_vez_em": "2026-12-02T08:21:48"
+    },
+    "468f5bd3eff9a890": {
+      "id": "468f5bd3eff9a890",
+      "titulo": "Receita Federal disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
+      "resumo": "As equipes de atendimento, cadastro e demais áreas da Receita Federal deverão orientar os usuários sobre as novas funcionalidades",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "01/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:48",
+      "primeira_vez_em": "2026-12-02T08:21:48"
+    },
+    "c7dce6d8ca1fc17f": {
+      "id": "c7dce6d8ca1fc17f",
+      "titulo": "Mercado regulado de carbono do Brasil ganha projeção na COP31",
+      "resumo": "Resultados da implementação do Sistema Brasileiro de Comércio de Emissões (SBCE) e presidência brasileira da Coalizão Aberta para Mercados Regulados de Carbono concentram atuação da delegação da SEMC na Turquia",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/mercado-regulado-de-carbono-do-brasil-ganha-projecao-na-cop31",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "01/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:48",
+      "primeira_vez_em": "2026-12-02T08:21:48"
+    },
+    "3de38584e0ec55f8": {
+      "id": "3de38584e0ec55f8",
+      "titulo": "PGFN apresenta em seminário iniciativas para promover equidade de gênero e raça",
+      "resumo": "Anelize Almeida, procuradora-geral, participou do V Congresso Internacional de Tributação e Gênero",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-apresenta-em-seminario-iniciativas-para-promover-equidade-de-genero-e-raca",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "01/12/2026",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:48",
+      "primeira_vez_em": "2026-12-02T08:21:48"
+    },
+    "241657d3c4e89a03": {
+      "id": "241657d3c4e89a03",
+      "titulo": "Dívida Pública Federal totaliza R$ 9,5 trilhões em outubro de 2026, mostra relatório do Tesouro Nacional",
+      "resumo": "Valor representa alta nominal de 1,25% em relação a setembro",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/divida-publica-federal-totaliza-r-9-5-trilhoes-em-outubro-de-2026-mostra-relatorio-do-tesouro-nacional",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "30/11/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:48",
+      "primeira_vez_em": "2026-12-02T08:21:48"
+    },
+    "c017e6d4e66ff2c8": {
+      "id": "c017e6d4e66ff2c8",
+      "titulo": "PGFN retoma atendimento em unidade de Maceió (AL)",
+      "resumo": "Prédio estava fechado após incêndio ocorrido no domingo (22/11)",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-retoma-atendimento-em-unidade-de-maceio-al-1",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "30/11/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:48",
+      "primeira_vez_em": "2026-12-02T08:21:48"
+    },
+    "75a5aeb8cd4c2a78": {
+      "id": "75a5aeb8cd4c2a78",
+      "titulo": "Receita Federal participa de painel em evento do grupo de trabalho sobre educação fiscal do Confaz",
+      "resumo": "Participação em painel comemorativo dos 30 anos do Programa Nacional de Educação Fiscal (PNEF) reforçou o compromisso da Receita Federal com o fortalecimento da educação fiscal e da cidadania no Brasil",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-de-painel-em-evento-do-grupo-de-trabalho-sobre-educacao-fiscal-do-confaz",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "30/11/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:48",
+      "primeira_vez_em": "2026-12-02T08:21:48"
+    },
+    "dc595f0fb3a1f445": {
+      "id": "dc595f0fb3a1f445",
+      "titulo": "Receita Federal participa do Encontro Regional de Cidadania Fiscal 2026 em Bogotá, na Colômbia",
+      "resumo": "Metodologias ativas e integração entre a extensão universitária e a educação básica foram destaques da contribuição brasileira durante o encontro",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-participa-do-encontro-regional-de-cidadania-fiscal-2026-em-bogota-na-colombia",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "30/11/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:48",
+      "primeira_vez_em": "2026-12-02T08:21:48"
+    },
+    "0f1caf12d736157a": {
+      "id": "0f1caf12d736157a",
+      "titulo": "Lei prevê cursos e campanhas para incentivar parentalidade positiva",
+      "resumo": "As ações de promoção da parentalidade positiva serão apoiadas por cursos, campanhas e palestras baseados em evidências científicas, determina uma lei sancionada pelo presidente Luiz Inácio Lula da Silva e publicada no Diário Oficial da União (DOU) desta terça-feira (1º). A Lei 15.559 altera a Lei 14.826, de 2024, que instituiu a parentalidade positiva e o direito ao brincar como estratégias de prevenção à violência contra crianças. A nova norma acrescenta expressamente as atividades de conscientização à lista de ações destinadas a divulgar a importância e os benefícios desse modelo de educação. A parentalidade positiva é uma forma de educar crianças baseada no respeito, no acolhimento e na não violência. O objetivo é fortalecer os vínculos familiares e estimular práticas educativas que respeitem os direitos das crianças, sem recorrer a castigos violentos ou métodos autoritários. A autora do projeto que deu origem à lei é a deputada federal Laura Carneiro (PSD-RJ). No Senado, a proposta (PL 186/2025) foi relatada pela senadora Damares Alves (Republicanos-DF), que apresentou pareceres favoráveis nas Comissões de Direitos Humanos (CDH) e de Assuntos Sociais (CAS). O Plenário aprovou o projeto em 3 de novembro. Também nesta terça, foi publicada a Lei 15.561, que institui o Dia Nacional da Parentalidade, a ser comemorado todo ano em 1º de junho.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/lei-preve-cursos-e-campanhas-para-incentivar-parentalidade-positiva",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-01T20:51:06Z",
+      "impacto": "alto",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:52",
+      "primeira_vez_em": "2026-12-02T08:21:52"
+    },
+    "cadd21c334c73c28": {
+      "id": "cadd21c334c73c28",
+      "titulo": "Congresso Nacional vai promulgar PEC da Segurança Pública nesta quinta-feira",
+      "resumo": "O Congresso Nacional agendou sessão para esta quinta-feira (3), às 10h, para promulgar a PEC da Segurança Pública — proposta de emenda à Constituição apresentada pelo governo federal para ampliar a integração entre os órgãos de segurança e fortalecer o combate ao crime organizado. A sessão solene de promulgação ocorrerá no Plenário do Senado. O presidente do Senado e do Congresso, Davi Alcolumbre, conduzirá a cerimônia. A proposta, que tramitou no Congresso na forma da PEC 18/2025, foi aprovada por unanimidade no Senado no começo de novembro, após passar pela Câmara dos Deputados. O relator da matéria no Senado foi Rogério Carvalho (PT-SE). Os principais pontos do texto aprovado são: inclusão do Sistema Único de Segurança Pública (Susp) na Constituição; ampliação da participação do governo federal no setor; instituição de regras para a criação de polícias municipais; medidas mais rigorosas contra integrantes de facções criminosas e milícias; mais recursos para a segurança pública. Facções e milícias A PEC prevê medidas mais rigorosas contra integrantes de facções criminosas, milícias e organizações paramilitares, com punições proporcionais à posição de cada integrante na hierarquia desses grupos. Entre as medidas estão o cumprimento obrigatório de pena em estabelecimentos de segurança máxima, restrições à progressão de regime e a benefícios processuais, além da possibilidade de confisco de bens ligados a atividades criminosas. O texto também estabelece a responsabilização de pessoas jurídicas envolvidas com essas organizações e amplia a proteção aos denunciantes e seus familiares. Para as vítimas de crimes, assegura direitos como assistência, informação, acesso à Justiça e participação no processo penal, com atenção especial às mulheres. Cooperação nacional Outra mudança prevista é o fortalecimento da cooperação entre União, estados, Distrito Federal e municípios no combate à criminalidade. A PEC incorpora o Sistema Único de Segurança Pública (Susp) à Constituição e prevê ações conjuntas, compartilhamento de informações e integração dos sistemas utilizados pelos órgãos de segurança. A proposta também permite a criação de polícias municipais, sujeitas a critérios de formação, capacidade financeira e fiscalização. Além disso, amplia as atribuições da Polícia Rodoviária Federal (PRF) para incluir o policiamento de ferrovias e hidrovias federais. Outra medida é a criação do Sistema de Políticas Penais, com novas regras para a atuação das polícias penais. Em relação ao financiamento, o texto aprovado pelo Congresso protege os recursos dos fundos nacionais de Segurança Pública (FNSP), Penitenciário (Funpen) e de Aparelhamento e Operacionalização das Atividades-Fim da Polícia Federal (Funapol) contra bloqueios e desvios de finalidade. Além disso, destina ao setor 10% do superávit do Fundo Social.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/congresso-nacional-vai-promulgar-pec-da-seguranca-publica-nesta-quinta-feira",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-01T19:49:09Z",
+      "impacto": "alto",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:52",
+      "primeira_vez_em": "2026-12-02T08:21:52"
+    },
+    "daf2003e412a011c": {
+      "id": "daf2003e412a011c",
+      "titulo": "Lei institui 1º de junho como Dia Nacional da Parentalidade",
+      "resumo": "O Brasil passa a ter o Dia Nacional da Parentalidade, a ser comemorado todo ano em 1º de junho. A data tem como objetivo valorizar o papel de pais, mães e responsáveis no desenvolvimento integral de crianças e adolescentes. A Lei 15.561, que cria a data, foi sancionada pelo presidente Luiz Inácio Lula da Silva e publicada no Diário Oficial da União desta terça-feira (1º). A norma já está em vigor. A lei tem origem no projeto de lei (PL) 3.633/2025, da deputada Laura Carneiro (PSD-RJ). A data coincide com o Dia Global dos Pais (Global Day of Parents), celebrado em 1º de junho por decisão da Assembleia Geral da Organização das Nações Unidas (ONU). No Senado, o projeto foi aprovado em 11 de novembro pela Comissão de Educação (CE), com relatório favorável do senador Flávio Arns (PSB-PR). Como não houve recurso para votação no Plenário, o texto seguiu para sanção. No relatório, Flávio Arns afirma que a parentalidade vai além dos laços de sangue e inclui o cuidado e os vínculos afetivos de quem assume esse papel na família, na comunidade ou em instituições. Para o relator, a data ajuda a consolidar uma cultura de cuidado e respeito, voltada para o pleno desenvolvimento da criança.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/lei-institui-1o-de-junho-como-dia-nacional-da-parentalidade",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-01T17:51:05Z",
+      "impacto": "alto",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:52",
+      "primeira_vez_em": "2026-12-02T08:21:52"
+    },
+    "f57511c6da20c579": {
+      "id": "f57511c6da20c579",
+      "titulo": "Velório de Eunício Oliveira reúne Davi, Motta e Lula no Salão Negro do Congresso",
+      "resumo": "O presidente do Senado, Davi Alcolumbre, o presidente da Câmara dos Deputados, Hugo Motta, e o presidente da República, Luiz Inácio Lula da Silva, participaram nesta terça-feira (1º) do velório do ex-presidente do Senado Eunício Oliveira (MDB-CE), realizado no Salão Negro do Congresso Nacional. Eunício morreu no domingo (29), aos 74 anos. Senadores e autoridades destacaram sua atuação política e capacidade de diálogo. Ele presidiu o Senado e o Congresso Nacional de 2017 a 2019. Davi acompanhou a chegada do caixão à rampa do Congresso, às 9h50, ao lado da viúva, Mônica Paes de Andrade, e dos quatro filhos do parlamentar. Tanto na entrada, como na saída, o caixão foi conduzido por soldados do Batalhão da Guarda Presidencial. Eunício recebeu mais de 70 coroas de flores. Também participaram da cerimônia os ex-presidentes do Senado Rodrigo Pacheco e da Câmara dos Deputados Rodrigo Maia, o ex-presidente da República Michel Temer, o ministro do Supremo Tribunal Federal Gilmar Mendes e o ex-ministro do STF Luís Roberto Barroso, o presidente do MDB, deputado Baleia Rossi (MDB-SP), o governador do Ceará, Elmano de Freitas (PT), e a diretora-geral do Senado, Ilana Trombka, além de diversos senadores e outras autoridades. O ministro Gilmar Mendes afirmou que conheceu Eunício durante o segundo mandato do presidente Fernando Henrique Cardoso (1999-2003), quando ocupava o cargo de advogado-geral da União e Eunício exercia seu primeiro mandato como deputado federal pelo Ceará, iniciado em 1999. — Eu o conheci por longos anos, tinha uma relação de amizade com ele e de enorme admiração. Acompanhamos várias reformas importantes e ele sempre foi um ator importante. Acho que o Judiciário todo tem um grande reconhecimento pelo seu trabalho. O ex-ministro Luís Roberto Barroso também ressaltou a relação pessoal com Eunício e a cordialidade do ex-senador. O presidente do MDB, Baleia Rossi, destacou o diálogo como uma característica da atuação política do colega de partido: — Sempre foi uma pessoa que defendeu intransigentemente a democracia e sempre um homem de diálogo. O senador Camilo Santana (PT-CE), que disputou o governo do Ceará com Eunício em 2014, afirmou que os dois mantiveram uma parceria depois da eleição e que o ex-senador colocou os interesses do estado acima das divergências políticas. Randolfe Rodrigues (PT-AP) e Paulo Paim (PT-RS) também destacaram a atuação de Eunício à frente do Senado. Trajetória Eunício Lopes de Oliveira nasceu em 30 de setembro de 1952, em Lavras da Mangabeira (CE). Foi eleito deputado federal pelo estado e exerceu três mandatos consecutivos. Em 2010, chegou ao Senado com 2,68 milhões de votos. Na Câmara, foi líder do então PMDB em dois períodos, de 1999 a 2004 e de 2007 a 2009. Como presidente do Senado, participou da tramitação de propostas que resultaram na Lei Geral de Proteção de Dados Pessoais, na reforma do ensino médio e na reforma trabalhista. O deputado estava em tratamento contra leucemia e mielodisplasia. O sepultamento será às 15h no Cemitério Campo da Esperança, em Brasília, em área reservada a autoridades.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/velorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-01T17:24:19Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:21:52",
+      "primeira_vez_em": "2026-12-02T08:21:52"
+    },
+    "f306dc7e348a9658": {
+      "id": "f306dc7e348a9658",
+      "titulo": "Contadores têm até 4 e 31/12 para não perder benefícios e evitar sanções",
+      "resumo": "Contadores têm até dia 4 para garantir desconto na anuidade e até 31 de dezembro para cumprir a pontuação do PEPC",
+      "link": "https://jornalcontabil.com.br/noticia/contadores-tem-ate-4-e-31-12-para-nao-perder-beneficios-e-evitar-sancoes/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 01 Dec 2026 19:33:00 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:22:05",
+      "primeira_vez_em": "2026-12-02T08:22:05"
+    },
+    "281da6db7703b502": {
+      "id": "281da6db7703b502",
+      "titulo": "FGTS: último saque-aniversário de 2026 tem prazo até fevereiro de 2027",
+      "resumo": "Trabalhadores aniversariantes de outubro e novembro também têm valores disponíveis. Prazo para dezembro termina em fevereiro",
+      "link": "https://jornalcontabil.com.br/noticia/fgts-ultimo-saque-aniversario-de-2026-tem-prazo-ate-fevereiro-de-2027/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 01 Dec 2026 19:09:53 +0000",
+      "impacto": "médio",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-02T08:22:05",
+      "primeira_vez_em": "2026-12-02T08:22:05"
+    },
+    "5204d4c6c660d725": {
+      "id": "5204d4c6c660d725",
+      "titulo": "Saiu do MEI e virou microempresa? Veja como organizar as finanças e evitar prejuízos",
+      "resumo": "Mudança de enquadramento exige novos controles financeiros, acompanhamento dos impostos, separação das contas pessoais e empresariais e maior integração com a contabilidade.",
+      "link": "https://jornalcontabil.com.br/noticia/saiu-do-mei-e-virou-microempresa-veja-como-organizar-as-financas-e-evitar-prejuizos/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 01 Dec 2026 18:25:39 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:22:05",
+      "primeira_vez_em": "2026-12-02T08:22:05"
+    },
+    "0e6477398b534ce2": {
+      "id": "0e6477398b534ce2",
+      "titulo": "A Nova Era do Trabalho Independente: Como o “CNPJ Técnico” Muda a Vida dos Autônomos no Brasil",
+      "resumo": "A partir de janeiro de 2027, milhões de profissionais liberais e prestadores de serviço passam a operar sob um novo registro fiscal vinculado ao CPF; medida integra a Reforma Tributária e acaba de ter seu sistema liberado pela Receita Federal.",
+      "link": "https://jornalcontabil.com.br/noticia/a-nova-era-do-trabalho-independente-como-o-cnpj-tecnico-muda-a-vida-dos-autonomos-no-brasil/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 01 Dec 2026 18:22:00 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária"
+      ],
+      "coletado_em": "2026-12-02T08:22:05",
+      "primeira_vez_em": "2026-12-02T08:22:05"
+    },
+    "4064f89c3de096dc": {
+      "id": "4064f89c3de096dc",
+      "titulo": "DeRE: empresas já podem testar novos eventos",
+      "resumo": "Atualização inclui 11 arquivos XSD e novas regras de validação para os testes.",
+      "link": "https://jornalcontabil.com.br/noticia/dere-empresas-ja-podem-testar-novos-eventos/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 01 Dec 2026 17:16:38 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:22:05",
+      "primeira_vez_em": "2026-12-02T08:22:05"
+    },
+    "daaa43de370c300a": {
+      "id": "daaa43de370c300a",
+      "titulo": "Produtor rural terá aumento da contribuição em março de 2027",
+      "resumo": "Lei Complementar nº 239/2026 altera os percentuais incidentes sobre a comercialização da produção rural",
+      "link": "https://jornalcontabil.com.br/noticia/produtor-rural-tera-aumento-da-contribuicao-em-marco-de-2027/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 01 Dec 2026 15:25:21 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-02T08:22:05",
+      "primeira_vez_em": "2026-12-02T08:22:05"
     }
   }
 }
