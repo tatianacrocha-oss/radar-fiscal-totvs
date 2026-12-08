@@ -11,7 +11,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:20",
+      "coletado_em": "2026-12-08T22:08:58",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "a9b85ebff2d35b2f": {
@@ -27,7 +27,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-08T00:10:20",
+      "coletado_em": "2026-12-08T22:08:58",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "74129502b829908e": {
@@ -45,7 +45,7 @@
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-08T00:10:20",
+      "coletado_em": "2026-12-08T22:08:58",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "e5fc5ae97dc8d1c2": {
@@ -59,7 +59,7 @@
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:20",
+      "coletado_em": "2026-12-08T22:08:58",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "08398f1e2c89c97b": {
@@ -73,7 +73,7 @@
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:21",
+      "coletado_em": "2026-12-08T22:09:00",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "246d24ac1d0cd774": {
@@ -87,7 +87,7 @@
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:21",
+      "coletado_em": "2026-12-08T22:09:00",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "0c1964e9f04584db": {
@@ -104,7 +104,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:25",
+      "coletado_em": "2026-12-08T22:09:05",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "046e01fae8b56c6d": {
@@ -118,7 +118,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:25",
+      "coletado_em": "2026-12-08T22:09:05",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "f6ee5f1d56c00209": {
@@ -135,7 +135,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:25",
+      "coletado_em": "2026-12-08T22:09:05",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "d00ea00b82d8e1fa": {
@@ -153,7 +153,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:25",
+      "coletado_em": "2026-12-08T22:09:05",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "09a31ac05b22905c": {
@@ -167,7 +167,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:25",
+      "coletado_em": "2026-12-08T22:09:05",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "e03b66d584fbef2c": {
@@ -185,7 +185,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:25",
+      "coletado_em": "2026-12-08T22:09:05",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "2112c58dfa782067": {
@@ -203,7 +203,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:25",
+      "coletado_em": "2026-12-08T22:09:05",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "a271f22fd8b60fbd": {
@@ -219,7 +219,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:36",
+      "coletado_em": "2026-12-08T22:09:17",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "c3ebc4e3910e68c9": {
@@ -235,7 +235,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:36",
+      "coletado_em": "2026-12-08T22:09:17",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "cf3d354183a6412b": {
@@ -251,7 +251,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:36",
+      "coletado_em": "2026-12-08T22:09:17",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "77284a5831435b93": {
@@ -267,7 +267,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:39",
+      "coletado_em": "2026-12-08T22:09:19",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "8edf3d8590ef2ea3": {
@@ -283,7 +283,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:39",
+      "coletado_em": "2026-12-08T22:09:19",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "1c95e3cfa05a4c5c": {
@@ -299,7 +299,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:41",
+      "coletado_em": "2026-12-08T22:09:21",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "f3fce5f00b2dda14": {
@@ -315,7 +315,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:43",
+      "coletado_em": "2026-12-08T22:09:23",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "6cff987543c8c065": {
@@ -329,7 +329,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-11-30T23:50:36",
+      "coletado_em": "2026-12-08T22:10:23",
       "primeira_vez_em": "2026-09-17T15:43:33"
     },
     "f94584d6e23d07ae": {
@@ -345,7 +345,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:14:32",
+      "coletado_em": "2026-12-08T22:13:07",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "c4bd59e18d311f35": {
@@ -361,7 +361,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-08T00:14:32",
+      "coletado_em": "2026-12-08T22:13:07",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "ce7ddd9753d793fb": {
@@ -377,7 +377,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-08T00:14:33",
+      "coletado_em": "2026-12-08T22:13:08",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "da3b5c5a1cc32cf3": {
@@ -393,7 +393,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-08T00:14:33",
+      "coletado_em": "2026-12-08T22:13:08",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "be8638660c3332cb": {
@@ -407,7 +407,7 @@
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:14:35",
+      "coletado_em": "2026-12-08T22:13:10",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "5794323834606a06": {
@@ -423,7 +423,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-08T00:14:35",
+      "coletado_em": "2026-12-08T22:13:10",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "bc7500769f467d84": {
@@ -439,7 +439,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-08T00:14:35",
+      "coletado_em": "2026-12-08T22:13:10",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "552f0735a0423c26": {
@@ -453,7 +453,7 @@
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:14:36",
+      "coletado_em": "2026-12-08T22:13:12",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     "58e10eba2750e488": {
@@ -469,7 +469,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-08T00:14:38",
+      "coletado_em": "2026-12-08T22:13:13",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     "a4607235adf1b80f": {
@@ -485,7 +485,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-08T00:14:39",
+      "coletado_em": "2026-12-08T22:13:15",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     "b676f2adf3c22d0a": {
@@ -501,7 +501,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-08T00:14:41",
+      "coletado_em": "2026-12-08T22:13:16",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     "5af4c5ee52d4ce9c": {
@@ -515,7 +515,7 @@
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:14:43",
+      "coletado_em": "2026-12-08T22:13:18",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "a454d4d897b3839f": {
@@ -529,7 +529,7 @@
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:14:43",
+      "coletado_em": "2026-12-08T22:13:18",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "23085cc0899edc3f": {
@@ -543,7 +543,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:14:43",
+      "coletado_em": "2026-12-08T22:13:18",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "fd3d7b1235ebc490": {
@@ -559,7 +559,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-08T00:14:43",
+      "coletado_em": "2026-12-08T22:13:18",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "98a8cf0b506f52a9": {
@@ -573,7 +573,7 @@
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:14:43",
+      "coletado_em": "2026-12-08T22:13:18",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "7ce12346e4b886ec": {
@@ -587,7 +587,7 @@
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:14:43",
+      "coletado_em": "2026-12-08T22:13:18",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "2d256ec029c6add1": {
@@ -603,7 +603,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-08T00:14:45",
+      "coletado_em": "2026-12-08T22:13:21",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     "e31b387cddf7fd5d": {
@@ -617,7 +617,7 @@
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:14:47",
+      "coletado_em": "2026-12-08T22:13:22",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "c067fe8403247755": {
@@ -633,7 +633,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-08T00:14:47",
+      "coletado_em": "2026-12-08T22:13:22",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "4cb90c79835b4cd1": {
@@ -649,7 +649,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-08T00:14:48",
+      "coletado_em": "2026-12-08T22:13:23",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "485fb61a2a751098": {
@@ -663,7 +663,7 @@
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:14:48",
+      "coletado_em": "2026-12-08T22:13:23",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "0b1cf5b29af11e57": {
@@ -679,7 +679,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-08T00:14:48",
+      "coletado_em": "2026-12-08T22:13:23",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "63dff167c306e0a2": {
@@ -757,7 +757,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:34",
+      "coletado_em": "2026-12-08T22:09:15",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     "4b70d64501a39e0c": {
@@ -859,7 +859,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:34",
+      "coletado_em": "2026-12-08T22:09:15",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     "6afe4e6cc35198ae": {
@@ -892,7 +892,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:36",
+      "coletado_em": "2026-12-08T22:09:17",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     "a7086811f0b75d7a": {
@@ -909,7 +909,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:25",
+      "coletado_em": "2026-12-08T22:09:05",
       "primeira_vez_em": "2026-10-03T11:59:05"
     },
     "5b5a92e25b015235": {
@@ -928,20 +928,6 @@
       "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-10-04T17:21:33"
     },
-    "5f6e7fb8370f435f": {
-      "id": "5f6e7fb8370f435f",
-      "titulo": "Comunica alteração de data de homologação e produção de Notas Técnicas publicadas.",
-      "resumo": "Publicado por Coordenação Técnica do ENCAT",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3008",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "05/10/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:50:34",
-      "primeira_vez_em": "2026-10-06T11:05:35"
-    },
     "537a4ef2f0464070": {
       "id": "537a4ef2f0464070",
       "titulo": "Portaria Conjunta define como serão calculadas as alíquotas do IBS e da CBS incidentes sobre os combustíveis",
@@ -959,34 +945,18 @@
       "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-10-07T11:05:57"
     },
-    "a881467e852d7257": {
-      "id": "a881467e852d7257",
-      "titulo": "COMUNICADO – ATIVAÇÃO DE REGRA DE VALIDAÇÃO C02-30 DA DC-e",
-      "resumo": "Publicado por SEFAZ PR",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Dce/Avisos/3009",
-      "fonte": "DCe - Declaração de Conteúdo Eletrônica (ENCAT/SVRS)",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "06/10/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:54:48",
-      "primeira_vez_em": "2026-10-07T11:09:33"
-    },
     "4d16eb417e6f99c9": {
       "id": "4d16eb417e6f99c9",
-      "titulo": "Notícias Governador Elmano destaca investimento público do Ceará e impacto da reforma tributária durante Confaz, em Fortaleza 04/12/2026 – 18h00",
-      "resumo": "Notícias Governador Elmano destaca investimento público do Ceará e impacto da reforma tributária durante Confaz, em Fortaleza 04/12/2026 – 18h00",
+      "titulo": "Notícias Sefaz-CE apresenta Refis 2026 ao Grupo de Estudo da Comissão de Tributos Estaduais do CRC-CE 08/12/2026 – 15h16",
+      "resumo": "Notícias Sefaz-CE apresenta Refis 2026 ao Grupo de Estudo da Comissão de Tributos Estaduais do CRC-CE 08/12/2026 – 15h16",
       "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
       "fonte": "SEFAZ CE",
       "esfera": "estadual",
       "uf": "CE",
-      "data_publicacao": "04/12/2026",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-12-08T00:11:47",
+      "data_publicacao": "08/12/2026",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:10:23",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1f588e686ac5fd39": {
@@ -1000,7 +970,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:11:47",
+      "coletado_em": "2026-12-08T22:10:23",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "2ff2ed7a2b94c51d": {
@@ -1131,7 +1101,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:26",
+      "coletado_em": "2026-12-08T22:09:06",
       "primeira_vez_em": "2026-10-21T15:44:21"
     },
     "3c4c53772c467a58": {
@@ -1187,7 +1157,7 @@
       "data_publicacao": "26/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:25",
+      "coletado_em": "2026-12-08T22:09:05",
       "primeira_vez_em": "2026-10-27T16:06:03"
     },
     "c9d1b0b003f0572b": {
@@ -1203,7 +1173,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:34",
+      "coletado_em": "2026-12-08T22:09:15",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     "1da53999c2769877": {
@@ -1280,7 +1250,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:26",
+      "coletado_em": "2026-12-08T22:09:06",
       "primeira_vez_em": "2026-10-29T17:11:22"
     },
     "dae67137aa14b7f9": {
@@ -1297,20 +1267,6 @@
       "coletado_em": "2026-11-20T18:55:04",
       "primeira_vez_em": "2026-10-29T17:11:23"
     },
-    "db89d4c0c4282287": {
-      "id": "db89d4c0c4282287",
-      "titulo": "09:32 Notícias em Destaque Fundo Estratégico do Paraná é finalista em prêmio do Tesouro Nacional Compartilhe:",
-      "resumo": "09:32 Notícias em Destaque Fundo Estratégico do Paraná é finalista em prêmio do Tesouro Nacional Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Fundo-Estrategico-do-Parana-e-finalista-em-premio-do-Tesouro-Nacional",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:53:08",
-      "primeira_vez_em": "2026-10-29T17:13:15"
-    },
     "c5ce5ad4076b393e": {
       "id": "c5ce5ad4076b393e",
       "titulo": "NFS-e informa: diretrizes sobre a Obrigatoriedade da Emissão da NFS-e Nacional para Optantes do Simples Nacional",
@@ -1326,7 +1282,7 @@
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-08T00:10:26",
+      "coletado_em": "2026-12-08T22:09:06",
       "primeira_vez_em": "2026-10-30T16:52:26"
     },
     "41565d70391f97ec": {
@@ -1359,7 +1315,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:34",
+      "coletado_em": "2026-12-08T22:09:15",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "c331ed445295693a": {
@@ -1428,7 +1384,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:36",
+      "coletado_em": "2026-12-08T22:09:17",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     "ddaabbaff7082b26": {
@@ -1444,22 +1400,8 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:39",
+      "coletado_em": "2026-12-08T22:09:19",
       "primeira_vez_em": "2026-10-30T16:52:36"
-    },
-    "349221150d5a7d10": {
-      "id": "349221150d5a7d10",
-      "titulo": "Confira o resultado do Nota Premiada Capixaba de outubro",
-      "resumo": "Confira o resultado do Nota Premiada Capixaba de outubro",
-      "link": "https://sefaz.es.gov.br/confira-o-resultado-do-nota-premiada-capixaba-de-outubro",
-      "fonte": "SEFAZ ES",
-      "esfera": "estadual",
-      "uf": "ES",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:52:09",
-      "primeira_vez_em": "2026-10-30T16:53:37"
     },
     "f57eab3c14d5b3dc": {
       "id": "f57eab3c14d5b3dc",
@@ -1476,23 +1418,6 @@
       ],
       "coletado_em": "2026-11-12T18:40:40",
       "primeira_vez_em": "2026-10-30T16:54:06"
-    },
-    "7912bdc1391976a2": {
-      "id": "7912bdc1391976a2",
-      "titulo": "15:46 Geral Do ICMS Ecológico ao IBS Verde: Paraná se prepara para nova regra ambiental aos municípios Compartilhe:",
-      "resumo": "15:46 Geral Do ICMS Ecológico ao IBS Verde: Paraná se prepara para nova regra ambiental aos municípios Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Do-ICMS-Ecologico-ao-IBS-Verde-Parana-se-prepara-para-nova-regra-ambiental-aos-municipios",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "ICMS"
-      ],
-      "coletado_em": "2026-11-08T16:53:08",
-      "primeira_vez_em": "2026-10-30T16:54:36"
     },
     "497f3e69db34871d": {
       "id": "497f3e69db34871d",
@@ -1535,7 +1460,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-08T00:14:33",
+      "coletado_em": "2026-12-08T22:13:08",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     "d2e13a6d9d9cb7d7": {
@@ -1551,7 +1476,7 @@
       "tags": [
         "NFSe"
       ],
-      "coletado_em": "2026-12-08T00:10:26",
+      "coletado_em": "2026-12-08T22:09:06",
       "primeira_vez_em": "2026-11-01T16:57:18"
     },
     "a7d35459de90aef7": {
@@ -1581,7 +1506,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-08T00:14:52",
+      "coletado_em": "2026-12-08T22:13:28",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     "7268b4a834ca5548": {
@@ -1670,37 +1595,6 @@
       "coletado_em": "2026-11-09T21:11:48",
       "primeira_vez_em": "2026-11-05T18:23:25"
     },
-    "60182efd5fd53568": {
-      "id": "60182efd5fd53568",
-      "titulo": "Governo Federal define alíquotas do Imposto Seletivo para 2027 por meio de medida provisória",
-      "resumo": "Medida estabelece regime de implementação gradual do novo tributo, com início previsto para 2 de fevereiro de 2027, e preserva o nível global de arrecadação previsto na Reforma Tributária",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-define-aliquotas-do-imposto-seletivo-para-2027-por-meio-de-medida-provisoria",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "05/11/2026",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "Imposto Seletivo"
-      ],
-      "coletado_em": "2026-11-08T16:50:45",
-      "primeira_vez_em": "2026-11-05T18:23:25"
-    },
-    "88e9cd7c79f2b816": {
-      "id": "88e9cd7c79f2b816",
-      "titulo": "PGFN esclarece regras sobre perdão de dívidas tributárias para Microempreendedor Individual",
-      "resumo": "Cancelamento será feito de forma automática nos sistemas a partir do dia 1º de janeiro de 2027",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pgfn-esclarece-regras-sobre-perdao-de-dividas-tributarias-para-microempreendedor-individual",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "04/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:50:45",
-      "primeira_vez_em": "2026-11-05T18:23:25"
-    },
     "4fda36dd83630a9e": {
       "id": "4fda36dd83630a9e",
       "titulo": "Fiscalizações da Sefaz no Norte e Noroeste do Estado resultam em R$ 289 mil em autuações",
@@ -1771,76 +1665,6 @@
       "coletado_em": "2026-11-09T21:11:48",
       "primeira_vez_em": "2026-11-07T16:40:54"
     },
-    "f954697fd6419262": {
-      "id": "f954697fd6419262",
-      "titulo": "Tropas brasileiras patrulharam Faixa de Gaza por 10 anos para evitar guerra",
-      "resumo": "Tropas brasileiras patrulharam Faixa de Gaza por 10 anos para evitar guerra",
-      "link": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/tropas-brasileiras-patrulharam-faixa-de-gaza-por-10-anos-para-evitar-guerra",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-06T21:32:29Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:50:48",
-      "primeira_vez_em": "2026-11-07T16:40:57"
-    },
-    "c03ff341718ab761": {
-      "id": "c03ff341718ab761",
-      "titulo": "Senado participa da 72ª edição da Feira do Livro de Porto Alegre",
-      "resumo": "O Senado participa da 72ª edição da Feira do Livro de Porto Alegre, que vai até o dia 15 de novembro, na Praça da Alfândega, no Centro Histórico da capital gaúcha. Com mais de 20 anos de participação, esta edição conta com o espaço O Senado na Praça, que apresenta ao público cerca de 230 títulos sobre legislação, história e literatura, além de promover lançamentos de livros e oficinas do programa e-Cidadania. O estande reúne mais de 11 mil exemplares, vendidos a preço de custo. A programação inclui atividades da Livraria do Senado e do Conselho Editorial, responsável pela publicação de obras clássicas e históricas. Na quinta-feira (5), foi realizada uma roda de conversa sobre o livro A Era Cientificista, com o autor, Luis Rosenfield, e o consultor do Senado Rafael Silveira e Silva, doutor em Ciência Política. A obra analisa a influência das ideias positivistas e evolucionistas na formação de projetos políticos, jurídicos e educacionais no Brasil entre o final do século 19 e o início do século 20. No dia 14 de novembro, às 14h, será lançado o livro Política com Alma — Um olhar humanista sobre a vida pública. O autor, senador Paulo Paim (PT-RS), apresenta sua trajetória e reflexões sobre justiça, democracia e dignidade humana. A publicação terá distribuição gratuita. Oficinas do e-Cidadania Nesta sexta-feira (6), o estande recebeu oficinas do e-Cidadania, voltadas a estudantes dos ensinos fundamental e médio. As atividades estimulam os jovens a elaborar e avaliar ideias legislativas para pensar em soluções para o país. As propostas apresentadas podem ser debatidas pelos senadores e virar leis. Outras informações sobre a programação do Senado podem ser consultadas no perfil @livrariadosenado, no Instagram. A Feira Com programação totalmente gratuita, a Feira do Livro de Porto é um dos maiores eventos culturais da Região Sul e o mais antigo evento do gênero realizado de forma contínua no país. Ela reúne escritores brasileiros e estrangeiros, ilustradores e outros profissionais do setor, com sessões de autógrafos, mesas-redondas, oficinas, palestras e apresentações artísticas. A escritora, antropóloga e educadora Heloisa Pires Lima é a patrona desta edição. Mais informações sobre a programação da feira em Feira do Livro de Porto Alegre | Praça da Alfândega",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/06/senado-participa-da-72a-edicao-da-feira-do-livro-de-porto-alegre",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-06T21:31:36Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:50:48",
-      "primeira_vez_em": "2026-11-07T16:40:57"
-    },
-    "4e3f9409aa24f4ff": {
-      "id": "4e3f9409aa24f4ff",
-      "titulo": "Plenário celebra 80 anos da Secretaria-Geral da Mesa na próxima terça",
-      "resumo": "Sessão especial nesta terça-feira (10) no Plenário celebrará os 80 anos da Secretaria-Geral da Mesa (SGM). A homenagem, marcada para as 10h, atende a um requerimento do presidente do Senado, Davi Alcolumbre. Criada em 1946, com a volta da democracia após o fim do Estado Novo, a Secretaria-Geral da Mesa é o órgão responsável por apoiar diretamente a Presidência e os parlamentares na condução do processo legislativo. A SGM dá suporte técnico às sessões no Plenário, às reuniões das comissões e aos encontros das lideranças partidárias no Senado e no Congresso Nacional. Ao longo de oito décadas, a SGM acompanhou a modernização do Parlamento: acompanhou a transição dos papéis e registros feitos à mão para o uso de sistemas eletrônicos e digitais de votação e acompanhamento de projetos. Exposição A programação do dia começa às 9h, no Salão Azul, com a abertura de uma exposição histórica e a inauguração da Sala Sarah Abrahão. Na sessão especial, ex-secretários-gerais e servidores que marcaram a história do órgão receberão homenagens. A nova sala leva o nome de Sarah Abrahão, que fez história em 1972 ao se tornar a primeira mulher a assumir o comando da Secretaria-Geral da Mesa. Lide Na segunda-feira (9), às 10h, o Senado celebrará em sessão especial os 25 anos do Lide – Grupo de Líderes Empresariais . O evento foi requerido pelo senador Eduardo Gomes (PL-TO). Fundado com o objetivo de aproximar empresários e estimular o desenvolvimento econômico, o Lide reúne lideranças empresariais de diferentes setores para promover debates, encontros, intercâmbio de experiências e oportunidades de negócios. A organização atua na articulação entre o setor privado e diferentes segmentos da sociedade, com iniciativas voltadas à discussão de temas relacionados à economia, à inovação, à gestão empresarial e ao desenvolvimento do país.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/06/plenario-celebra-80-anos-da-secretaria-geral-da-mesa-na-proxima-terca",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-06T21:20:40Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:50:48",
-      "primeira_vez_em": "2026-11-07T16:40:57"
-    },
-    "a52be33741ea09e5": {
-      "id": "a52be33741ea09e5",
-      "titulo": "Cinema Acessível Kids reuniu estudantes em cinema de Brasília",
-      "resumo": "Cerca de 350 estudantes de quatro escolas participaram, nesta sexta-feira (6), do Festival Cinema Acessível Kids, promovido em Brasília pelo Senado Federal. O festival exibiu gratuitamente o filme Divertida Mente com recursos de audiodescrição, libras e legendagem descritiva, garantindo uma experiência acessível para crianças e jovens com diferentes perfis e necessidades. Voltado a pessoas com e sem deficiência, inclusive visual ou auditiva, o projeto busca ampliar o acesso à cultura e fortalecer a inclusão e a acessibilidade por meio do cinema. Este é o quinto ano consecutivo que o Senado apoia a realização do evento em parceria com a organização Mais Criança. O Senado viabilizou parcerias, doações e apoio de outras instituições públicas. Além da sessão de cinema, a programação contou com uma oficina voltada a educadores, que abordou temas como diversidade, neurodivergência, acessibilidade e inclusão educacional. Alunos de escolas de ensino especial e regular, crianças, adolescentes e adultos com diferentes tipos de deficiência e neurodivergência participarm da programação este ano. — É sempre uma oportunidade de vivenciar essa experiência e essa convivência com as outras crianças de forma inclusiva e participativa — destacou Quézia Moreira, chefe do Serviço de Ações de Acessibilidade do Senado. Criado há 11 anos, o Festival Cinema Acessível Kids integra o programa Criança Esperança e promove experiências culturais inclusivas em diferentes cidades do país. — É uma atividade lúdica que consegue colocar numa mesma sessão crianças e jovens com e sem deficiência. São pessoas com características diferentes na mesma sessão, com a mesma oportunidade de entendimento, de acesso e de emoção que o cinema traz — afirmou o organizador do festival, Sidnei Schames. Oficina A oficina \"Agentes que transformam – diversidades invisíveis” reuniu educadores, monitores e coordenadores escolares nessa quinta-feira (5), no Senado, em Brasília. O treinamento abordou temas como diversidade, deficiências visíveis e neurodivergências. Para os participantes, a experiência apresentou novas ferramentas de inclusão. A capacitação foi um momento de e troca de conhecimentos práticos para a rotina pedagógica. — A parte mais interessante foi saber do cinema acessível com audiodescrição. Temos alunos com cegueira profunda e, com esse recurso, os alunos conseguem ter uma compreensão melhor do conteúdo. Achei a oficina maravilhosa e saímos com muito aprendizado — destacou Rose Sales, coordenadora do Instituto Revitalizando, que faz parte do Caic Tancredo Neves, de Valparaíso (GO).",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/06/cinema-acessivel-kids-reuniu-estudantes-em-cinema-de-brasilia",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-06T21:15:11Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:50:48",
-      "primeira_vez_em": "2026-11-07T16:40:57"
-    },
-    "e9846d7c9d40ed7e": {
-      "id": "e9846d7c9d40ed7e",
-      "titulo": "Segurança: assunto de todos",
-      "resumo": "Segurança: assunto de todos",
-      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/11/seguranca-assunto-de-todos",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-06T17:55:31Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:50:48",
-      "primeira_vez_em": "2026-11-07T16:40:57"
-    },
     "abdab9a9a7ce3c1c": {
       "id": "abdab9a9a7ce3c1c",
       "titulo": "16:29 Nota Paraná Programa Nota Paraná sorteia prêmios de R$ 50 mil e R$ 100 mil na segunda-feira Compartilhe:",
@@ -1869,34 +1693,6 @@
       "coletado_em": "2026-11-15T17:32:23",
       "primeira_vez_em": "2026-11-07T16:43:29"
     },
-    "89a523e52348925a": {
-      "id": "89a523e52348925a",
-      "titulo": "Ministério da Fazenda apresenta diretrizes do mercado regulado de carbono nos EUA",
-      "resumo": "Participação destacou o papel do Sistema Brasileiro de Comércio de Emissões no cumprimento das metas climáticas do Brasil",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/ministerio-da-fazenda-apresenta-diretrizes-do-mercado-regulado-de-carbono-nos-eua",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "05/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:50:45",
-      "primeira_vez_em": "2026-11-08T16:50:45"
-    },
-    "93701459f5f98a05": {
-      "id": "93701459f5f98a05",
-      "titulo": "Ministério da Fazenda conclui missão sobre mercado de carbono na China com avanços bilaterais e multilaterais",
-      "resumo": "Agenda em Wuhan consolida roteiro de cooperação com órgão regulador chinês, estudos sobre infraestrutura e aprovação de plano de trabalho da Coalizão Aberta para Mercado Regulado de Carbono",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/ministerio-da-fazenda-conclui-missao-sobre-mercado-de-carbono-na-china-com-avancos-bilaterais-e-multilaterais",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "05/11/2026",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-08T16:50:45",
-      "primeira_vez_em": "2026-11-08T16:50:45"
-    },
     "ea66422fa837639b": {
       "id": "ea66422fa837639b",
       "titulo": "Validações do Ambiente de Homologação da NT 2026.004",
@@ -1911,7 +1707,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-08T00:10:20",
+      "coletado_em": "2026-12-08T22:08:58",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     "4379728a759f423b": {
@@ -2691,7 +2487,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-08T00:10:20",
+      "coletado_em": "2026-12-08T22:08:58",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     "c37f1dad29849ecc": {
@@ -2909,7 +2705,7 @@
         "NFSe",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-08T00:10:26",
+      "coletado_em": "2026-12-08T22:09:06",
       "primeira_vez_em": "2026-11-14T16:47:06"
     },
     "770ce1a6a274fa63": {
@@ -3775,7 +3571,7 @@
         "Reforma Tributária",
         "NFSe"
       ],
-      "coletado_em": "2026-12-08T00:10:26",
+      "coletado_em": "2026-12-08T22:09:06",
       "primeira_vez_em": "2026-11-18T19:11:11"
     },
     "ec358868bb1d111d": {
@@ -4106,7 +3902,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-08T00:10:24",
+      "coletado_em": "2026-12-08T22:09:04",
       "primeira_vez_em": "2026-11-19T19:15:48"
     },
     "0cef82ae198a8bab": {
@@ -4365,7 +4161,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-08T00:10:24",
+      "coletado_em": "2026-12-08T22:09:04",
       "primeira_vez_em": "2026-11-20T18:55:00"
     },
     "2de9707b1aadc402": {
@@ -5436,7 +5232,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:12:07",
+      "coletado_em": "2026-12-08T22:10:41",
       "primeira_vez_em": "2026-11-26T19:57:42"
     },
     "cfca7871a6606ff4": {
@@ -5453,7 +5249,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-08T00:10:24",
+      "coletado_em": "2026-12-08T22:09:04",
       "primeira_vez_em": "2026-11-27T19:43:44"
     },
     "b5caaf9658b67379": {
@@ -5649,7 +5445,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:12:07",
+      "coletado_em": "2026-12-08T22:10:41",
       "primeira_vez_em": "2026-11-27T19:45:59"
     },
     "383686a39ac760ec": {
@@ -5984,7 +5780,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:26",
+      "coletado_em": "2026-12-08T22:09:06",
       "primeira_vez_em": "2026-12-02T08:21:46"
     },
     "06075eb3bd5a19e2": {
@@ -6000,7 +5796,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-08T00:10:28",
+      "coletado_em": "2026-12-08T22:09:07",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     "98e0a59def964aea": {
@@ -6014,7 +5810,7 @@
       "data_publicacao": "30/11/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:28",
+      "coletado_em": "2026-12-08T22:09:07",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     "3d0e3f16a23a44ec": {
@@ -6028,7 +5824,7 @@
       "data_publicacao": "30/11/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:28",
+      "coletado_em": "2026-12-08T22:09:07",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     "9494116a0a59006c": {
@@ -6042,7 +5838,7 @@
       "data_publicacao": "25/11/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:28",
+      "coletado_em": "2026-12-08T22:09:07",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     "84bf671cf4b22063": {
@@ -6330,7 +6126,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:25",
+      "coletado_em": "2026-12-08T22:09:05",
       "primeira_vez_em": "2026-12-03T13:00:26"
     },
     "ee94bc7511b6e841": {
@@ -6344,7 +6140,7 @@
       "data_publicacao": "02/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:28",
+      "coletado_em": "2026-12-08T22:09:07",
       "primeira_vez_em": "2026-12-03T13:00:29"
     },
     "d3393d69c9c3aabf": {
@@ -6570,7 +6366,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:34",
+      "coletado_em": "2026-12-08T22:09:15",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "8bcce2d42fae7330": {
@@ -6587,7 +6383,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:34",
+      "coletado_em": "2026-12-08T22:09:15",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "d022dbd4a680d79a": {
@@ -6605,7 +6401,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-08T00:10:34",
+      "coletado_em": "2026-12-08T22:09:15",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "48a06d52fb5e99f9": {
@@ -6621,7 +6417,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:36",
+      "coletado_em": "2026-12-08T22:09:17",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     "7d500fd98b3a838c": {
@@ -6637,7 +6433,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:39",
+      "coletado_em": "2026-12-08T22:09:19",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     "e6ac9f42c3114246": {
@@ -6654,7 +6450,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-08T00:10:41",
+      "coletado_em": "2026-12-08T22:09:21",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     "28b77a5d1fe5fa6b": {
@@ -6761,7 +6557,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:12:07",
+      "coletado_em": "2026-12-08T22:10:41",
       "primeira_vez_em": "2026-12-03T13:02:05"
     },
     "babda378d70767d7": {
@@ -6775,7 +6571,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:12:36",
+      "coletado_em": "2026-12-08T22:11:10",
       "primeira_vez_em": "2026-12-03T13:02:36"
     },
     "b5a861059ed4145a": {
@@ -6807,7 +6603,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-08T00:10:24",
+      "coletado_em": "2026-12-08T22:09:04",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "adaabc48ea021ed2": {
@@ -6821,7 +6617,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:24",
+      "coletado_em": "2026-12-08T22:09:04",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "87c2023c23028856": {
@@ -6837,7 +6633,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-08T00:10:24",
+      "coletado_em": "2026-12-08T22:09:04",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "9b63525329651863": {
@@ -6853,7 +6649,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-08T00:10:24",
+      "coletado_em": "2026-12-08T22:09:04",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "e7b1ef555ddff485": {
@@ -6870,7 +6666,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-08T00:10:24",
+      "coletado_em": "2026-12-08T22:09:04",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "188a34f7c196179c": {
@@ -6886,7 +6682,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-08T00:10:24",
+      "coletado_em": "2026-12-08T22:09:04",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "9ec0e58657cbea1c": {
@@ -6900,7 +6696,7 @@
       "data_publicacao": "04/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:28",
+      "coletado_em": "2026-12-08T22:09:07",
       "primeira_vez_em": "2026-12-04T19:30:37"
     },
     "47492154865eaa72": {
@@ -7060,7 +6856,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:34",
+      "coletado_em": "2026-12-08T22:09:15",
       "primeira_vez_em": "2026-12-04T19:30:45"
     },
     "f837df51f7d0858f": {
@@ -7162,7 +6958,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:12:36",
+      "coletado_em": "2026-12-08T22:11:10",
       "primeira_vez_em": "2026-12-04T19:33:12"
     },
     "93068d29698356a9": {
@@ -7179,7 +6975,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-08T00:10:20",
+      "coletado_em": "2026-12-08T22:08:58",
       "primeira_vez_em": "2026-12-05T18:59:50"
     },
     "71654377b08ad95c": {
@@ -7195,7 +6991,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:26",
+      "coletado_em": "2026-12-08T22:09:06",
       "primeira_vez_em": "2026-12-05T18:59:58"
     },
     "0e2ebaf94d137e91": {
@@ -7399,7 +7195,7 @@
       "data_publicacao": "07/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-08T00:10:29",
+      "coletado_em": "2026-12-08T22:09:09",
       "primeira_vez_em": "2026-12-08T00:10:29"
     },
     "fd58ae2e0b77e4b4": {
@@ -7628,7 +7424,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:34",
+      "coletado_em": "2026-12-08T22:09:15",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "64007d4dcc991ffe": {
@@ -7646,7 +7442,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-08T00:10:34",
+      "coletado_em": "2026-12-08T22:09:15",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "952c68f33cda2c6b": {
@@ -7741,6 +7537,298 @@
       ],
       "coletado_em": "2026-12-08T00:10:50",
       "primeira_vez_em": "2026-12-08T00:10:50"
+    },
+    "5cbe50ccb7de748e": {
+      "id": "5cbe50ccb7de748e",
+      "titulo": "Fazenda e Banco Mundial avançam no desenho de leilões de até R$ 18,3 bilhões em créditos fiscais para o hidrogênio de baixa emissão de carbono",
+      "resumo": "Cooperação com o Banco Mundial fortalece o desenho de procedimentos competitivos para a transformação industrial a partir da economia do hidrogênio; Consulta Pública do edital está prevista para o primeiro semestre de 2027",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-banco-mundial-avancam-no-desenho-de-leiloes-de-ate-r-18-3-bilhoes-em-creditos-fiscais-para-o-hidrogenio-de-baixa-emissao-de-carbono",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "08/12/2026",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:09",
+      "primeira_vez_em": "2026-12-08T22:09:09"
+    },
+    "3fb70a72e17ad616": {
+      "id": "3fb70a72e17ad616",
+      "titulo": "Receita Federal prorroga até domingo consulta pública sobre a regulamentação da tributação das altas rendas e dos lucros e dividendos",
+      "resumo": "As contribuições poderão ser encaminhadas até domingo (13/12)",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-ate-domingo-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "08/12/2026",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:09",
+      "primeira_vez_em": "2026-12-08T22:09:09"
+    },
+    "03e6bcdc76aab8ee": {
+      "id": "03e6bcdc76aab8ee",
+      "titulo": "Receita prorroga consulta pública sobre produtos da Zona Franca para definição das alíquotas do IPI",
+      "resumo": "Prazo inicial de 9 de dezembro foi estendido para 14 de dezembro, segunda-feira próxima",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-prorroga-consulta-publica-sobre-produtos-da-zona-franca-para-definicao-das-aliquotas-do-ipi",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "08/12/2026",
+      "impacto": "baixo",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-08T22:09:09",
+      "primeira_vez_em": "2026-12-08T22:09:09"
+    },
+    "4c0c4363c3603060": {
+      "id": "4c0c4363c3603060",
+      "titulo": "Receita Federal amplia opções de negociação e simplifica procedimentos da transação tributária",
+      "resumo": "Novas medidas trazem mais flexibilidade para quitar débitos e regularizar a situação fiscal, ampliam o alcance da negociação e fortalecem a segurança dos acordos",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-opcoes-de-negociacao-e-simplifica-procedimentos-da-transacao-tributaria",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "08/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:09",
+      "primeira_vez_em": "2026-12-08T22:09:09"
+    },
+    "85e6b3bf4c063926": {
+      "id": "85e6b3bf4c063926",
+      "titulo": "Brasil e Japão avançam na cooperação aduaneira para reconhecimento mútuo do programa Operador Econômico Autorizado (OEA) dos dois países",
+      "resumo": "Iniciativa representa mais um passo no fortalecimento da cooperação bilateral em matéria de facilitação do comércio e segurança da cadeia de suprimentos internacional",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-e-japao-avancam-na-cooperacao-aduaneira-para-reconhecimento-mutuo-do-programa-operador-economico-autorizado-oea-dos-dois-paises",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "08/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:09",
+      "primeira_vez_em": "2026-12-08T22:09:09"
+    },
+    "01a27fd4f4a2cc65": {
+      "id": "01a27fd4f4a2cc65",
+      "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
+      "resumo": "Em Brasília, o secretário Robinson Barreirinhas e o assessor do ministro da Fazenda João Nobre apresentaram a criadores de conteúdo os efeitos esperados da Reforma, como cashback de cerca de R$ 10 bilhões para a população de baixa renda, simplificação de cadastros e desoneração da indústria",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "08/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária"
+      ],
+      "coletado_em": "2026-12-08T22:09:09",
+      "primeira_vez_em": "2026-12-08T22:09:09"
+    },
+    "b265d46feee1a766": {
+      "id": "b265d46feee1a766",
+      "titulo": "Brasil anuncia emissão de títulos no mercado doméstico chinês",
+      "resumo": "Emissão está em linha com o Plano Anual de Financiamento 2026",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/brasil-anuncia-emissao-de-titulos-no-mercado-domestico-chines",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "08/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:09",
+      "primeira_vez_em": "2026-12-08T22:09:09"
+    },
+    "c6079f5dcec37353": {
+      "id": "c6079f5dcec37353",
+      "titulo": "Reginauro se despede do Senado e pede continuidade de seus projetos",
+      "resumo": "O senador Sargento Reginauro (PSDB-CE) se despediu da Casa nesta terça-feira (8), durante pronunciamento no Plenário. Ela havia assumido o cargo em agosto, por ser suplente de Eduardo Girão (CE). Em tratamento contra um câncer, Sargento Reginauro relatou a sua experiência com a doença. — Estou saindo de uma semana de internação, mas consegui autorização para estar aqui para este momento. (...) Eu sou paciente oncológico há seis anos. Descobri um linfoma em 2020, fiz transplante autólogo, tratamento, fui curado. Quatro anos depois, o câncer retornou, fiz tratamento novamente, houve uma nova cura, e ano passado a doença retornou novamente, a mais agressiva de todas até agora. Fiz um novo transplante, estou em tratamento na rede privada. O senador lembrou que apresentou um projeto de lei que permite que editais de licitação exijam um percentual mínimo de trabalhadores que sejam pessoas com câncer (PL 5.177/2026) e outro para regulamentar a profissão de optometrista (PL 5.471/2026). Ele pediu que os colegas de Casa deem continuidade à análise dessas propostas. Ao comentar a importância do cargo de senador, ele disse que \"a competência e a responsabilidade que pesam sobre aqueles que assumem este mandato é imensa\".",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reginauro-se-despede-do-senado-e-pede-continuidade-de-seus-projetos",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-08T21:51:26Z",
+      "impacto": "médio",
+      "tags": [
+        "SPED"
+      ],
+      "coletado_em": "2026-12-08T22:09:12",
+      "primeira_vez_em": "2026-12-08T22:09:12"
+    },
+    "2666aac109cbfb7c": {
+      "id": "2666aac109cbfb7c",
+      "titulo": "Padrão de segurança para motoristas profissionais vai à sanção",
+      "resumo": "Os padrões de segurança e saúde dos motoristas profissionais, em relação aos veículos conduzidos por eles, terão como parâmetro as especificações dos fabricantes do veículo, homologadas pela autoridade competente, e deverão seguir também as demais normas de segurança e saúde no trabalho. É o que estabelece o Projeto de Lei (PL) 1.134/2025, aprovado pelo Plenário do Senado em regime de urgência nesta terça-feira (8). O texto segue para sanção presidencial. Na prática, o projeto define quais regras de segurança (como peso máximo) valem para os veículos conduzidos por motoristas profissionais (a exemplo dos caminhoneiros e operadores de máquinas), especialmente quando trabalham dentro de propriedades privadas, como fazendas. No transporte de cargas dentro das propriedades rurais (para levar a safra do campo até o armazém, por exemplo), caminhões e máquinas agrícolas muitas vezes carregam um peso ou têm um tamanho maior do que o permitido nas estradas públicas. Em alguns casos, essas restrições feitas para a via pública são aplicadas nas áreas privadas, mesmo quando o veículo está operando dentro da capacidade técnica para a qual foi fabricado. Isso obriga as empresas a dividirem a carga em mais viagens. Com o projeto, as especificações do fabricante passam a ser o parâmetro para avaliar a estrutura, a capacidade de carga e a segurança do veículo. O texto aprovado, no entanto, ressalva que continuam valendo todas as demais normas de saúde e segurança do trabalho, como manutenção, conservação do veículo, exames médicos do motorista e proteção contra ruído ou vibração. Também continua liberada a instalação de rastreadores e sistemas de monitoramento contra roubos. Alteração O projeto do deputado Reginaldo Lopes (PT-MG) acrescenta o artigo 67-F ao Código de Trânsito Brasileiro, no capítulo que trata dos motoristas profissionais. O texto recebeu relatório favorável do senador Laércio Oliveira (PP-SE), que alterou a redação aprovada anteriormente na Câmara dos Deputados. O texto original previa que o padrão de segurança dos motoristas em relação aos veículos deveria seguir \"exclusivamente\" as especificações técnicas do fabricante (homologadas pelos órgãos de trânsito). A principal mudança entre o texto da Câmara e a versão do Senado está na remoção da palavra \"exclusivamente\" e na inclusão explícita da exigência de respeito às demais normas de segurança e saúde no trabalho, eliminando brechas jurídicas que poderiam reduzir a proteção aos motoristas. Para Laércio, a palavra \"exclusivamente\" poderia ser usada como brecha para ignorar leis trabalhistas (como limites de ruído, calor e vibração na cabine) ou impedir a instalação de equipamentos extras de segurança, como rastreadores de carga. — O projeto promove, portanto, segurança jurídica. Ao vincular a avaliação às especificações de fabricação homologadas, reduz o espaço para exigências casuísticas ou incompatíveis com as características técnicas do equipamento. A medida beneficia o produtor, que passa a conhecer previamente os parâmetros aplicáveis; o motorista, que terá como referência limites técnicos verificáveis; e a fiscalização, que poderá apoiar sua atuação em documentação reconhecida pelo Sistema Nacional de Trânsito — disse o relator. Laércio Oliveira disse ainda que a proposta é particularmente relevante para o setor agropecuário, no qual a movimentação interna da safra constitui etapa necessária do processo produtivo. Para o relator, a imposição automática dos limites próprios das rodovias a percursos internos pode obrigar ao fracionamento desnecessário da carga, aumentar o número de viagens, elevar custos, consumir mais combustível e ampliar a exposição de trabalhadores e equipamentos, sem ganho comprovado de segurança quando o veículo permanece dentro de seus limites técnicos.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/padrao-de-seguranca-para-motoristas-profissionais-vai-a-sancao",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-08T21:26:19Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:12",
+      "primeira_vez_em": "2026-12-08T22:09:12"
+    },
+    "131ef529bf31d451": {
+      "id": "131ef529bf31d451",
+      "titulo": "Em sessão no Senado, prefeitos pedem reforma do pacto federativo",
+      "resumo": "Prefeitos de todo o país, convidados a uma sessão de debates temáticos no Senado nesta terça-feira (8), defenderam a revisão dos critérios de distribuição das receitas públicas e maior participação da União e dos estados no financiamento dos serviços municipais. Entre as principais preocupações manifestadas na sessão estão o subfinanciamento da saúde, da assistência social, do transporte coletivo e da segurança pública, além dos impactos da reforma tributária e da adoção da escala de trabalho 5x2 sobre as contas municipais. Promovida a pedido do presidente do Senado, Davi Alcolumbre (RQS 826/2026), a sessão atendeu a demandas da Frente Nacional de Prefeitas e Prefeitos (FNP). Os gestores reivindicaram maior participação dos municípios nas decisões legislativas e a criação de um espaço permanente de diálogo com o Senado. Ao final do encontro, o presidente da FNP e prefeito de Porto Alegre, Sebastião Melo, entregou um documento com as reivindicações da entidade. O senador Nelsinho Trad (PSD-MS), que presidiu a sessão, reafirmou o compromisso com a agenda municipalista. Ex-prefeito de Campo Grande e ex-vice-presidente regional da FNP, o senador se colocou à disposição para intermediar o diálogo dos gestores municipais com as lideranças partidárias, o governo federal e o Congresso Nacional. — O municipalismo é uma causa que deve estar acima das divergências partidárias. As necessidades de uma cidade não mudam em função do partido do seu prefeito — afirmou Nelsinho. O senador Esperidião Amin (PP-SC), que foi prefeito de Florianópolis duas vezes, sugeriu a adoção de indicadores de bem-estar da população na avaliação das políticas públicas municipais. Como referência, citou o índice de Felicidade Nacional Bruta (FNB), que privilegia aspectos como as relações sociais e a qualidade do meio ambiente, e não o crescimento da economia. — A Felicidade Nacional Bruta tem que ser um objetivo mensurável, não apenas idealizado, de quem administra as cidades do Brasil — sugeriu Amin. Pacto federativo Sebastião Melo criticou a concentração de recursos na União e a crescente transferência de responsabilidades aos municípios sem a correspondente contrapartida financeira. Segundo ele, a ampliação das atribuições municipais não foi acompanhada de mudanças na repartição das receitas tributárias, e os municípios precisam ser ouvidos antes da aprovação de propostas que aumentem suas responsabilidades. — Talvez a reforma mais importante que o Brasil tenha hoje seja a reforma federativa. Esse modelo precisa ser revisitado — disse Melo. O prefeito de São Vicente (SP), Kayo Amado, apresentou um diagnóstico da FNP com base nos Indicadores de Financiamento e Equidade Municipal, que mostram as desigualdades na distribuição das receitas municipais. Segundo o levantamento, entre 2000 e 2025, o número de brasileiros que vivem nos 20% dos municípios com menor receita por habitante passou de 39 milhões para 93 milhões. A receita anual média desse grupo é de R$ 5 mil por habitante, enquanto nos municípios com mais recursos chega a R$ 15 mil. Amado associou a menor disponibilidade de recursos a indicadores desfavoráveis de educação e segurança pública, além de dificuldades no acesso a linhas de crédito e no enfrentamento dos riscos climáticos. — Não há como pensar o Brasil se não pensarmos uma distribuição justa de recursos — resumiu Amado. O prefeito de Valparaíso de Goiás, Marcus Vinícius Mendes Ferreira, defendeu a revisão dos critérios de distribuição do Fundo de Participação dos Municípios (FPM) e a destinação de uma parcela adicional de 1,5% aos municípios subfinanciados. Segundo ele, o rápido crescimento populacional das cidades metropolitanas não tem sido acompanhado pelo aumento proporcional das receitas municipais. A prefeita de Juiz de Fora (MG), Margarida Salomão, propôs a inclusão do Conselho da Federação na Constituição, a regulamentação do Conselho de Gestão Fiscal, previsto na Lei de Responsabilidade Fiscal (LRF), e a participação das entidades representativas dos municípios nas deliberações dos ministérios. — Nós não queremos apenas ser quem recebe tarefas a cumprir. Nós queremos ser quem também participa da definição dessas tarefas — declarou a prefeita. O prefeito de Niterói (RJ), Rodrigo Neves, pediu a aprovação da PEC 253/2016, que permite às entidades de representação nacional dos municípios apresentar ações diretas de inconstitucionalidade (ADIs) e ações declaratórias de constitucionalidade (ADCs) no Supremo Tribunal Federal (STF). A proposta já foi aprovada pelo Senado, em 2016, e aguarda votação na Câmara dos Deputados. O prefeito de Florianópolis, Topázio Silveira Neto, sugeriu a criação de uma comissão especial no Senado que se reúna mensalmente para discutir as demandas municipais. Arrecadação O prefeito de Curitiba, Eduardo Pimentel, defendeu que a regulamentação da reforma tributária preserve a arrecadação dos estados e municípios sem aumentar a carga tributária. Ele pediu ao Senado que não fixe em 11,3% a alíquota da Contribuição sobre Bens e Serviços (CBS), percentual calculado pelo Tribunal de Contas da União (TCU). Segundo Pimentel, essa alíquota pode representar um acréscimo de quase R$ 50 bilhões à arrecadação da União, comprometendo o espaço fiscal dos estados e municípios antes da entrada em vigor, em 2029, do Imposto sobre Bens e Serviços (IBS), de competência estadual e municipal. Para o prefeito, um eventual excedente deveria ser revertido em redução da carga tributária ou preservado para os demais entes federativos. — Neutralidade, portanto, é manter a arrecadação e preservar a responsabilidade fiscal, sem avançar contra o contribuinte nem contra os estados e municípios — argumentou. O prefeito de Petrolina (PE), Simão Durando, cobrou a regulamentação da compensação financeira aos municípios pelas perdas de arrecadação causadas pela ampliação da faixa de isenção do Imposto de Renda para quem recebe até R$ 5 mil mensais. Segundo o prefeito, nas 30 maiores cidades, as perdas com a arrecadação do imposto somaram R$ 560 milhões entre janeiro e agosto de 2026, na comparação com o mesmo período de 2025. O artigo 4º da Lei 15.270, de 2025, prevê a compensação das perdas por meio do aumento dos repasses do FPM e, caso esses recursos sejam insuficientes, de repasses trimestrais da União, observados os limites previstos na legislação. Durando afirmou que a compensação ainda não foi regulamentada. Ajuste fiscal O prefeito de Goiânia, Sandro Mabel, defendeu a redução das despesas públicas para melhorar a repartição dos recursos entre os entes federativos. Sebastião Melo, por sua vez, propôs o corte de privilégios no serviço público e medidas de estímulo ao crescimento econômico, como a garantia de segurança jurídica e a agilização do licenciamento ambiental. — Se não tiver crescimento econômico, não tem proteção social — afirmou Melo. O presidente da FNP também defendeu a revisão das vinculações orçamentárias para dar mais autonomia aos gestores municipais. Entre as possibilidades levantadas está a unificação dos orçamentos da saúde e da educação. Já o prefeito de Cuiabá, Abilio Brunini, manifestou preocupação com os impactos das medidas de ajuste fiscal do governo federal sobre o planejamento orçamentário dos municípios. Segundo ele, a incerteza quanto aos repasses federais compromete a execução das ações previstas no Orçamento de 2027 e pode exigir aportes adicionais de recursos próprios das prefeituras. Alta dos serviços Os impactos da escala de trabalho 5x2 sobre os serviços municipais preocupam os prefeitos. Segundo Eduardo Pimentel, a mudança na jornada pode elevar entre R$ 300 milhões e R$ 400 milhões as despesas de Curitiba com serviços como limpeza urbana e transporte coletivo. — Nós não estamos aqui discutindo o direito do trabalhador (...). É como e quem pagará essa conta, a transição que é necessária a ser feita para que isso aconteça — ponderou Pimentel. Além do impacto financeiro, Sebastião Melo apontou dificuldades na contratação de motoristas e criticou a falta de diálogo com os gestores municipais durante a discussão da medida. Os prefeitos também defenderam uma política nacional de transporte coletivo, com financiamento compartilhado entre União, estados e municípios. Entre as medidas propostas por Pimentel estão a retomada da desoneração da folha de pagamentos, incentivos fiscais para a compra de ônibus, inclusive elétricos, e subsídios federais para o custeio das gratuidades. A prefeita de Campo Grande, Adriane Lopes, criticou a dependência de emendas parlamentares para o custeio do serviço, por não garantirem a continuidade da política pública. — Nós precisamos criar um fundo nacional para o transporte público e defender essa pauta que traz dignidade, inclusão e desenvolvimento para os nossos municípios — defendeu Adriane. A prefeita de Aracaju, Emília Corrêa, defendeu a tarifa zero, mas ressaltou a necessidade de aportes da União e dos estados para viabilizar a medida sem comprometer outras políticas públicas municipais. O prefeito de Uberlândia (MG), Paulo Sérgio Ferreira, reivindicou fontes permanentes de financiamento para a gratuidade do transporte público aos fins de semana e feriados, prevista na PEC 18/2026. Também cobrou critérios transparentes para a distribuição dos recursos e a regulamentação do financiamento compartilhado previsto no marco legal do transporte coletivo. Tabela do SUS Sebastião Melo e Simão Durando criticaram a defasagem dos valores da tabela do Sistema Único de Saúde (SUS), que, segundo os prefeitos, tem exigido aportes cada vez maiores dos municípios. — A doença do cidadão não espera uma revisão da tabela do SUS — afirmou Durando. A prefeita de Lages (SC), Carmen Zanotto, propôs o reajuste anual dos valores pagos pelo SUS por serviços ambulatoriais, como consultas especializadas, exames e fisioterapia. Ela cobrou do Ministério da Saúde mais agilidade na habilitação de serviços, especialmente unidades de terapia intensiva (UTIs) e unidades de atendimento em saúde mental. Adriane Lopes chamou a atenção para a pressão sobre os orçamentos das capitais, que atendem também moradores de outros municípios. Segundo ela, Campo Grande destina 28% do orçamento à saúde. — Estamos chegando a 1 milhão de habitantes, mas atendemos 1,6 milhão de pessoas. E essa realidade não é só da nossa cidade, essa realidade é das grandes cidades do nosso país — relatou. A senadora eleita Marília Campos (PT-MG), ex-prefeita de Contagem (MG), afirmou que a insuficiência do financiamento compartilhado da saúde tem levado os municípios a comprometer parcelas cada vez maiores de suas receitas com o setor. Segundo ela, enquanto a média nacional de aplicação de recursos municipais na saúde é de 24%, há cidades que destinam mais de 30%, ante o mínimo constitucional de 15%. O prefeito de Campinas (SP), Dário Saadi, criticou a crescente participação das emendas parlamentares no financiamento federal da saúde e a falta de critérios de distribuição que considerem as desigualdades entre os municípios. Segundo dados apresentados pelo prefeito, os 20% dos municípios com menor receita por habitante receberam R$ 87 por pessoa em emendas destinadas à saúde, ante R$ 102 nos demais municípios. Assistência social Topázio Silveira Neto chamou a atenção para a pressão do crescimento populacional sobre os serviços públicos municipais. Segundo ele, Florianópolis ganhou 128 mil habitantes em 12 anos, o equivalente a cerca de 10 mil novos moradores por ano. Diante da crescente demanda por atendimento a mulheres vítimas de violência, crianças, idosos e pessoas em situação de rua, o prefeito defendeu a aprovação da PEC 7/2026, que estabelece percentuais mínimos de financiamento do Sistema Único de Assistência Social (Suas). Carmen Zanotto, de Lages, pediu que o Senado vote a matéria ainda neste ano. A ampliação dos recursos destinados à assistência social também foi reivindicada por Adriane Lopes, de Campo Grande, que ressaltou a importância desses serviços para a redução das desigualdades sociais. Violência Emília Corrêa cobrou recursos para o enfrentamento ao feminicídio, especialmente para a estruturação e a manutenção de centros de referência de atendimento à mulher, casas-abrigo e equipes multidisciplinares. A prefeita de Aracaju também pediu mais rapidez da Justiça Eleitoral na tramitação de ações penais relacionadas à violência política de gênero, para garantir a proteção e o livre exercício dos mandatos de vereadoras e prefeitas. A violência política contra as mulheres também foi abordada por Adriane Lopes, que defendeu a mobilização das gestoras municipais junto ao Congresso Nacional. — Represento aqui a voz das prefeitas, mulheres que sofrem violência política continuamente, mas que não desistem, que fazem enfrentamento e que levantam a voz para aqueles que mais precisam, os mais vulneráveis — disse Adriane Lopes. O prefeito de Juazeiro (BA), Andrei Gonçalves, defendeu que a regulamentação da Emenda Constitucional 142, de 2026, que trata da segurança pública, considere as desigualdades na capacidade de financiamento dos municípios. Segundo dados apresentados por ele, nos 20% dos municípios com menor receita por habitante, a taxa de homicídios é de 24,3 por 100 mil habitantes, ante 13,6 nos municípios com mais recursos. Gonçalves afirmou que, das 50 cidades mais violentas do país, 46 enfrentam subfinanciamento. — A violência tem causas complexas, mas o subfinanciamento limita nossa capacidade de prevenção — observou Gonçalves. O prefeito ressaltou a importância dos investimentos em iluminação pública, ordenamento urbano, educação em tempo integral, assistência social, cultura, esporte e atuação das guardas municipais para a prevenção da violência. O prefeito do Rio de Janeiro, Eduardo Cavaliere, defendeu a formulação de uma política nacional de atuação das guardas municipais, com a padronização dos protocolos de abordagem e dos armamentos, acompanhada de recursos para sua implementação. Clima O prefeito de Montes Claros (MG), Guilherme Guimarães, defendeu mais investimentos federais na prevenção de desastres naturais e na construção de barragens para garantir água nos períodos de estiagem. Apontou deficiências na estrutura do Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden), como radares desligados e problemas nas estações meteorológicas. — Nós temos que cada vez mais buscar formas para prevenir esses desastres, que serão cada vez mais comuns — alertou Guimarães. Guimarães pediu a aprovação da PEC 44/2023, que destina parte dos recursos das emendas parlamentares e do Orçamento da União a ações de prevenção e recuperação de desastres. Segundo o diagnóstico apresentado por Kayo Amado, 75% dos municípios com menor receita por habitante apresentam risco climático alto ou muito alto, ante 48% daqueles com mais recursos. O prefeito apontou dificuldades no acesso a linhas de crédito para obras de drenagem e contenção de encostas.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/em-sessao-no-senado-prefeitos-pedem-reforma-do-pacto-federativo",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-08T20:55:06Z",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-08T22:09:12",
+      "primeira_vez_em": "2026-12-08T22:09:12"
+    },
+    "026226944b448256": {
+      "id": "026226944b448256",
+      "titulo": "Comissão autoriza empréstimo de US$ 53 milhões do BID para o Piauí",
+      "resumo": "A Comissão de Assuntos Econômicos (CAE) aprovou, nesta terça-feira (8), autorização para empréstimo de US$ 53 milhões do Banco Interamericano de Desenvolvimento (BID) para o estado do Piauí, com garantia da União. O dinheiro deve ser usado na modernização da gestão fiscal do estado. O texto segue para o Plenário na forma de um projeto de resolução, juntamente com pedido de urgência. A mensagem com pedido de autorização (MSF 67/2026) encaminhada pela Presidência da República recebeu apoio do relator, senador Veneziano Vital do Rêgo (MDB-PB). O financiamento ocorre no âmbito do Programa de Modernização da Gestão Fiscal (Profisco III), promovido pelo governo federal para auxiliar os estados no setor. O projeto prevê a modernização dos sistemas de informação, a digitalização de processos administrativos e o aperfeiçoamento dos mecanismos de arrecadação, fiscalização e controle dos gastos públicos. A iniciativa busca aumentar a arrecadação, melhorar a gestão das despesas e contribuir para o equilíbrio das contas públicas do estado. O financiamento prevê uma contrapartida de US$ 5,3 milhões do estado e deverá ser pago em 222 meses, após carência de até 72 meses. A previsão é de que os recursos sejam liberados entre 2026 e 2030.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/comissao-autoriza-emprestimo-de-us-53-milhoes-do-bid-para-o-piaui",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-08T19:39:02Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:12",
+      "primeira_vez_em": "2026-12-08T22:09:12"
+    },
+    "7cf1bdc08fab1ebc": {
+      "id": "7cf1bdc08fab1ebc",
+      "titulo": "Camaragibe (PE) poderá ter crédito de US$ 50 milhões para obras de infraestrutura",
+      "resumo": "A Comissão de Assuntos Econômicos (CAE) aprovou nesta terça-feira (8) autorização para o município de Camaragibe (PE) contratar empréstimo de até US$ 50 milhões com a Corporação Andina de Fomento (CAF), para obras de infraestrutura e mobilidade urbana da cidade. O texto recebeu parecer favorável do senador Fernando Dueire (PSD-PE) e agora segue para o Plenário. O pedido de autorização da operação, encaminhado ao Senado pela Presidência da República (MSF 69/2026), recebeu apoio do relator, o senador Fernando Dueire (PSD-PE). Segundo ele, a prefeitura fará obras de saneamento básico, mobilidade, melhoria de espaços públicos, preservação do meio ambiente e resiliência climática. — [O financiamento] inclui obras, equipamentos e ações nas áreas de reabilitação urbana; ampliação do sistema de drenagem urbana; implantação de ciclovias; recuperação de áreas de risco; e transformação digital e videomonitoramento, entre outras ações previstas no contrato — disse. O município prevê investir US$ 12,5 milhões em recursos próprios, o que eleva o valor total previsto para o programa a US$ 62,5 milhões. O empréstimo conta com garantia da União e ocorre no âmbito do Programa de Desenvolvimento e Mobilidade Urbana de Camaragibe. Os recursos serão liberados gradualmente entre 2026 e 2030, segundo o cronograma apresentado ao Tesouro Nacional. O empréstimo terá carência de cinco anos e meio, contados da assinatura do contrato. Depois desse período, o município terá 12 anos e meio para quitar o valor emprestado, com pagamentos semestrais. A operação tem garantia da União; por isso é necessária a autorização do Senado.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/camaragibe-pe-podera-ter-credito-de-us-50-milhoes-para-obras-de-infraestrutura",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-08T19:39:07Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:12",
+      "primeira_vez_em": "2026-12-08T22:09:12"
+    },
+    "783f5b0f16639507": {
+      "id": "783f5b0f16639507",
+      "titulo": "Avança incentivo fiscal a empresa que capacita empregados jovens em TI",
+      "resumo": "Empresas que promoverem a capacitação de empregados entre 18 e 29 anos em tecnologia da informação e comunicação poderão deduzir até 5% do Imposto de Renda devido. Foi o que aprovou a Comissão de Assuntos Econômicos (CAE) nesta terça-feira (8). O projeto de lei (PL 3.040/2025) segue para a Câmara dos Deputados, exceto se houver requerimento para votação no Plenário do Senado. Os programas de capacitação deverão ser desenvolvidos e executados em parceria com instituições públicas de ensino superior, institutos federais de educação, escolas técnicas públicas estaduais ou municipais ou com os Serviços Nacionais de Aprendizagem Industrial (Senai) e do Transporte (Senat). O relator da proposta, senador Fernando Dueire (PSD-PE), afirmou que um dos principais entraves ao crescimento da produtividade no Brasil é a escassez de trabalhadores qualificados em tecnologia da informação. Para ele, a parceria obrigatória com instituições como Senai e Senat pode assegurar a qualidade da formação, disse. — Empresas frequentemente subinvestem em treinamento técnico especializado quando o retorno sobre o investimento é incerto. Um incentivo fiscal reduz o custo marginal do treinamento e tende a aumentar o investimento privado na formação profissional, especialmente nos setores de rápida transformação tecnológica. O projeto foi apresentado pelo senador Marcelo Castro (MDB-PI). A reunião foi conduzida pelo senador Renan Calheiros (MDB-AL). Regras Pelo texto, poderão ser deduzidos custos diretos com a execução dos programas, incluindo material didático, instrutores e infraestrutura, remuneração dos empregados durante o período de capacitação e pagamentos efetuados em acordos de cooperação técnica ou convênio. A empresa deve ser tributada com base no lucro real, e a renúncia fiscal do governo federal não pode ultrapassar R$ 100 milhões por ano. Os programas de capacitação devem ser em temas como programação, desenvolvimento de software e inteligência artificial, entre outros. Dueire acatou emenda do senador Esperidião Amin (PP-SC) para incluir estudos sobre a indústria 4.0 entre os cursos elegíveis. O termo se refere à indústria que utiliza sistemas cibernéticos e físicos em conjuntos para monitorar a produção, fazer testes em simulações virtuais e tomar decisões descentralizadas. Audiências públicas A CAE fará audiências públicas para debater as avaliações elaboradas pelo Ministério da Fazenda sobre a redução das alíquotas do Imposto de Importação com o fim da chamada taxa das blusinhas — isenção do tributo em compras internacionais de até US$ 50 (Lei 15.502, de 2026). O requerimento para os debates (REQ 136/2026 - CAE) é do senador Esperidião Amin. A comissão também fará audiência pública para debater o PL 2.531/2021, que cria um piso salarial nacional para cargos de apoio administrativo e operacional da educação básica. O pedido (REQ 139/2026 - CAE) é da senadora Leany Lemos (PSB-DF). Também foi aprovado requerimento do senador Hamilton Mourão (Republicanos-RS) para que o Tribunal de Contas da União (TCU) fiscalize a contratação de seguros em grandes projetos de infraestrutura e concessões federais (REQ 34/2026 - CAE).",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/avanca-incentivo-fiscal-a-empresa-que-capacita-empregados-jovens-em-ti",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-08T19:20:03Z",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:12",
+      "primeira_vez_em": "2026-12-08T22:09:12"
+    },
+    "9b39a084e16681fd": {
+      "id": "9b39a084e16681fd",
+      "titulo": "Após 40 anos no Congresso, Paim é elogiado por firmeza, cortesia e boa política",
+      "resumo": "Completando quatro décadas no Congresso Nacional — com quatro mandatos na Câmara dos Deputados e três no Senado —, o senador Paulo Paim (PT-RS), 76 anos, foi homenageado em sessão especial nesta terça-feira (8). Ao elogiarem Paim, seus colegas no Senado ressaltaram que sua atuação parlamentar foi marcada por firmeza, cortesia e boa política. Paim, que decidiu não disputar a eleição de 2026, deixará o Senado em janeiro, encerrando uma trajetória parlamentar marcada pela defesa dos direitos humanos. O requerimento para a solenidade foi apresentado pelo senador Alessandro Vieira (MDB-SE). Ele ressaltou que é fundamental homenagear Paim antes que o senador gaúcho termine seu mandato. Em uma referência ao título do livro Política com Alma, de autoria de Paim, Alessandro afirmou que o homenageado sempre fez “política com alma”, atuando com uma gentileza que \"fará falta pelos corredores da Casa\". — Esse é o melhor resumo da sua trajetória (...). Uma de suas marcas mais importantes foi construir leis em defesa de segmentos pouco representados da sociedade e muitas vezes invisíveis para o poder público. É o caso dos estatutos da Pessoa Idosa, da Pessoa com Deficiência e da Igualdade Racial, este último uma das principais conquistas legislativas do movimento negro brasileiro — frisou Alessandro. Também é de Paim a autoria do projeto de lei que deu origem à Política Nacional de Cuidado Integral às Pessoas com Doença de Alzheimer e Outras Demências. Além disso, ele foi relator de uma proposta que atualizou a Lei de Cotas (que beneficiou e reconheceu os quilombolas, entre outras medidas). Bandeiras Eleito deputado federal pela primeira vez em 1986, Paulo Paim apresentou, ao longo de suas atividades no Congresso, mais de 1,5 mil projetos, dos quais 164 se tornaram leis. Em 1987 e 1988, ele ajudou a elaborar a Constituição. Integrou a bancada negra da Constituinte e participou das atividades da Subcomissão dos Direitos dos Trabalhadores e dos Servidores Públicos. Paim defendeu bandeiras como a jornada semanal de 40 horas, o direito de greve, a estabilidade no emprego e a anistia aos perseguidos políticos. Ele também propôs e presidiu a CPI da Previdência, cujo relatório final foi aprovado por unanimidade. Na sessão especial desta terça-feira, foi apresentado um trecho de um documentário sobre Paulo Paim, produzido pela TV Senado, cuja estreia está prevista para março de 2027. Uma reportagem especial da Agência Senado também destaca a sua atuação como parlamentar. Produtividade e cortesia Várias autoridades reiteraram que a atuação de Paim se caracterizou pela firmeza e pela cortesia, bem como por um alto volume de produção legislativa. Entre elas, os senadores Humberto Costa (PT-PE), Wellington Fagundes (PL-MT), Eliziane Gama (PSD-MA), Rogério Carvalho (PT-SE), Soraya Thronicke (PSB-MS), Fernando Dueire (PSD-PE), Randolfe Rodrigues (PT-AP), a senadora recém-eleita Marília Campos (PT-MG) e a coordenadora da Frente Parlamentar Mista Antirracismo, deputada federal Dandara Tonantzin (PT-MG). A diretora-geral do Senado, Ilana Trombka, salientou as ações de enfrentamento ao preconceito e a importância da atuação de Paim ao defender a população negra e o Rio Grande do Sul. Ao citar episódios da história do senador, Ilana lembrou que ele foi o primeiro homem negro do estado gaúcho a ocupar uma cadeira no Senado. Durante a cerimônia, Paulo Paim recebeu a insígnia de admissão na Ordem do Congresso Nacional, no grau de Grande Oficial. Essa condecoração foi instituída pelo Decreto Legislativo 70, de 23 de novembro de 1972. Em discurso emocionado, o senador disse que diversas legislações importantes para o país só foram aprovadas porque tiveram o apoio de autoridades como o presidente do Congresso Nacional, Davi Alcolumbre; o presidente da República, Luiz Inácio Lula da Silva; e o presidente do Tribunal Superior do Trabalho (TST) e do Conselho Superior da Justiça do Trabalho (CSJT), Luiz Philippe Vieira de Mello Filho. Paim observou que foi por meio do diálogo que se tornou possível aprovar, no Parlamento, tantas leis relevantes para o país ao longo dos últimos 40 anos. — Direitos humanos não têm fronteiras, e eu sou um homem de corpo, alma e coração dos direitos humanos. Agradeço a todos os que aqui estiveram, seja nas galerias, no Plenário, no cafezinho [dos senadores], ao pessoal terceirizado, às autoridades que aqui passaram. Enfatizo a importância da defesa das causas do mundo do trabalho, a defesa da soberania e da liberdade porque, somente com liberdade e com soberania conseguimos manter viva a chama da democracia — declarou ele. Ao homenagear Paim, o senador Esperidião Amin (PP-SC) leu um trecho do livro Política com Alma que, ressaltou ele, deve nortear as ações das autoridades de todo o país: “O Brasil somente será uma nação verdadeiramente justa quando reconhecer, respeitar e valorizar a contribuição histórica do povo negro”. — Este é o seu legado. E tudo isso, Paim, faz parte de sua luta, do seu exemplo e, acima de tudo, da sua forma de fazer política com amor. Você nunca agrediu pessoas; você agrediu e lutou contra os moinhos das injustiças, dos erros e dos equívocos a serem corrigidos — enfatizou Esperidião Amin. O senador Jayme Campos (União-MT) sublinhou que Paim exerceu a vida pública com retidão, coerência e compromisso com as boas práticas. E acrescentou que os 40 anos de Parlamento vivenciados por Paim são um “exemplo de boa política, que dignifica a vida pública e coloca os interesses da população acima das divergências partidárias”. — Tive o privilégio de conviver com Vossa Excelência [dirigindo-se a Paim], sempre me espelhando na sua pessoa, porque entendo e vejo na pessoa de Paulo Paim um dos homens mais sérios e trabalhadores na defesa do interesse do povo brasileiro e, particularmente, da classe trabalhadora — disse Jayme. A solenidade também contou com as presenças da diretora de Articulação Interfederativa no Ministério da Igualdade Racial, Isadora Bispo dos Santos; da jurista e primeira mulher negra a integrar o Tribunal Superior Eleitoral, Edilene Lôbo; do vice-presidente do Sindicato Nacional dos Auditores Fiscais do Trabalho, Bob Everson Carvalho Machado; da ex-ministra Matilde Ribeiro, que esteve à frente da Secretaria Especial de Políticas de Promoção da Igualdade Racial entre 2003 e 2008; do secretário da Comissão de Direitos Humanos e Legislação Participativa do Senado (CDH), Dimitri Martin Stepanenko; além de embaixadores, encarregados de negócios e representantes diplomáticos de países como Indonésia, Palestina e Reino Unido.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/apos-40-anos-no-congresso-paim-e-elogiado-por-firmeza-cortesia-e-boa-politica",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-08T18:36:06Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:12",
+      "primeira_vez_em": "2026-12-08T22:09:12"
+    },
+    "733dcfa91b316e63": {
+      "id": "733dcfa91b316e63",
+      "titulo": "Nota fiscal errada pode ter correção com as novas regras",
+      "resumo": "Decreto nº 13.194/2026 estabelece condições para corrigir documentos fiscais após a entrega de produtos ou serviços",
+      "link": "https://jornalcontabil.com.br/noticia/nota-fiscal-errada-pode-ter-correcao-com-as-novas-regras/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 08 Dec 2026 20:21:51 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:29",
+      "primeira_vez_em": "2026-12-08T22:09:29"
+    },
+    "b20b88fb1cf6fe78": {
+      "id": "b20b88fb1cf6fe78",
+      "titulo": "13º salário: 2ª parcela deve ser paga até 18 de dezembro",
+      "resumo": "Empresas precisam revisar cálculos, descontos e obrigações para evitar multas e problemas trabalhistas",
+      "link": "https://jornalcontabil.com.br/noticia/13o-salario-2a-parcela-deve-ser-paga-ate-18-de-dezembro/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 08 Dec 2026 19:43:37 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Multa/Penalidade"
+      ],
+      "coletado_em": "2026-12-08T22:09:29",
+      "primeira_vez_em": "2026-12-08T22:09:29"
+    },
+    "26993a4eb4e1978e": {
+      "id": "26993a4eb4e1978e",
+      "titulo": "Mudança no eSocial exige ajustes na folha de pagamento",
+      "resumo": "Atualização do evento S-5001 chega à produção na próxima segunda-feira e altera regras relacionadas às incidências previdenciárias",
+      "link": "https://jornalcontabil.com.br/noticia/mudanca-no-esocial-exige-ajustes-na-folha-de-pagamento/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 08 Dec 2026 19:02:43 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:29",
+      "primeira_vez_em": "2026-12-08T22:09:29"
+    },
+    "c57d9f059b2c5c28": {
+      "id": "c57d9f059b2c5c28",
+      "titulo": "Exame de Suficiência 3/26: veja onde fazer a prova e quais regras seguir",
+      "resumo": "Candidatos devem conferir o endereço, respeitar os horários de acesso e observar os materiais permitidos durante a avaliação.",
+      "link": "https://jornalcontabil.com.br/noticia/exame-de-suficiencia-3-26-veja-onde-fazer-a-prova-e-quais-regras-seguir/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 08 Dec 2026 18:24:31 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:29",
+      "primeira_vez_em": "2026-12-08T22:09:29"
+    },
+    "78b09755d80dedb7": {
+      "id": "78b09755d80dedb7",
+      "titulo": "IA transforma profissões e coloca o futuro da contabilidade em debate",
+      "resumo": "Relatório do Fórum Econômico Mundial projeta milhões de empregos criados e eliminados até 2032",
+      "link": "https://jornalcontabil.com.br/noticia/ia-transforma-profissoes-e-coloca-o-futuro-da-contabilidade-em-debate/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 08 Dec 2026 17:06:18 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:29",
+      "primeira_vez_em": "2026-12-08T22:09:29"
+    },
+    "e6d87f87cec4cce8": {
+      "id": "e6d87f87cec4cce8",
+      "titulo": "Fraude documental: como garantir a autenticidade de documentos assinados eletronicamente",
+      "resumo": "Por Getúlio Santos, Advogado especialista em direito tributário e CEO da ZapSign Quem trabalha em escritório contábil sabe que assinatura é rotina: procurações, contratos de prestação de serviço, termos de responsabilidade, alterações contratuais. O que mudou é o ambiente em que essa rotina acontece. Os documentos circulam por WhatsApp, e-mail e plataformas, e os golpistas […]",
+      "link": "https://jornalcontabil.com.br/noticia/fraude-documental-como-garantir-a-autenticidade-de-documentos-assinados-eletronicamente/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 08 Dec 2026 16:43:32 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-08T22:09:29",
+      "primeira_vez_em": "2026-12-08T22:09:29"
     }
   }
 }
