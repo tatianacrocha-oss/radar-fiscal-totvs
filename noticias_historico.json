@@ -11,7 +11,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:16",
+      "coletado_em": "2026-12-12T03:51:22",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "a9b85ebff2d35b2f": {
@@ -27,7 +27,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-11T03:59:16",
+      "coletado_em": "2026-12-12T03:51:22",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "74129502b829908e": {
@@ -45,7 +45,7 @@
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-11T03:59:16",
+      "coletado_em": "2026-12-12T03:51:22",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "e5fc5ae97dc8d1c2": {
@@ -59,7 +59,7 @@
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:16",
+      "coletado_em": "2026-12-12T03:51:22",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "08398f1e2c89c97b": {
@@ -73,7 +73,7 @@
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:18",
+      "coletado_em": "2026-12-12T03:51:23",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "246d24ac1d0cd774": {
@@ -87,7 +87,7 @@
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:18",
+      "coletado_em": "2026-12-12T03:51:23",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "0c1964e9f04584db": {
@@ -118,7 +118,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:22",
+      "coletado_em": "2026-12-12T03:51:27",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "f6ee5f1d56c00209": {
@@ -135,7 +135,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:22",
+      "coletado_em": "2026-12-12T03:51:27",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "d00ea00b82d8e1fa": {
@@ -153,7 +153,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:22",
+      "coletado_em": "2026-12-12T03:51:27",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "09a31ac05b22905c": {
@@ -167,7 +167,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:22",
+      "coletado_em": "2026-12-12T03:51:27",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "e03b66d584fbef2c": {
@@ -185,7 +185,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:22",
+      "coletado_em": "2026-12-12T03:51:27",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "2112c58dfa782067": {
@@ -203,7 +203,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:22",
+      "coletado_em": "2026-12-12T03:51:27",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "a271f22fd8b60fbd": {
@@ -219,7 +219,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:34",
+      "coletado_em": "2026-12-12T03:51:37",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "c3ebc4e3910e68c9": {
@@ -235,7 +235,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:34",
+      "coletado_em": "2026-12-12T03:51:37",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "cf3d354183a6412b": {
@@ -251,7 +251,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:34",
+      "coletado_em": "2026-12-12T03:51:37",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "77284a5831435b93": {
@@ -267,7 +267,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:36",
+      "coletado_em": "2026-12-12T03:51:39",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "8edf3d8590ef2ea3": {
@@ -283,7 +283,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:36",
+      "coletado_em": "2026-12-12T03:51:39",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "1c95e3cfa05a4c5c": {
@@ -299,7 +299,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:38",
+      "coletado_em": "2026-12-12T03:51:41",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "f3fce5f00b2dda14": {
@@ -315,7 +315,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:39",
+      "coletado_em": "2026-12-12T03:51:42",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "6cff987543c8c065": {
@@ -345,7 +345,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T04:03:32",
+      "coletado_em": "2026-12-12T03:55:35",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "c4bd59e18d311f35": {
@@ -361,7 +361,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-11T04:03:32",
+      "coletado_em": "2026-12-12T03:55:35",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "ce7ddd9753d793fb": {
@@ -377,7 +377,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-11T04:03:33",
+      "coletado_em": "2026-12-12T03:55:37",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "da3b5c5a1cc32cf3": {
@@ -393,7 +393,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-11T04:03:33",
+      "coletado_em": "2026-12-12T03:55:37",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "be8638660c3332cb": {
@@ -407,7 +407,7 @@
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:03:35",
+      "coletado_em": "2026-12-12T03:55:38",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "5794323834606a06": {
@@ -423,7 +423,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-11T04:03:35",
+      "coletado_em": "2026-12-12T03:55:38",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "bc7500769f467d84": {
@@ -439,7 +439,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-11T04:03:35",
+      "coletado_em": "2026-12-12T03:55:38",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "552f0735a0423c26": {
@@ -453,7 +453,7 @@
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:03:36",
+      "coletado_em": "2026-12-12T03:55:39",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     "58e10eba2750e488": {
@@ -469,7 +469,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-11T04:03:38",
+      "coletado_em": "2026-12-12T03:55:41",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     "a4607235adf1b80f": {
@@ -485,7 +485,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-11T04:03:39",
+      "coletado_em": "2026-12-12T03:55:42",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     "b676f2adf3c22d0a": {
@@ -501,7 +501,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-11T04:03:41",
+      "coletado_em": "2026-12-12T03:55:44",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     "5af4c5ee52d4ce9c": {
@@ -515,7 +515,7 @@
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:03:42",
+      "coletado_em": "2026-12-12T03:55:45",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "a454d4d897b3839f": {
@@ -529,7 +529,7 @@
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:03:42",
+      "coletado_em": "2026-12-12T03:55:45",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "23085cc0899edc3f": {
@@ -543,7 +543,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:03:42",
+      "coletado_em": "2026-12-12T03:55:45",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "fd3d7b1235ebc490": {
@@ -559,7 +559,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-11T04:03:42",
+      "coletado_em": "2026-12-12T03:55:45",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "98a8cf0b506f52a9": {
@@ -573,7 +573,7 @@
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:03:42",
+      "coletado_em": "2026-12-12T03:55:45",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "7ce12346e4b886ec": {
@@ -587,7 +587,7 @@
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:03:42",
+      "coletado_em": "2026-12-12T03:55:45",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "2d256ec029c6add1": {
@@ -603,7 +603,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-11T04:03:45",
+      "coletado_em": "2026-12-12T03:55:48",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     "e31b387cddf7fd5d": {
@@ -617,7 +617,7 @@
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:03:46",
+      "coletado_em": "2026-12-12T03:55:49",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "c067fe8403247755": {
@@ -633,7 +633,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-11T04:03:46",
+      "coletado_em": "2026-12-12T03:55:49",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "4cb90c79835b4cd1": {
@@ -649,7 +649,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-11T04:03:48",
+      "coletado_em": "2026-12-12T03:55:50",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "485fb61a2a751098": {
@@ -663,7 +663,7 @@
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:03:48",
+      "coletado_em": "2026-12-12T03:55:50",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "0b1cf5b29af11e57": {
@@ -679,24 +679,8 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-11T04:03:48",
+      "coletado_em": "2026-12-12T03:55:50",
       "primeira_vez_em": "2026-09-17T15:44:42"
-    },
-    "63dff167c306e0a2": {
-      "id": "63dff167c306e0a2",
-      "titulo": "Presidente e segunda vice do CGIBS participam de missão à OCDE em Paris sobre IVA e modernização tributária",
-      "resumo": "Presidente e segunda vice do CGIBS participam de missão à OCDE em Paris sobre IVA e modernização tributária",
-      "link": "https://www.cgibs.gov.br/presidente-e-segunda-vice-do-cgibs-participam-de-missao-a-ocde-sobre-iva-e-modernizacao-tributaria",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-11-11T18:12:01",
-      "primeira_vez_em": "2026-09-19T11:03:30"
     },
     "606eb4007464d320": {
       "id": "606eb4007464d320",
@@ -757,7 +741,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:32",
+      "coletado_em": "2026-12-12T03:51:36",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     "4b70d64501a39e0c": {
@@ -859,7 +843,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:32",
+      "coletado_em": "2026-12-12T03:51:36",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     "6afe4e6cc35198ae": {
@@ -892,7 +876,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:34",
+      "coletado_em": "2026-12-12T03:51:37",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     "a7086811f0b75d7a": {
@@ -909,7 +893,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:22",
+      "coletado_em": "2026-12-12T03:51:27",
       "primeira_vez_em": "2026-10-03T11:59:05"
     },
     "5b5a92e25b015235": {
@@ -1157,7 +1141,7 @@
       "data_publicacao": "26/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:22",
+      "coletado_em": "2026-12-12T03:51:27",
       "primeira_vez_em": "2026-10-27T16:06:03"
     },
     "c9d1b0b003f0572b": {
@@ -1173,7 +1157,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:32",
+      "coletado_em": "2026-12-12T03:51:36",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     "1da53999c2769877": {
@@ -1250,7 +1234,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:23",
+      "coletado_em": "2026-12-12T03:51:28",
       "primeira_vez_em": "2026-10-29T17:11:22"
     },
     "dae67137aa14b7f9": {
@@ -1282,7 +1266,7 @@
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-11T03:59:23",
+      "coletado_em": "2026-12-12T03:51:28",
       "primeira_vez_em": "2026-10-30T16:52:26"
     },
     "41565d70391f97ec": {
@@ -1315,7 +1299,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:32",
+      "coletado_em": "2026-12-12T03:51:36",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "c331ed445295693a": {
@@ -1384,7 +1368,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:34",
+      "coletado_em": "2026-12-12T03:51:37",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     "ddaabbaff7082b26": {
@@ -1400,7 +1384,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:36",
+      "coletado_em": "2026-12-12T03:51:39",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     "f57eab3c14d5b3dc": {
@@ -1419,34 +1403,6 @@
       "coletado_em": "2026-11-12T18:40:40",
       "primeira_vez_em": "2026-10-30T16:54:06"
     },
-    "497f3e69db34871d": {
-      "id": "497f3e69db34871d",
-      "titulo": "15:00 Contabilidade Novo painel BI: Paraná alcança 90% de execução dos gastos sustentáveis em 2025 Compartilhe:",
-      "resumo": "15:00 Contabilidade Novo painel BI: Paraná alcança 90% de execução dos gastos sustentáveis em 2025 Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Novo-painel-BI-Parana-alcanca-90-de-execucao-dos-gastos-sustentaveis-em-2025",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:14:39",
-      "primeira_vez_em": "2026-10-31T15:56:49"
-    },
-    "99fff694b5e63e33": {
-      "id": "99fff694b5e63e33",
-      "titulo": "14:45 Orçamento Votação popular: Paraná é finalista em prêmio nacional de inovação Compartilhe:",
-      "resumo": "14:45 Orçamento Votação popular: Paraná é finalista em prêmio nacional de inovação Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Votacao-popular-Parana-e-finalista-em-premio-nacional-de-inovacao",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:14:39",
-      "primeira_vez_em": "2026-10-31T15:56:49"
-    },
     "6b9079cf79ed3957": {
       "id": "6b9079cf79ed3957",
       "titulo": "Liberado para teste Evento de Apropriação de Crédito Presumido",
@@ -1460,7 +1416,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-11T04:03:33",
+      "coletado_em": "2026-12-12T03:55:37",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     "d2e13a6d9d9cb7d7": {
@@ -1476,7 +1432,7 @@
       "tags": [
         "NFSe"
       ],
-      "coletado_em": "2026-12-11T03:59:23",
+      "coletado_em": "2026-12-12T03:51:28",
       "primeira_vez_em": "2026-11-01T16:57:18"
     },
     "a7d35459de90aef7": {
@@ -1510,7 +1466,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-11T04:03:51",
+      "coletado_em": "2026-12-12T03:55:54",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     "7268b4a834ca5548": {
@@ -1526,50 +1482,6 @@
       "tags": [],
       "coletado_em": "2026-11-20T18:55:04",
       "primeira_vez_em": "2026-11-04T18:20:08"
-    },
-    "37d07b8b287337a2": {
-      "id": "37d07b8b287337a2",
-      "titulo": "NCM, Auditoria Previdenciária e Compliance: como proteger seus clientes e aumentar a rentabilidade do escritório",
-      "resumo": "NCM, Auditoria Previdenciária e Compliance: como proteger seus clientes e aumentar a rentabilidade do escritório",
-      "link": "https://www.youtube.com/contabeis/live",
-      "fonte": "Portal Contábeis",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:12:21",
-      "primeira_vez_em": "2026-11-04T18:20:26"
-    },
-    "d9ac42fa7e496c25": {
-      "id": "d9ac42fa7e496c25",
-      "titulo": "Estado institui Grupo de Trabalho Interinstitucional para orientar compras públicas e reequilíbrio de contratos na Reforma Tributária",
-      "resumo": "Estado institui Grupo de Trabalho Interinstitucional para orientar compras públicas e reequilíbrio de contratos na Reforma Tributária",
-      "link": "https://sefaz.es.gov.br/estado-institui-grupo-de-trabalho-interinstitucional-para-orientar-compras-publicas-e-reequilibrio-de-contratos-na-reforma-tributaria",
-      "fonte": "SEFAZ ES",
-      "esfera": "estadual",
-      "uf": "ES",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-11-11T18:13:36",
-      "primeira_vez_em": "2026-11-04T18:21:52"
-    },
-    "c9d2364b8c571987": {
-      "id": "c9d2364b8c571987",
-      "titulo": "16:55 Contabilidade Paraná apresenta projeto do sistema de custos para a gestão pública de Portugal Compartilhe:",
-      "resumo": "16:55 Contabilidade Paraná apresenta projeto do sistema de custos para a gestão pública de Portugal Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Parana-apresenta-projeto-do-sistema-de-custos-para-gestao-publica-de-Portugal",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:14:39",
-      "primeira_vez_em": "2026-11-04T18:22:56"
     },
     "31cc03ec2cb09e32": {
       "id": "31cc03ec2cb09e32",
@@ -1655,7 +1567,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-11T03:59:16",
+      "coletado_em": "2026-12-12T03:51:22",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     "bc82b3fefb5dc60f": {
@@ -1728,48 +1640,6 @@
       "coletado_em": "2026-11-12T18:38:44",
       "primeira_vez_em": "2026-11-10T18:21:57"
     },
-    "36d900d1429b0ddb": {
-      "id": "36d900d1429b0ddb",
-      "titulo": "Ministérios da Fazenda da Espanha e do Brasil assinam Memorando de Entendimento para impulsionar a tributação dos super-ricos",
-      "resumo": "Documento prevê aumentar colaboração entre os países em matéria de progressividade fiscal. Objetivo é impulsionar uma coligação internacional que avance na tributação efetiva dos grandes patrimónios como medida necessária para combater a desigualdade global e reforçar a coesão social",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/ministerios-da-fazenda-da-espanha-e-do-brasil-assinam-memorando-de-entendimento-para-impulsionar-a-tributacao-dos-super-ricos",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "10/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:12:06",
-      "primeira_vez_em": "2026-11-10T18:21:57"
-    },
-    "87dd6cecac24cc1a": {
-      "id": "87dd6cecac24cc1a",
-      "titulo": "Mercado regulado de carbono do Brasil é destaque na COP31",
-      "resumo": "Secretaria Extraordinária do Mercado de Carbono apresenta na Turquia resultados da implementação do mercado no país e lidera diálogos globais na presidência da Coalizão Aberta para Mercados Regulados de Carbono",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/mercado-regulado-de-carbono-do-brasil-e-destaque-na-cop31",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "10/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:12:06",
-      "primeira_vez_em": "2026-11-10T18:21:57"
-    },
-    "0976250dad92ddc7": {
-      "id": "0976250dad92ddc7",
-      "titulo": "Receita Federal atualiza Ambiente Beta da DeRE",
-      "resumo": "A atualização será realizada sem interrupção dos serviços",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-atualiza-ambiente-beta-da-dere",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "10/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:12:06",
-      "primeira_vez_em": "2026-11-10T18:21:57"
-    },
     "df04e6ebc0870b0f": {
       "id": "df04e6ebc0870b0f",
       "titulo": "15:11 Receita Estadual Com descontos de até 95% sobre multas de ICMS, Estado propõe novo Refis Compartilhe:",
@@ -1830,123 +1700,6 @@
       "tags": [],
       "coletado_em": "2026-11-12T18:38:44",
       "primeira_vez_em": "2026-11-11T18:12:06"
-    },
-    "4da1de3778024469": {
-      "id": "4da1de3778024469",
-      "titulo": "CAS aprova campanha sobre síndrome do nariz vazio",
-      "resumo": "A Comissão de Assuntos Sociais (CAS) aprovou nesta quarta-feira (11) projeto que cria o Dia Nacional de Conscientização sobre a Síndrome do Nariz Vazio, a ser celebrado em 4 de novembro. A síndrome é causada pela perda significativa de tecido intranasal em decorrência de cirurgias. De autoria da senadora Mara Gabrilli (PSD-SP), a matéria recebeu parecer favorável da senadora Jussara Lima (PSD-PI). Se não houver recurso para votação em Plenário, seguirá para a a Câmara dos Deputados. O parecer da relatora descreve a Síndrome do Nariz Vazio como uma condição rara e crônica em que o paciente sente intensa falta de ar e sufocamento, mesmo com o interior do nariz anatomicamente livre e amplo. Outros sintomas podem ser ressecamento, crostas nasais, sangramentos, secreção espessa e dor facial. Além disso, o sono e a saúde mental são afetados. O relatório, entretanto, ressalta que ainda há controvérsia no meio médico sobre seu reconhecimento como doença. Pelo projeto (PL 5772/2025), durante o mês de novembro, em que será celebrada a data, o poder público promoverá diversas ações sobre o tema. Entre elas, campanhas educativas, eventos e a celebração de parcerias com entidades da sociedade civil e comunidade científica para pesquisas, tecnologias e protocolos clínicos. Por sugestão de Damares Alves (Republicanos-DF), acolhida pela relatora, o projeto prevê a elaboração e a atualização de protocolos do SUS para tratamento e reabilitação dos pacientes. Na justificativa, a autora sustenta que a iniciativa pode ampliar a difusão de informações sobre a síndrome, sensibilizar a sociedade e os profissionais de saúde, incentivar o diagnóstico precoce, fomentar pesquisas e fortalecer parcerias institucionais. A relatora destacou que a condição pode acarretar impacto relevante na qualidade de vida dos indivíduos. Merece uma ação para conscientizar a população e poderes públicos sobre o tema. — O projeto pode contribuir para a ampliação do debate e da disseminação de informações, com reflexos no diagnóstico e no cuidado dos pacientes. A senadora Damares Alves (Republicanos-DF) lembrou que a Comissão de Direitos Humanos promoveu audiência pública sobre os desafios enfrentados por quem é acometido pela síndrome e elogiou a iniciativa. — É uma doença invisível. Você olha, não sabe que a pessoa tem. Em voos, aeroportos, filas... O que essas pessoas passam para explicar que tem a síndrome. As pessoas dão risada. E este projeto veio para resgatar a dignidade delas.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/11/cas-aprova-campanha-sobre-sindrome-do-nariz-vazio",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-11T17:50:53Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:12:10",
-      "primeira_vez_em": "2026-11-11T18:12:10"
-    },
-    "226e48631aa0f533": {
-      "id": "226e48631aa0f533",
-      "titulo": "CCJ agrava pena para quem mata ou fere dirigindo sob efeito de álcool ou drogas",
-      "resumo": "A Comissão de Constituição e Justiça (CCJ) do Senado aprovou nesta quarta-feira (11), em primeiro turno, texto alternativo ao projeto que aumenta as penas para homicídio e lesão corporal grave ou gravíssima praticados na direção de veículo sob efeito de álcool, substâncias psicoativas ou medicamentos que comprometam a capacidade de dirigir. O PL 4.668/2020 altera o Código de Trânsito Brasileiro. O homicídio culposo desse tipo passará a ter pena de reclusão de seis a dez anos, além de suspensão ou proibição do direito de dirigir. Hoje a pena é de cinco a oito anos. No caso de lesão corporal de natureza grave ou gravíssima, a pena passará a ser de reclusão de três a seis anos, sem prejuízo das demais punições previstas na legislação. Atualmente a pena é de dois a cinco anos. Autor do projeto, o senador Zequinha Marinho (Podemos-PA) afirmou que a mudança na lei é necessária porque as penas previstas no Código de Trânsito Brasileiro “não têm sido suficientes para a prevenção do delito”. — Que a gente possa ver esse projeto se transformando em lei, para que se possa endurecer um pouco mais a legislação com relação às pessoas que teimam em dirigir embriagadas, causando prejuízos irreparáveis a famílias inteiras — disse o senador. A matéria recebeu parecer favorável da senadora Professora Dorinha Seabra (União-TO). A relatora enfatizou que o aumento das punições pode contribuir para desestimular crimes de trânsito. Segundo a relatora, diante do número de mortos e feridos, “é plenamente defensável o aumento das penas para crimes de trânsito no Brasil, para ganhos de dissuasão da lei”. Por ter sido aprovado o texto (como substitutivo) em apreciação terminativa, a matéria passará por turno suplementar de votação, como determina o Regimento Interno do Senado. Medicamentos A relatora ampliou o alcance da proposta original ao incluir medicamentos que comprometam a capacidade de condução. A proposta inicial tratava do aumento de penas quando o condutor estivesse sob influência de álcool ou substância psicoativa que determine dependência. A mesma lógica será aplicada ao crime de conduzir veículo com capacidade psicomotora alterada. O Conselho Nacional de Trânsito (Contran) ficará responsável por listar as substâncias psicoativas e os medicamentos que comprometam a capacidade de dirigir, com base em parâmetros técnicos definidos pela Agência Nacional de Vigilância Sanitária (Anvisa). O Contran também deverá estabelecer os procedimentos de fiscalização e os limites de tolerância, quando houver, para álcool, drogas e medicamentos. Testes e perícias O texto também prevê que o condutor envolvido em sinistro de trânsito ou alvo de fiscalização poderá ser submetido a teste, exame clínico, perícia ou outro procedimento técnico ou científico para verificar se dirigia o veículo sob influência de substâncias que comprometam a capacidade de condução. A versão da relatora retira do projeto a possibilidade de prisão preventiva para crimes culposos de trânsito, cometidos sem intenção de matar ou ferir. Dorinha considerou a medida inadequada para esses casos. Com isso, o projeto deixa de alterar o Código de Processo Penal. Ao analisar emendas do senador Fabiano Contarato (PT-ES), a relatora acolheu parcialmente duas e rejeitou três. Além de incluir medicamentos na proposta, Dorinha descartou o aumento das penas para “rachas” (corridas ilegais de veículos em vias públicas), a prisão em flagrante obrigatória mesmo quando houver socorro à vítima, e a obrigação de o motorista produzir provas contra si. Também rejeitou a proibição de fiança, anistia, graça e indulto para homicídio culposo nessas circunstâncias.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/11/ccj-agrava-pena-para-quem-mata-ou-fere-dirigindo-sob-efeito-de-alcool-ou-drogas",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-11T17:44:28Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:12:10",
-      "primeira_vez_em": "2026-11-11T18:12:10"
-    },
-    "614cf52816b46d64": {
-      "id": "614cf52816b46d64",
-      "titulo": "Pai e mãe de pessoa que exige cuidado permanente podem ter prioridade no SUS",
-      "resumo": "Mães e pais de pessoas com deficiência, transtorno ou doença que exija cuidados especiais permanentes poderão ter prioridade nos serviços de saúde e de atenção psicológica do Sistema Único de Saúde (SUS). A medida está no projeto de lei (PL) 3.124/2023, aprovado com três emendas nesta quarta-feira (11) pela Comissão de Direitos Humanos (CDH) do Senado. O projeto segue para a Comissão de Assuntos Sociais (CAS). A proposta é do deputado Pompeo de Mattos (PDT-RS). O parecer favorável do senador Alessandro Vieira (MDB-SE) foi lido pela senadora Damares Alves (Republicanos-DF). O atendimento prioritário abrangerá consultas de rotina, tratamentos, exames, medicamentos prescritos e atendimento e internação domiciliares. O texto inclui entre o público prioritário da Política Nacional de Cuidados mães e pais atípicos, como são chamados esses responsáveis, e cuidadores. Emendas As emendas definem que os cuidadores beneficiados deverão ser formalmente nomeados pelos pais ou pelo Poder Judiciário e ajustam a numeração do dispositivo incluído na Lei Orgânica da Saúde. Para os pais, a prioridade se aplica quando os filhos estiverem sob sua guarda e proteção. A CDH também retirou a previsão de regulamentar cordões de identificação para pessoas com autismo e outras condições neurodivergentes. Segundo o relator, nem toda neurodivergência corresponde a uma deficiência, o que não justifica uma equiparação geral. A alteração exclui ainda uma regra de atendimento já contemplada na mudança proposta para a Lei Orgânica da Saúde.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/11/pai-e-mae-de-pessoa-que-exige-cuidado-permanente-podem-ter-prioridade-no-sus",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-11T17:23:18Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:12:10",
-      "primeira_vez_em": "2026-11-11T18:12:10"
-    },
-    "3e81b54cc677ed07": {
-      "id": "3e81b54cc677ed07",
-      "titulo": "Avança projeto que prevê atendimento integral para endometriose no SUS",
-      "resumo": "A Comissão de Assuntos Sociais do Senado (CAS) aprovou nesta quarta-feira (11) um projeto de lei que garante para as mulheres com endometriose atendimento integral pelo Sistema Único de Saúde (SUS). O projeto (PL 1.069/2023) prevê a assistência desde o diagnóstico até o tratamento da doença de forma multidisciplinar. Agora a matéria segue para votação no Plenário do Senado em regime de urgência. A autora da proposta é a ex-deputada federal Dayany Bittencourt (CE). Na Comissão de Assuntos Sociais, o texto foi aprovado com modificações, conforme o parecer apresentado pela senadora Daniella Ribeiro (PP-PB), relatora da matéria. O parecer foi lido durante a reunião pela senadora Roberta Acioly (Republicanos-RR). A endometriose é uma doença caracterizada pela presença de endométrio fora do útero (o endométrio é a camada que reveste internamente a cavidade uterina, que é renovada mensalmente por meio de descamação durante o fluxo menstrual). Em algumas situações, esse tecido, após ser eliminado na menstruação, volta pelas trompas, alcança a cavidade pélvica e abdominal e se deposita ali, provocando a doença que, por vezes, é de caráter crônico e progressivo. A doença pode causar cólicas menstruais intensas, dor pélvica, sangramento e dificuldade para engravidar, entre outros problemas. Estima-se que a endometriose atinja cerca de uma em cada dez mulheres em idade reprodutiva no mundo. O projeto Para garantir o atendimento integral no SUS, o texto altera a Lei 14.324, de 2022, que instituiu a Semana Nacional de Educação Preventiva e de Enfrentamento à Endometriose. O projeto determina que — após a confirmação do diagnóstico de endometriose no SUS — a União, os estados, o Distrito Federal e os municípios deverão garantir o acesso ao tratamento adequado, conforme os protocolos clínicos em vigor. De acordo com a proposta, as mulheres com a doença receberão atendimento multidisciplinar pelo SUS, com profissionais de saúde capacitados, conforme as necessidades clínicas e a gravidade da doença. O texto estabelece que a paciente terá acesso a exames complementares, assistência farmacêutica e tratamentos reconhecidos e recomendados com base em evidências científicas. Além disso, prevê que a relação de exames, medicamentos e tratamentos será definida e atualizada pelo Poder Executivo, conforme as normas do SUS. Também prevê que o atendimento poderá usar também o recurso de telessaúde. O Poder Executivo poderá estabelecer cooperação técnica com universidades e a rede privada de saúde, além de parcerias e convênios com outros órgãos públicos e entidades da sociedade civil. Estratégia nacional A proposta cria a Estratégia Nacional para Diagnóstico e Tratamento da Endometriose, que tem o objetivo de: desenvolver campanhas educativas; estimular a formação e a educação permanente de profissionais de saúde para o diagnóstico precoce e o tratamento adequado da endometriose; garantir o acesso a métodos diagnósticos adequados e eficazes para o diagnóstico e o acompanhamento da endometriose; promover e fomentar pesquisas científicas destinadas ao aprimoramento do conhecimento sobre a endometriose, inclusive mediante a destinaçãode recursos financeiros específicos; organizar a linha de cuidado da endometriose, preferencialmente mediante a habilitação de serviços especializados já existentes; garantir o acesso a tratamento integral e multidisciplinar; estabelecer protocolos de atendimento e acompanhamento destinados a pacientes com endometriose, para o alcance da integralidade e continuidade do cuidado; estabelecer orientações para a adequada consideração, no ambiente de trabalho, das limitações decorrentes da endometriose; promover a coleta e o registro de dados sobre endometriose nos sistemas de informação do Sistema Único de Saúde.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/11/avanca-projeto-que-preve-atendimento-integral-para-endometriose-no-sus",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-11T17:22:45Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:12:10",
-      "primeira_vez_em": "2026-11-11T18:12:10"
-    },
-    "29c0db0484637480": {
-      "id": "29c0db0484637480",
-      "titulo": "Vai ao Plenário proposta de mobilização de 21 dias pelos direitos das mulheres",
-      "resumo": "A Comissão de Direitos Humanos (CDH) aprovou nesta quarta-feira (11) projeto que institui a Mobilização Nacional dos 21 Dias de Ativismo pelo Fim da Violência e do Racismo contra as Mulheres, a ser realizada anualmente entre 20 de novembro e 10 de dezembro. A proposta segue para o Plenário em regime de urgência. Da deputada Ana Paula Lima (PT-SC), o PL 6.222/2025 recebeu parecer favorável da senadora Roberta Acioly (Republicanos-RR). A iniciativa pretende reunir poder público e sociedade civil em ações de prevenção e enfrentamento da violência, com divulgação dos direitos das mulheres, dos serviços de atendimento e dos canais de denúncia. Mobilização nacional A cada ano, um tema definido pelo governo federal orientará as atividades. Estados, Distrito Federal e municípios poderão aderir à mobilização, que também contará com a participação de organizações da sociedade civil. As ações envolverão comunicação, capacitação, cultura, iniciativas comunitárias e ambiente digital, com atenção aos fatores sociais e raciais que agravam a violência. O período coincide com duas datas do calendário internacional: o Dia da Consciência Negra, em 20 de novembro, e o Dia Internacional dos Direitos Humanos, em 10 de dezembro. O projeto também prevê a inclusão no calendário nacional do Dia Internacional pela Eliminação da Violência contra a Mulher, celebrado em 25 de novembro, e do Dia Internacional dos Direitos Humanos, em 10 de dezembro. Proteção às vítimas No parecer, a relatora ressalta que o enfrentamento da violência exige ações permanentes e articulação entre instituições. Durante a reunião da CDH, o senador Sargento Reginauro (PSDB-CE) também defendeu avanços na proteção às mulheres e afirmou que a criação de leis, por si só, não é suficiente para mudar a realidade da segurança pública. Ao mencionar as consequências da violência sexual para as vítimas, o senador destacou os efeitos duradouros do crime. — Essa mulher carregará as imagens, as marcas desse crime pela vida inteira — enfatizou.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/11/vai-ao-plenario-proposta-de-mobilizacao-de-21-dias-pelos-direitos-das-mulheres",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-11T17:19:38Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:12:10",
-      "primeira_vez_em": "2026-11-11T18:12:10"
-    },
-    "489867bce291dbed": {
-      "id": "489867bce291dbed",
-      "titulo": "Prorrogadas medidas provisórias das bets e do Desenrola; cinco MPs perdem eficácia",
-      "resumo": "O presidente do Senado e do Congresso Nacional, Davi Alcolumbre, assinou ato que prorroga por 60 dias a medida provisória que proíbe, em todo o país, a exploração, a oferta, a intermediação e a publicidade de apostas de quota fixa. Davi também prorrogou outras duas medidas provisórias: a que institui o programa de renegociação de dívidas Desenrola Brasil 3.0; e a que destina recursos para ações de apoio aos povos indígenas e de aquisição de alimentos da agricultura familiar. Os atos foram publicados nesta quarta-feira (11) no Diário Oficial da União (DOU). Outras cinco medidas provisórias perderam a eficácia. Proibição das bets A MP 1.394/2026 altera a Lei 14.790, de 2023, e abrange apostas sobre eventos esportivos reais e jogos on-line, tanto em estabelecimentos físicos quanto em plataformas virtuais. A proibição também se aplica a empresas sediadas no exterior que ofereçam apostas a pessoas localizadas no Brasil. A medida prevê o cancelamento das autorizações concedidas às empresas que atualmente operam nesse mercado. O texto também estabelece regras para a devolução dos recursos dos apostadores, proíbe a publicidade e o patrocínio de empresas de apostas e cria mecanismos para bloquear sites, aplicativos e transações financeiras relacionados à atividade. Com a prorrogação, o Congresso terá mais 60 dias para analisar a medida e decidir sobre sua conversão em lei. Desenrola Brasil 3.0 A MP 1.393/2026, que institui o programa Desenrola Brasil 3.0, também foi prorrogada por mais 60 dias. O objetivo é permitir que pessoas físicas renegociem dívidas em atraso. Para isso, o texto autoriza a União a comprar carteiras de dívidas de instituições financeiras e de outras empresas credoras, com desconto mínimo de 90%, para oferecer melhores condições de pagamento aos devedores. Pela regra geral, podem ser incluídas dívidas de pessoas físicas com valor original inferior a R$ 10 mil que, em 25 de setembro de 2026, estavam em atraso havia mais de 720 dias e menos de 1.645 dias. A medida abrange tanto dívidas bancárias quanto débitos que podem ser registrados em cadastros de inadimplentes, como os relacionados a serviços públicos, comércio varejista e prestadores de serviços. Apoio à agricultura familiar e aos povos indígenas A MPV 1.392/2026, também prorrogada, abre crédito extraordinário de R$ 64,3 milhões para ações de apoio aos povos indígenas e de aquisição de alimentos da agricultura familiar. Do total, R$ 40,26 milhões são destinados à aquisição e à distribuição de alimentos da agricultura familiar, com foco na segurança alimentar e nutricional. Outros R$ 24,03 milhões são destinados ao Ministério dos Povos Indígenas, por meio da Fundação Nacional dos Povos Indígenas (Funai), para ações relacionadas aos direitos pluriétnicos, culturais e sociais dos povos indígenas. Perda de validade Cinco medidas provisórias perderam a eficácia sem terem sido analisadas pelo Congresso. MP 1.368/2026 – destina R$ 8 bilhões ao Ministério de Portos e Aeroportos para oferecer apoio financeiro reembolsável às empresas de serviços aéreos regulares no Brasil. MP 1.371/2026 – altera a descrição de uma ação orçamentária relacionada ao Fundo Garantidor para Investimentos (FGI) no Programa Emergencial de Acesso a Crédito (PEAC-FGI), constante do anexo da MP 1.354/2026, para incluir não apenas pequenas e médias empresas, mas também outros beneficiários, como trabalhadores autônomos rodoviários de cargas. MP 1.372/2026 – destina R$ 550 milhões ao Ministério de Minas e Energia para subsidiar a importação de óleo diesel de uso rodoviário. MP 1.373/2026 – institui o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes, chamado Desenrola Adimplentes, e o Programa Nacional de Incentivo Financeiro à Adimplência no Fies, chamado Fies Empreendedor. MP 1.374/2026 – permite que o governo conceda apoio financeiro aos produtores independentes de cana-de-açúcar do Nordeste que enfrentaram perdas econômicas devido a tarifas adicionais dos EUA sobre exportações ou eventos climáticos extremos. As medidas provisórias são editadas pelo governo federal e entram em vigor imediatamente. Para continuar valendo, precisam ser aprovadas pela Câmara dos Deputados e pelo Senado em até 120 dias. Se não forem votadas nesse prazo, perdem a eficácia. No caso das medidas provisórias que abrem crédito extraordinário, a perda de validade impede o governo de utilizar os recursos que ainda não foram gastos. Os valores já utilizados enquanto a medida estava em vigor, porém, não precisam ser devolvidos.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/11/prorrogadas-medidas-provisorias-das-bets-e-do-desenrola-cinco-mps-perdem-eficacia",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-11T17:09:55Z",
-      "impacto": "médio",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-11T18:12:10",
-      "primeira_vez_em": "2026-11-11T18:12:10"
-    },
-    "8a89fc2115f2e8c4": {
-      "id": "8a89fc2115f2e8c4",
-      "titulo": "Avança na CCJ proposta que estimula troca de fiação aérea por subterrânea",
-      "resumo": "A Comissão de Constituição e Justiça (CCJ) aprovou nesta quarta-feira (11) proposta que cria um programa federal para modernizar redes de energia elétrica e telecomunicações. O PL 3.801/2025 propõe a substituição da fiação aérea por sistemas subterrâneos ou tecnologias modernas. A matéria segue para a Comissão de Assuntos Econômicos (CAE). O projeto cria o Serviço de Gestão de Infraestrutura Urbana Compartilhada (SGIUC), para organizar estruturas usadas por diferentes redes, e o Programa Nacional de Modernização da Infraestrutura dos Setores de Energia Elétrica e de Telecomunicações (PNMIET), para apoiar essas mudanças com recursos e assistência da União. Autor da proposta, o senador Fernando Dueire (PSD-PE) afirmou que o projeto busca enfrentar um problema crônico das cidades brasileiras, marcado pelo “emaranhado de fios aéreos de energia elétrica e de telecomunicações, expostos, abandonados e muitas vezes inseguros”. O projeto recebeu parecer favorável de Esperidião Amin (PP-SC), com 11 emendas. A versão do relator também altera a Lei de Parcelamento do Solo Urbano, o Estatuto da Cidade, a Lei Geral de Telecomunicações, a Lei das Antenas e as leis que criaram o Fundo Nacional sobre Mudança do Clima e o Fundo de Investimento em Infraestrutura Social. — São coisas absolutamente desordenadas nos postes brasileiros, matando gente. Com cabos pendurados que o motociclista inadvertido captura pelo pescoço, neste ano nós tivemos duas mortes em Santa Catarina: de um ciclista e de um motociclista. E os acidentes se repetem — comentou Amin. O senador Sargento Reginauro (PSDB-CE) enfatizou que as fiações elétricas, misturadas com as fiações de operadoras de Internet, “viraram uma verdadeira bagunça, não apenas enfeiando as cidades, mas também gerando insegurança e causando acidentes”. O senador Astronauta Marcos Pontes (PL-SP) disse que a fiação subterrânea é necessária e que “é preciso ajudar as prefeituras a colocar em ordem esse assunto”. Redes urbanas A proposta original tratava principalmente da troca gradual da fiação aérea. O relator manteve esse objetivo e acrescentou o SGIUC, que deverá organizar, operar e manter estruturas compartilhadas por redes de energia, telecomunicações, gás, iluminação pública, saneamento e transporte urbano que use esse tipo de estrutura. Nas áreas onde o sistema for implantado, as empresas deverão usar as estruturas compartilhadas quando houver espaço disponível e condições técnicas e de segurança. Todas terão direito de acesso em condições iguais. Nesses locais, será proibido instalar ou manter estruturas separadas, de uso exclusivo, para a mesma finalidade, salvo as exceções previstas no projeto e na regulamentação. A proibição de estruturas separadas não valerá enquanto o pedido de acesso ao sistema estiver em análise ou se tiver sido recusado. Também haverá exceções para instalações emergenciais, quando não for possível esperar o procedimento normal de acesso, e para redes que o sistema não possa atender por razões técnicas. A obrigação de usar o sistema dependerá da comprovação de que a mudança não aumentará as contas dos consumidores. A transferência das redes só poderá ser exigida, em cada etapa do cronograma, quando estiverem disponíveis as estruturas compartilhadas e os recursos para cobrir os custos adicionais previstos no projeto. O sistema poderá incluir túneis, galerias, dutos e outras estruturas subterrâneas para cabos e tubulações, além de postes, armários e equipamentos de uso compartilhado. Também abrangerá calçadas, ciclovias e ruas afetadas pelas obras, para reduzir os transtornos à circulação e ao acesso das pessoas. Impacto nas tarifas A responsabilidade pela gestão será do município quando o serviço atender a interesses locais. Quando atender a interesses comuns de cidades de uma região metropolitana ou aglomeração urbana, caberá ao órgão responsável por essa região. O poder público poderá prestar o serviço ou contratar uma empresa, por concessão ou parceria público-privada. Entre os objetivos estão reduzir os riscos de fios expostos, organizar calçadas, ciclovias e ruas, diminuir danos ao meio ambiente e à paisagem, proteger o patrimônio das cidades e tornar as redes mais resistentes a tempestades e outros eventos climáticos. O sistema poderá ser financiado por tarifas pagas pelas empresas que o utilizarem; por contribuição de melhoria, cobrada de proprietários cujos imóveis forem valorizados pelas obras; por obras ou recursos exigidos de construtoras e incorporadoras; e por medidas para compensar danos ambientais ou urbanos. Também poderá receber estruturas construídas em obras públicas e outras receitas previstas no projeto. Conta de luz Para empresas que substituírem redes aéreas, haverá um limite para a cobrança pelo uso da estrutura compartilhada. Esse limite será a soma dos gastos de operação e manutenção que deixarem de existir com a retirada da rede aérea e dos valores previstos para compensar o desgaste e recuperar o investimento nas estruturas de suporte substituídas. Depois de vencido o prazo de transferência, a empresa que atrasar a mudança terá que pagar pelo espaço reservado a ela, mesmo sem utilizá-lo. Não haverá cobrança se a empresa comprovar que não foi responsável pelo atraso. Também poderá haver cobrança por espaço extra reservado a pedido da empresa. Os custos acima do limite e os gastos adicionais para adaptar redes e equipamentos deverão ser pagos por outras fontes, sem repasse às contas de luz e de telecomunicações. Os pagamentos ao sistema dentro do limite poderão entrar no cálculo das tarifas, substituindo os custos da estrutura aérea retirada. A regulação das tarifas do SGIUC caberá à agência reguladora estadual competente ou a outra entidade independente do mesmo estado, designada pelo responsável pelo serviço. Programa federal O PNMIET será coordenado pela União e apoiará a transição da fiação. As mudanças deverão respeitar as condições técnicas, econômicas, urbanas e ambientais de cada local. O projeto original previa a implantação em municípios com mais de 100 mil habitantes, em cidades de regiões metropolitanas ou incluídas em cadastro nacional de áreas sujeitas a deslizamentos e inundações bruscas. A versão do relator dá prioridade às regiões metropolitanas e aglomerações urbanas, mas permite apoio complementar da União a outras cidades que tenham características que justifiquem as obras. Poderão receber apoio áreas com valor histórico, cultural, turístico, ambiental ou paisagístico; grande concentração de moradores, atividades econômicas ou circulação de pessoas e veículos; proximidade do mar ou de locais que acelerem o desgaste das redes aéreas; histórico de acidentes, interrupções ou riscos ligados à fiação; ou postes sobrecarregados de redes que precisem ser reorganizadas ou enterradas. Também poderão ser atendidos locais com previsão de novos loteamentos, reorganização de terrenos, obras públicas ou instalação, ampliação ou atualização de redes. A participação de estados, Distrito Federal e municípios será voluntária. Para receber apoio, deverão apresentar um plano com as áreas atendidas, os prazos das obras e da transferência das redes, os custos, as fontes de recursos e a forma de administrar o sistema. O plano deverá prever espaço extra nas estruturas para atender ao crescimento da demanda sem novas obras imediatas. Também será preciso demonstrar que o projeto é economicamente viável, indicar a tecnologia e as redes que serão usadas e garantir a continuidade dos serviços. As áreas atendidas deverão constar do plano diretor, que orienta o desenvolvimento da cidade. A aprovação dependerá de parecer favorável das agências reguladoras sobre as questões técnicas e os efeitos econômicos e financeiros nos setores que fiscalizam. Novos loteamentos Nos novos loteamentos e em outras formas de divisão de terrenos, a estrutura básica deverá incluir instalações compartilhadas para abrigar redes subterrâneas de serviços essenciais. O município poderá dispensar essa exigência se justificar que ela é inviável por razões técnicas ou econômicas. O Estatuto da Cidade também passará a dar preferência a soluções subterrâneas. Nas áreas atendidas pelo SGIUC, a autorização para instalar novas redes ou fazer grandes ampliações poderá exigir a construção de estruturas compartilhadas e sua entrega ao responsável pelo sistema. A entrega dependerá de contrato e de pagamento prévio e justo à empresa que fez a obra, salvo acordo sobre outra forma de pagamento. Apoio federal O projeto autoriza a União a oferecer ajuda técnica, recursos e garantias para implantar o sistema, por meio de acordos com governos, consórcios públicos e parcerias público-privadas. Esse apoio inclui a possibilidade de financiamento em condições diferenciadas por bancos de desenvolvimento e instituições públicas de crédito. Entre as possíveis fontes de recursos do SGIUC estão o programa federal, os orçamentos e fundos públicos, as doações e as receitas previstas nas regras de desenvolvimento urbano. O projeto também permite usar recursos do Fundo Nacional sobre Mudança do Clima para substituir redes aéreas por estruturas subterrâneas compartilhadas. Na preparação das obras e da gestão do sistema, o apoio federal poderá incluir estudos, projetos, modelos de administração ou de contratação de empresas, orientações técnicas e capacitação de servidores. Outras formas de ajuda previstas são a cooperação com instituições nacionais e internacionais e a reunião de mapas das redes na Infraestrutura Nacional de Dados Espaciais (INDE), que permite localizar essas estruturas no território. Regulamentação Um decreto federal deverá detalhar as prioridades, as exigências técnicas, as formas de acompanhar as obras e a divulgação de informações. Também deverá definir como o sistema se integrará às políticas de transporte, saneamento, habitação, meio ambiente e proteção do patrimônio cultural. As regras deverão garantir acesso sem favorecimento a empresas, manutenção, segurança, qualidade e espaço disponível para as redes. Também tratarão da independência de quem administrar o sistema e, quando necessário, da separação entre suas atividades e contas e as das empresas usuárias, além de tarifas com valores razoáveis e solução rápida de conflitos. O decreto definirá ainda como manter os mapas das redes atualizados, proteger informações sensíveis e transferir gradualmente cabos e equipamentos, inclusive os abandonados, sem uso ou instalados de forma irregular. Haverá participação obrigatória das agências reguladoras federais envolvidas, avaliação prévia dos efeitos das regras e consulta pública. A regulamentação também deverá prever fiscalização, medidas para evitar que uma rede prejudique outra e acesso imediato das empresas às suas instalações em emergências. Nos demais casos, o acesso será programado. Quem descumprir a obrigação de usar o sistema ficará sujeito às penalidades previstas nas regras do setor e às medidas municipais por uso irregular do espaço urbano. Essas medidas não poderão prejudicar a continuidade dos serviços.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/11/avanca-na-ccj-proposta-que-estimula-troca-de-fiacao-aerea-por-subterranea",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-11T17:02:08Z",
-      "impacto": "alto",
-      "tags": [
-        "Prazo/Obrigação",
-        "Multa/Penalidade"
-      ],
-      "coletado_em": "2026-11-11T18:12:10",
-      "primeira_vez_em": "2026-11-11T18:12:10"
-    },
-    "8ac4069de1667da3": {
-      "id": "8ac4069de1667da3",
-      "titulo": "Aprovado na CAS cordão para identificar pessoa com doença de Parkinson",
-      "resumo": "A Comissão de Assuntos Sociais (CAS) aprovou nesta quarta-feira (11), em decisão terminativa, projeto que institui um cordão com desenhos de tulipas vermelhas como identificador da pessoa com doença de Parkinson. O PL 4.366/2024, do senador Romário (PL-RJ), recebeu parecer favorável da senadora Mara Gabrilli (PSD-SP). Caso não haja recurso para votação em Plenário, segue para análise da Câmara dos Deputados. A proposta altera a Lei 14.606, de 2023, e explicita que o uso do cordão é opcional e que seu uso não dispensa a apresentação de documento comprobatório da doença, caso seja solicitado pelo atendente ou pela autoridade competente. A doença de Parkinson é causada pela degeneração da região do cérebro que auxilia a coordenação de movimentos. Os sintomas mais típicos são tremor, rigidez muscular e lentidão dos movimentos. A tulipa vermelha é o símbolo mundial da conscientização sobre a doença, usado desde a década de 1980, quando o floricultor holandês J.W.S. Van der Wereld criou uma nova variedade de tulipa vermelha e branca em homenagem ao médico inglês James Parkinson, que descreveu a patologia pela primeira vez. Na justificativa do projeto, Romário destaca que a instituição do cordão de girassóis para identificar deficiências ocultas e do cordão de quebra-cabeça para identificar pessoas no espectro autista contribuiu não apenas para a identificação individual, mas também para instruir a sociedade sobre a diversidade humana. Para ele, a conscientização social sobre a doença de Parkinson deve seguir o mesmo caminho. Mara Gabrilli considera que a identificação pelo uso do cordão pode facilitar atendimento mais adequado, reduzir situações de incompreensão e favorecer resposta mais célere às necessidades da pessoa com doença de Parkinson. — O cordão não substitui políticas assistenciais nem cria, por si só, prestação material de saúde, mas pode funcionar como instrumento complementar de comunicação em favor do cuidado, da segurança e da humanização do atendimento — afirmou.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/11/aprovado-na-cas-cordao-para-identificar-pessoa-com-doenca-de-parkinson",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-11T17:00:43Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-11T18:12:10",
-      "primeira_vez_em": "2026-11-11T18:12:10"
     },
     "467ddb5152fb2f50": {
       "id": "467ddb5152fb2f50",
@@ -2189,7 +1942,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-11T03:59:16",
+      "coletado_em": "2026-12-12T03:51:22",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     "c37f1dad29849ecc": {
@@ -2407,7 +2160,7 @@
         "NFSe",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-11T03:59:23",
+      "coletado_em": "2026-12-12T03:51:28",
       "primeira_vez_em": "2026-11-14T16:47:06"
     },
     "770ce1a6a274fa63": {
@@ -3273,7 +3026,7 @@
         "Reforma Tributária",
         "NFSe"
       ],
-      "coletado_em": "2026-12-11T03:59:23",
+      "coletado_em": "2026-12-12T03:51:28",
       "primeira_vez_em": "2026-11-18T19:11:11"
     },
     "ec358868bb1d111d": {
@@ -3832,7 +3585,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-06T19:00:32",
+      "coletado_em": "2026-12-12T03:54:15",
       "primeira_vez_em": "2026-11-19T19:18:53"
     },
     "031f2505da1b271e": {
@@ -4036,7 +3789,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:02:13",
+      "coletado_em": "2026-12-12T03:54:15",
       "primeira_vez_em": "2026-11-20T18:57:49"
     },
     "62254b6b272cc2aa": {
@@ -4951,7 +4704,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-11T03:59:21",
+      "coletado_em": "2026-12-12T03:51:26",
       "primeira_vez_em": "2026-11-27T19:43:44"
     },
     "b5caaf9658b67379": {
@@ -5147,7 +4900,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:01:04",
+      "coletado_em": "2026-12-12T03:53:09",
       "primeira_vez_em": "2026-11-27T19:45:59"
     },
     "383686a39ac760ec": {
@@ -5217,7 +4970,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:02:13",
+      "coletado_em": "2026-12-12T03:54:15",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "894019a17df6e318": {
@@ -5231,7 +4984,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:02:13",
+      "coletado_em": "2026-12-12T03:54:15",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "a330f3cbbf29e89c": {
@@ -5245,7 +4998,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:02:13",
+      "coletado_em": "2026-12-12T03:54:15",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "1db9ae12277b2c10": {
@@ -5259,7 +5012,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:02:13",
+      "coletado_em": "2026-12-12T03:54:15",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "96724021e07b49dd": {
@@ -5482,7 +5235,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:23",
+      "coletado_em": "2026-12-12T03:51:28",
       "primeira_vez_em": "2026-12-02T08:21:46"
     },
     "06075eb3bd5a19e2": {
@@ -5498,7 +5251,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-11T03:59:25",
+      "coletado_em": "2026-12-12T03:51:29",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     "98e0a59def964aea": {
@@ -5512,7 +5265,7 @@
       "data_publicacao": "30/11/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:25",
+      "coletado_em": "2026-12-12T03:51:29",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     "3d0e3f16a23a44ec": {
@@ -5828,7 +5581,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:22",
+      "coletado_em": "2026-12-12T03:51:27",
       "primeira_vez_em": "2026-12-03T13:00:26"
     },
     "ee94bc7511b6e841": {
@@ -5842,7 +5595,7 @@
       "data_publicacao": "02/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:25",
+      "coletado_em": "2026-12-12T03:51:29",
       "primeira_vez_em": "2026-12-03T13:00:29"
     },
     "d3393d69c9c3aabf": {
@@ -6068,7 +5821,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:32",
+      "coletado_em": "2026-12-12T03:51:36",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "8bcce2d42fae7330": {
@@ -6085,7 +5838,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:32",
+      "coletado_em": "2026-12-12T03:51:36",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "d022dbd4a680d79a": {
@@ -6103,7 +5856,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-11T03:59:32",
+      "coletado_em": "2026-12-12T03:51:36",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "48a06d52fb5e99f9": {
@@ -6119,7 +5872,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:34",
+      "coletado_em": "2026-12-12T03:51:37",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     "7d500fd98b3a838c": {
@@ -6135,7 +5888,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:36",
+      "coletado_em": "2026-12-12T03:51:39",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     "e6ac9f42c3114246": {
@@ -6152,7 +5905,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-11T03:59:38",
+      "coletado_em": "2026-12-12T03:51:41",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     "28b77a5d1fe5fa6b": {
@@ -6259,7 +6012,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:01:04",
+      "coletado_em": "2026-12-12T03:53:09",
       "primeira_vez_em": "2026-12-03T13:02:05"
     },
     "babda378d70767d7": {
@@ -6305,7 +6058,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-11T03:59:21",
+      "coletado_em": "2026-12-12T03:51:26",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "adaabc48ea021ed2": {
@@ -6319,7 +6072,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:21",
+      "coletado_em": "2026-12-12T03:51:26",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "87c2023c23028856": {
@@ -6335,7 +6088,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-11T03:59:21",
+      "coletado_em": "2026-12-12T03:51:26",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "9b63525329651863": {
@@ -6351,7 +6104,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-11T03:59:21",
+      "coletado_em": "2026-12-12T03:51:26",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "e7b1ef555ddff485": {
@@ -6368,7 +6121,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-11T03:59:21",
+      "coletado_em": "2026-12-12T03:51:26",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "188a34f7c196179c": {
@@ -6384,7 +6137,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-11T03:59:21",
+      "coletado_em": "2026-12-12T03:51:26",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "9ec0e58657cbea1c": {
@@ -6398,7 +6151,7 @@
       "data_publicacao": "04/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:25",
+      "coletado_em": "2026-12-12T03:51:29",
       "primeira_vez_em": "2026-12-04T19:30:37"
     },
     "47492154865eaa72": {
@@ -6677,7 +6430,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-11T03:59:16",
+      "coletado_em": "2026-12-12T03:51:22",
       "primeira_vez_em": "2026-12-05T18:59:50"
     },
     "71654377b08ad95c": {
@@ -6693,7 +6446,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:23",
+      "coletado_em": "2026-12-12T03:51:28",
       "primeira_vez_em": "2026-12-05T18:59:58"
     },
     "0e2ebaf94d137e91": {
@@ -6841,7 +6594,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:02:13",
+      "coletado_em": "2026-12-12T03:54:15",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     "7cc77375b007a0af": {
@@ -6855,7 +6608,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:02:13",
+      "coletado_em": "2026-12-12T03:54:15",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     "7866100b0adc975e": {
@@ -7126,7 +6879,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:32",
+      "coletado_em": "2026-12-12T03:51:36",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "64007d4dcc991ffe": {
@@ -7144,7 +6897,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:32",
+      "coletado_em": "2026-12-12T03:51:36",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "952c68f33cda2c6b": {
@@ -7547,7 +7300,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-11T03:59:21",
+      "coletado_em": "2026-12-12T03:51:26",
       "primeira_vez_em": "2026-12-10T01:11:43"
     },
     "dab0c0e3015ea1ed": {
@@ -7563,7 +7316,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:23",
+      "coletado_em": "2026-12-12T03:51:28",
       "primeira_vez_em": "2026-12-10T01:11:46"
     },
     "7981b8a0dd480c03": {
@@ -7749,7 +7502,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-11T03:59:32",
+      "coletado_em": "2026-12-12T03:51:36",
       "primeira_vez_em": "2026-12-10T01:11:57"
     },
     "0fca59e0ac8de12d": {
@@ -7849,7 +7602,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:01:04",
+      "coletado_em": "2026-12-12T03:53:09",
       "primeira_vez_em": "2026-12-10T01:13:29"
     },
     "af74af496bba1f64": {
@@ -7863,7 +7616,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:01:28",
+      "coletado_em": "2026-12-12T03:53:31",
       "primeira_vez_em": "2026-12-10T01:14:01"
     },
     "d5fab31f65ca332f": {
@@ -7879,7 +7632,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-11T03:59:21",
+      "coletado_em": "2026-12-12T03:51:26",
       "primeira_vez_em": "2026-12-11T03:59:21"
     },
     "73fa0443ced691ee": {
@@ -7893,7 +7646,7 @@
       "data_publicacao": "10/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:26",
+      "coletado_em": "2026-12-12T03:51:30",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     "7379d4bc551701e8": {
@@ -7907,7 +7660,7 @@
       "data_publicacao": "10/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:26",
+      "coletado_em": "2026-12-12T03:51:30",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     "040c2ef7071e97b0": {
@@ -7921,7 +7674,7 @@
       "data_publicacao": "10/12/2026",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:26",
+      "coletado_em": "2026-12-12T03:51:30",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     "622cbeffa12f5063": {
@@ -7935,7 +7688,7 @@
       "data_publicacao": "10/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T03:59:26",
+      "coletado_em": "2026-12-12T03:51:30",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     "d7c3a27d42a695a5": {
@@ -8169,7 +7922,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:01:28",
+      "coletado_em": "2026-12-12T03:53:31",
       "primeira_vez_em": "2026-12-11T04:01:28"
     },
     "05f49f34ca2a4766": {
@@ -8188,8 +7941,8 @@
     },
     "728dfbeae84dba12": {
       "id": "728dfbeae84dba12",
-      "titulo": "10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
-      "resumo": "10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
+      "titulo": "Anteontem 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
+      "resumo": "Anteontem 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
       "link": "https://www.fazenda.pr.gov.br/Noticia/Fundo-Estrategico-do-Parana-conquista-2o-lugar-no-31o-Premio-Nacional-de-Financas-Publicas",
       "fonte": "SEFAZ PR",
       "esfera": "estadual",
@@ -8197,7 +7950,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:02:13",
+      "coletado_em": "2026-12-12T03:54:15",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     "76f8dbe2eac0658c": {
@@ -8211,8 +7964,329 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-11T04:02:13",
+      "coletado_em": "2026-12-12T03:54:15",
       "primeira_vez_em": "2026-12-11T04:02:13"
+    },
+    "e9c94fe04028caf1": {
+      "id": "e9c94fe04028caf1",
+      "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
+      "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco (UFPE), por meio do projeto Receita Cidadã e do programa Novos Passos.",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
+      "fonte": "Receita Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-10T19:10:40Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:23",
+      "primeira_vez_em": "2026-12-12T03:51:23"
+    },
+    "ee4aeaadac7a2992": {
+      "id": "ee4aeaadac7a2992",
+      "titulo": "Nota Técnica SE/CGNFS-e nº 008 versão 1.3 (02/12/2026)",
+      "resumo": "Nota Técnica da Secretaria-Executiva do Comitê Gestor da NFS-e (SE/NFS-e) que dispõe sobre o DANFSe.",
+      "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf",
+      "fonte": "NFSe - Notas Técnicas RTC",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "02/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NFSe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-12T03:51:27",
+      "primeira_vez_em": "2026-12-12T03:51:27"
+    },
+    "cfa0e5e6f38a03e1": {
+      "id": "cfa0e5e6f38a03e1",
+      "titulo": "PGFN celebra acordo de R$ 271 milhões com Atlético Mineiro",
+      "resumo": "Negociação engloba pagamento de débitos inscritos em dívida ativa, garantia com bens reais e estende responsabilidade solidária da SAF a passivo de R$ 460 milhões",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-celebra-acordo-de-r-271-milhoes-com-atletico-mineiro",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "11/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:29",
+      "primeira_vez_em": "2026-12-12T03:51:29"
+    },
+    "3d39309dfda783be": {
+      "id": "3d39309dfda783be",
+      "titulo": "Fazenda confirma permanência de Anelize Almeida à frente da PGFN",
+      "resumo": "Anúncio foi feito pelo futuro ministro Luiz Carlos Trabuco",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/fazenda-confirma-permanencia-de-anelize-almeida-a-frente-da-pgfn",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "11/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:29",
+      "primeira_vez_em": "2026-12-12T03:51:29"
+    },
+    "e7ddf5a908632b44": {
+      "id": "e7ddf5a908632b44",
+      "titulo": "Seminário da Corregedoria do Ministério da Fazenda debate integridade e prevenção de ilícitos nos setores público e privado",
+      "resumo": "A terceira edição do encontro reuniu representantes de instituições públicas e privadas para discutir mecanismos de prevenção, detecção e resposta a irregularidades",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/seminario-da-corregedoria-do-ministerio-da-fazenda-debate-integridade-e-prevencao-de-ilicitos-nos-setores-publico-e-privado",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "11/12/2026",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:30",
+      "primeira_vez_em": "2026-12-12T03:51:30"
+    },
+    "eeb749aa4bcdd5ed": {
+      "id": "eeb749aa4bcdd5ed",
+      "titulo": "Liberadas novas APIs para Apuração de CBS",
+      "resumo": "Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-libera-novas-apis-para-consulta-de-dados-e-emissao-de-darf-relativas-a-apuracao-da-cbs",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "11/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "CBS"
+      ],
+      "coletado_em": "2026-12-12T03:51:30",
+      "primeira_vez_em": "2026-12-12T03:51:30"
+    },
+    "6979dc4633a831c7": {
+      "id": "6979dc4633a831c7",
+      "titulo": "Novo Porto Seco de Foz do Iguaçu é apresentado e amplia capacidade logística da fronteira",
+      "resumo": "Com infraestrutura modernizada, maior capacidade operacional e novas tecnologias de controle aduaneiro, empreendimento prepara a região para o crescimento do comércio internacional nas próximas décadas",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/novo-porto-seco-de-foz-do-iguacu-e-apresentado-e-amplia-capacidade-logistica-da-fronteira",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "11/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:30",
+      "primeira_vez_em": "2026-12-12T03:51:30"
+    },
+    "3b182de4e1e6e57b": {
+      "id": "3b182de4e1e6e57b",
+      "titulo": "Fazenda debate financiamento da Transformação Ecológica e caminhos para fortalecer a sustentabilidade das contas públicas",
+      "resumo": "Mesa técnica conduzida por Carolina Grottera reuniu especialistas para discutir o uso mais eficiente dos recursos públicos, o aperfeiçoamento de instrumentos de financiamento e a mobilização de investimentos para a transição ecológica",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-debate-financiamento-da-transformacao-ecologica-e-caminhos-para-fortalecer-a-sustentabilidade-das-contas-publicas",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "11/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:30",
+      "primeira_vez_em": "2026-12-12T03:51:30"
+    },
+    "4fa3c4bb1e775c89": {
+      "id": "4fa3c4bb1e775c89",
+      "titulo": "O Brasil está pronto para o \"Super El Niño\"?",
+      "resumo": "O Brasil está pronto para o \"Super El Niño\"?",
+      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/o-brasil-esta-pronto-para-o-super-el-nino",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-11T23:21:55Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:34",
+      "primeira_vez_em": "2026-12-12T03:51:34"
+    },
+    "488aec7afe294424": {
+      "id": "488aec7afe294424",
+      "titulo": "Congresso promulga emenda do ajuste, que pode render R$ 1 trilhão em 10 anos",
+      "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, de 2026, que estabelece medidas de contenção de despesas quando a dívida pública aumenta em relação ao Produto Interno Bruto (PIB). Durante a sessão solene de promulgação, o relator da PEC na Câmara, deputado Mauro Benevides Filho (União-CE), leu o autógrafo da emenda e destacou a importância das medidas para a sustentabilidade da dívida pública. Segundo ele, o impacto fiscal da emenda poderá chegar a R$ 1 trilhão em dez anos. A sessão foi presidida por Davi Alcolumbre, presidente do Senado e do Congresso. Na Mesa, estava acompanhado por Hugo Motta, presidente da Câmara dos Deputados; e pelos ministros da Previdência, Wolney Queiroz; da Casa Civil, Miriam Belchior; e do Planejamento, Bruno Moretti. A emenda é resultado da PEC 26/2026, de autoria do senador Jaques Wagner (PT-BA), líder do governo no Senado. Relatada pelo senador Camilo Santana (PT-CE), a proposta foi aprovada pelos senadores na quinta-feira (10) e teve a votação concluída na Câmara dos Deputados nesta sexta-feira (11). Com a emenda, o financiamento de campanhas por empresas, proibido desde 2015 por decisão do Supremo Tribunal Federal (STF), volta a ser permitido. As condições para as doações deverão ser estabelecidas em lei. O texto do Senado condicionava as doações empresariais ao acionamento do mecanismo de contenção de despesas e limitava o total das contribuições a 30% dos recursos do Fundo Eleitoral de 2026, corrigidos pela inflação. As duas restrições foram retiradas pela Câmara. O texto também estabelece novas regras para o pagamento de precatórios e prevê a tributação de grandes empresas de serviços digitais, as chamadas big techs. Os deputados suprimiram três trechos do texto aprovado pelo Senado: a limitação dos repasses da União aos fundos de participação dos estados (FPE) e dos municípios (FPM) e da complementação da União ao Fundeb; as restrições ao financiamento empresarial de campanhas eleitorais; e uma das regras do procedimento de conciliação de precatórios. Contenção de despesas Quando for constatado aumento da dívida pública em relação ao PIB, o crescimento real das despesas primárias federais deverá ser inferior a 1,8% ao ano. Nessa hipótese, serão acionadas outras medidas de ajuste fiscal, entre elas: redução de 30% nas despesas de custeio administrativo, preservados os gastos com saúde e com manutenção e desenvolvimento do ensino; redução de 30% nos recursos do Fundo Eleitoral; redução de 20% nos benefícios tributários, ressalvadas as hipóteses previstas na Constituição; redução de 10% nas emendas parlamentares, ressalvadas as exceções previstas no texto. Os cortes no custeio administrativo e no Fundo Eleitoral terão como referência os valores previstos no Orçamento de 2026, corrigidos pela inflação. A emenda estabelece restrições à criação de vinculações de receitas e de pisos de despesas até 2030. Precatórios A emenda cria mecanismos de revisão dos precatórios — dívidas do poder público decorrentes de decisões judiciais — antes de sua inclusão no Orçamento da União. A verificação da regularidade desses créditos será feita no âmbito do Conselho Nacional de Justiça (CNJ). Os precatórios de elevado valor serão submetidos a uma câmara de conciliação, que permitirá a negociação de descontos e condições de pagamento. No caso de estados e municípios com débitos vencidos com a União, está prevista a compensação das dívidas. Entre as regras do procedimento de conciliação, o Senado havia aprovado um dispositivo que impedia que decisões judiciais sobre contestações à execução da dívida se tornassem definitivas. Essa regra foi retirada pela Câmara. Responsabilidade fiscal O texto incorpora à Constituição regras já previstas na Lei de Responsabilidade Fiscal (LRF). As propostas que criem ou ampliem despesas obrigatórias de caráter continuado, concedam, ampliem ou prorroguem benefícios tributários ou impliquem renúncia de receita deverão ser acompanhadas de estimativas de impacto orçamentário-financeiro e de medidas de compensação, ressalvadas as exceções previstas no texto. Serão nulas as normas que descumprirem essas exigências. A emenda cria o Conselho Federal de Governança Fiscal, integrado por representantes dos três Poderes e de órgãos autônomos, para acompanhar os resultados da política fiscal e promover ações coordenadas de controle do endividamento público. Outras medidas A União deverá instituir uma Contribuição de Intervenção no Domínio Econômico (Cide) sobre serviços digitais prestados por empresas de grande porte. A criação do tributo independe da evolução da dívida pública em relação ao PIB, e a alíquota será definida posteriormente. Entre as demais medidas previstas na emenda estão: criação do Fundo de Investimentos Estruturantes, destinado ao financiamento de projetos estratégicos; programa permanente de combate a fraudes e pagamentos indevidos de benefícios sociais e previdenciários; destinação, a partir de 2027, de pelo menos 8% dos recursos do Fundeb à criação de matrículas em tempo integral, até que sejam atingidas as metas do Plano Nacional de Educação; medidas de transparência remuneratória no serviço público; manutenção da cobrança do Imposto sobre Produtos Industrializados (IPI) até a entrada em vigor do Imposto Seletivo.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-11T21:28:44Z",
+      "impacto": "alto",
+      "tags": [
+        "Imposto Seletivo"
+      ],
+      "coletado_em": "2026-12-12T03:51:34",
+      "primeira_vez_em": "2026-12-12T03:51:34"
+    },
+    "524018f0e2b3972e": {
+      "id": "524018f0e2b3972e",
+      "titulo": "CCT aprova 14 concessões e renovações para emissoras de rádio",
+      "resumo": "A Comissão de Ciência e Tecnologia (CCT) do Senado aprovou na quarta-feira (9) 14 projetos de decreto legislativo (PDLs) que tratam de concessão, permissão e autorização para o funcionamento de emissoras de rádio em seis estados. As matérias seguem para promulgação. Dos 14 projetos, 11 são de rádios comunitárias, emissoras sem fins lucrativos voltadas à informação, à cultura e à integração social de determinada comunidade. Os outros três envolvem serviços de radiodifusão por concessão ou permissão: duas emissoras operam em frequência modulada (FM), e uma teve seu serviço de onda média (AM) adaptado para FM. As outorgas permitem que entidades explorem serviços de radiodifusão. Para as rádios comunitárias, é usada a modalidade de autorização, que não exige licitação. Os serviços por concessão ou permissão dependem de licitação e têm prazo determinado. A concessão, diferentemente da permissão, só pode ser encerrada nas situações previstas em lei. Veja a lista dos projetos aprovados: Emissoras de rádio outorgadas Solicitante Local Relator Modalidade Tipo Rede Tocantins de Comunicação Ltda. (PDL 504/2024) Porto Nacional (TO) Chico Rodrigues (PSB-RR) Renovação Concessão Associação Comunitária de Ananás (PDL 996/2025) Ananás (TO) Damares Alves (Republicanos-DF) Renovação Autorização Associação Comunitária de Radiodifusão Ondas Verdes (PDL 586/2025) Conceição do Rio Verde (MG) Damares Alves (Republicanos-DF) Renovação Autorização Associação Rádio Comunitária Luzimangues Independente FM (PDL 795/2025) Porto Nacional (TO) Damares Alves (Republicanos-DF) Outorga Autorização Associação dos Moradores do Centro de Borda da Mata (PDL 975/2025) Borda da Mata (MG) Damares Alves (Republicanos-DF) Renovação Autorização Frequência Brasileira de Comunicações Ltda./Frequência Brasil de Comunicações Ltda. (PDL 265/2025) Contenda (PR) Dra. Eudócia (PSDB-AL) Renovação Permissão Grupo Mutirão (PDL 1.051/2021) Luís Gomes (RN) Efraim Filho (PL-PB) Renovação Autorização Associação Comunitária de Desenvolvimento Artístico e Cultural de Caracol (PDL 452/2024) Caracol (MS) Izalci Lucas (PL-DF) Renovação Autorização Fundação Educacional Cultural João Calvino (PDL 1.057/2025) Resplendor (MG) Izalci Lucas (PL-DF) Renovação Permissão Associação Cultural e Educativa de Radiodifusão Comunitária (ACERC) (PDL 721/2021) Santa Branca (SP) Nelsinho Trad (PSD-MS) Renovação Autorização Associação de Desenvolvimento Artístico, Cultural e Social Liberdade (PDL 43/2024) Ipuã (SP) Nelsinho Trad (PSD-MS) Renovação Autorização Associação Rádio Comunitária Atividade de Juquiá (PDL 122/2024) Juquiá (SP) Nelsinho Trad (PSD-MS) Renovação Autorização Associação Cultural Comunitária Cerqueirense (PDL 135/2024) Cerqueira César (SP) Nelsinho Trad (PSD-MS) Renovação Autorização Associação Comunitária Cultural e Educacional de Barra Bonita (PDL 619/2025) Barra Bonita (SP) Nelsinho Trad (PSD-MS) Outorga Autorização Requerimentos A comissão aprovou requerimentos de informações ao Ministério das Comunicações sobre os seguintes pedidos: Requerimentos de informações Solicitante Local Relator Rádio Clube de Tanabi Ltda. (PDL 555/2024) Tanabi (SP) Astronauta Marcos Pontes (PL-SP) Rádio Clube Ararense Ltda. (PDL 582/2024) Araras (SP) Astronauta Marcos Pontes (PL-SP) Brasil Emissoras Aliadas Sociedade Ltda. (PDL 469/2025) Santa Bárbara d'Oeste (SP) Astronauta Marcos Pontes (PL-SP) Rádio Emissora de Campos do Jordão Ltda. (PDL 889/2025) Campos do Jordão (SP) Astronauta Marcos Pontes (PL-SP) Vitória Clementino, sob supervisão de Dante Accioly",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/cct-aprova-14-concessoes-e-renovacoes-para-emissoras-de-radio",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-11T20:18:43Z",
+      "impacto": "médio",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-12T03:51:34",
+      "primeira_vez_em": "2026-12-12T03:51:34"
+    },
+    "e5381647b29c8644": {
+      "id": "e5381647b29c8644",
+      "titulo": "LDO de 2027 e vetos presidenciais estão na pauta do Congresso na terça",
+      "resumo": "Em sessão conjunta nesta terça-feira (15), às 10h, o Congresso Nacional pode votar o projeto da Lei de Diretrizes Orçamentárias (LDO) do próximo ano. Os senadores e deputados deverão analisar ainda 34 vetos presidenciais, além de projetos de abertura de créditos orçamentários e projetos de resolução. O relatório final do projeto da LDO (PLN 2/2026) foi aprovado na quarta-feira (9) na Comissão Mista de Orçamento (CMO) e seguiu para apreciação do Plenário do Congresso. A proposta foi relatada na CMO pelo senador Eduardo Gomes (PL-TO). O texto estabelece as regras para a elaboração do Orçamento de 2027, fixando uma meta de resultado relacionada a receitas e despesas. Também define meta de superávit de R$ 73,22 bilhões (0,5% do PIB), com limite de tolerância de R$ 36,61 bilhões. No próximo ano, de acordo com o texto, serão excluídas da apuração do resultado primário a parcela de precatórios e requisições de pequeno valor; os gastos com projetos estratégicos de defesa nacional; e as despesas temporárias com saúde e educação custeadas pelo Fundo Social. Para as empresas estatais federais, a meta será de déficit primário de R$ 7,56 bilhões. O limite de despesas primárias para 2027 foi calculado em R$ 2,56 trilhões. As prioridades e as metas da administração pública federal para 2027 consistem no Novo PAC (Programa de Aceleração do Crescimento) e nos objetivos específicos do Plano Plurianual 2024-2027. As agendas prioritárias definidas no PPA incluem: combate à fome e redução das desigualdades; educação básica; saúde: atenção primária e atenção especializada; Novo PAC; neoindustrialização, trabalho, emprego e renda; combate ao desmatamento e enfrentamento da emergência climática. Vetos A pauta do Congresso inclui ainda a análise de 29 vetos parciais e cinco totais, além de cinco projetos de abertura de crédito extraordinário e dois projetos de resolução. Entre os vetos parciais, destaque para dispositivos da Lei Geral do Esporte (VET 14/2023), do Estatuto Digital da Criança e do Adolescente (VET 32/2025) e do marco legal do transporte público coletivo urbano (VET 30/2026). Entre os vetos totais, estão o uso da vale-cultura para atividades esportivas (VET 24/2024) e a implementação de idades máximas para ingresso nas carreiras das polícias militares e dos corpos de bombeiros militares dos estados e do Distrito Federal (VET 1/2026). A pauta inclui ainda o PLN 21/2026, que abre crédito especial de R$ 2.284.945 à Justiça do Distrito Federal e dos Territórios (para pagamentos a magistrados com aposentadoria compulsória) e à Justiça Eleitoral (para compensação financeira entre o Regime Próprio de Previdência Social da União e os Regimes Próprios de Previdência Social dos demais entes federados). Já o PRN 1/2026 propõe o funcionamento contínuo da Comissão Mista de Combate à Violência contra a Mulher (CMCVM) e padroniza as regras de funcionamento da Comissão Mista Permanente sobre Mudanças Climáticas (CMMC) e da Comissão Mista Permanente sobre Migrações Internacionais e Refugiados (CMMIR).",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-11T19:45:14Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:34",
+      "primeira_vez_em": "2026-12-12T03:51:34"
+    },
+    "ab145aebb7512d00": {
+      "id": "ab145aebb7512d00",
+      "titulo": "Senado define alíquota da CBS",
+      "resumo": "Senado define alíquota da CBS",
+      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/senado-define-aliquota-da-cbs",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-11T19:16:19Z",
+      "impacto": "alto",
+      "tags": [
+        "CBS"
+      ],
+      "coletado_em": "2026-12-12T03:51:34",
+      "primeira_vez_em": "2026-12-12T03:51:34"
+    },
+    "6dd9dada3819a3fd": {
+      "id": "6dd9dada3819a3fd",
+      "titulo": "Comissão de Relações Exteriores aprecia indicações para chefiar seis embaixadas",
+      "resumo": "A Comissão de Relações Exteriores (CRE) do Senado tem reunião marcada para a próxima terça-feira (15), às 9h, para examinar a indicação de seis diplomatas para chefiar seis embaixadas brasileiras. Costa do Marfim: Antônio Augusto Martins Cesar (MSF 58/2026), relatada pelo senador Hamilton Mourão (Republicanos-RS); Egito (e Eritreia de forma cumulativa): Paula Alves de Souza, (MSF 57/2026), relatada pelo senador Nelsinho Trad (PSD-MS); Itália (e Malta e San Marino de forma cumulativa): Fernando Luís Lemos Igreja (MSF 59/2026), relatada por Nelsinho Trad; Paquistão (e Tajiquistão de forma cumulativa): André Luiz Azevedo dos Santos (MSF 73/2026), relatada pelo senador Esperidião Amin (PP-SC). Paraguai: João Marcelo Galvão de Queiroz (MSF 72/2026), relatada por Nelsinho Trad; Venezuela: Guilherme de Aguiar Patriota (MSF 56/2026), relatada pelo senador Humberto Costa (PT-PE). Projetos Na mesma reunião, a CRE pode votar dois projetos. O PL 1.455/2022 divide a faixa de fronteira de 150 quilômetros em duas áreas: uma restrita, sujeita a controles mais rigorosos, e outra plena, com regras mais flexíveis para atividades econômicas. Do ex-senador Lasier Martins (RS), o projeto tem o apoio do relator, senador Luis Carlos Heinze (PP-RS). O PL 5.235/2026, do senador Paulo Paim (PT-RS), garante a migrantes, refugiados e apátridas acesso aos serviços de acolhimento do Sistema Único de Assistência Social (Suas). O texto recebeu parecer favorável da senadora Leany Lemos (PSB-DF).",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/comissao-de-relacoes-exteriores-aprecia-indicacoes-para-chefiar-seis-embaixadas",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-11T19:13:00Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:34",
+      "primeira_vez_em": "2026-12-12T03:51:34"
+    },
+    "f9c9551984526dda": {
+      "id": "f9c9551984526dda",
+      "titulo": "Mineração divide lideranças indígenas e setor produtivo em audiência",
+      "resumo": "O Grupo de Trabalho sobre a Regulamentação da Mineração em Terras Indígenas (GTMTI) debateu na terça-feira (8) os critérios e os desafios práticos para a elaboração da consulta prévia às comunidades indígenas, antes de eventual autorização de empreendimentos minerários. Durante a 7ª reunião do colegiado, representantes do setor produtivo defenderam a definição de regras e prazos claros para garantir segurança jurídica a investimentos, enquanto lideranças indígenas e parlamentares convidadas repudiaram a abertura de territórios à mineração e cobraram diligências nas aldeias antes da apresentação de qualquer relatório final do grupo de trabalho. Presidida pela senadora Tereza Cristina (PP-MS), a audiência tratou da aplicação da Convenção 169 da Organização Internacional do Trabalho (OIT), incorporada ao ordenamento jurídico brasileiro desde 2003, e das garantias previstas na Constituição. A convenção estabelece que é direito de povos indígenas e comunidades tradicionais serem ouvidos (em \"consulta livre, prévia e informada\") antes da adoção de medidas legislativas, administrativas ou obras que afetem diretamente seus territórios, direitos ou modo de vida. O relator do grupo de trabalho, senador Rogério Carvalho (PT-SE), receberá as contribuições apresentadas para a elaboração de parecer sobre o tema. Em agosto deste ano, o Supremo Tribunal Federal (STF) decidiu que o Congresso teria um prazo de 24 meses para propor lei sobre a questão. Na abertura dos trabalhos, Tereza Cristina destacou que a consulta precisa ser conduzida de boa-fé, antes de qualquer decisão administrativa, respeitando a organização social e as particularidades culturais de cada povo, sem perder de vista a segurança jurídica. — Não existe uma realidade indígena única; são diferentes povos, culturas, organizações sociais e formas de compreender e se relacionar com os seus territórios. Regulamentar essa matéria exige responsabilidade: é preciso respeitar os direitos constitucionais dos povos indígenas e, ao mesmo tempo, enfrentar uma discussão que o Brasil não pode continuar adiando — afirmou a senadora. Ela destacou a participação dos representantes indígenas na reunião. Segundo ela, é fundamental ouvir diretamente aqueles que serão alcançados por essa eventual regulamentação. — A mineração em terra indígena, objeto deste grupo de trabalho, é uma matéria sensível e complexa, que exige responsabilidade e equilíbrio, segurança jurídica e, sobretudo, amplo diálogo com toda a sociedade. Esse diálogo é fundamental para que possamos avançar com maturidade, conciliando desenvolvimento econômico, proteção ambiental e respeito aos direitos dos povos indígenas, sem perder de vista a realidade brasileira. Rejeição à mineração e denúncias Os representantes da Articulação dos Povos Indígenas do Brasil (Apib) manifestaram rejeição à atividade minerária em terras indígenas e cobraram presença efetiva do Estado no combate ao garimpo ilegal e na proteção das comunidades. O líder indígena Wairiri Hekurari Yanomami, conhecido como Junior Hekurari, lembrou a crise humanitária provocada pela invasão de mais de 26 mil garimpeiros na Terra Indígena Yanomami, além de citar tragédias como o rompimento da barragem de Brumadinho (MG) e os altos índices de contaminação por mercúrio entre os povos ianomâmi e munduruku. Ele também alertou para o risco à sobrevivência de povos indígenas isolados. — Todos os indígenas, nas comunidades em que moram, se perguntam: o que é mineração? Mineração resolve? É um direito? Não. A mineração mata, tira o direito dos povos indígenas bem viverem, principalmente as crianças. Simplesmente não queremos a mineração nas terras indígenas. Queremos ser respeitados, ouvidos, e queremos investimento para segurança pública, para trabalhar contra a mineração ilegal — declarou Junior Hekurari. A liderança indígena Alessandra Munduruku criticou o formato da discussão em Brasília e afirmou que uma consulta legítima exige diálogo presencial nas aldeias, respeitando os protocolos próprios de cada etnia, com a participação de mulheres, idosos, crianças e pajés. Ela afirmou que no Brasil existem mais de 290 povos indígenas com quase 1 milhão de pessoas. Alessandra apresentou dados de pesquisas da Fundação Oswaldo Cruz (Fiocruz) que apontam contaminação por mercúrio em 97% das mulheres e 91% dos bebês analisados em seu território, no Pará, e denunciou o assoreamento de rios, o avanço do narcotráfico e a falta de saneamento básico. — Quando a gente fala de consulta, é uma consulta com todos. Nós fazemos assembleias e passamos o dia e a noite discutindo um assunto, até o povo entender [...] Tem muita organização que está nos atacando, porque nós denunciamos, porque nós não podemos mais ficar calados. Nós decidimos, nós mulheres (porque não sou só eu, mas várias mulheres mundurucus), que vamos, sim, preservar a cultura e a língua, e que nós não estamos negociando e nunca vamos negociar a vida dos nossos filhos — afirmou, anunciando o envio ao colegiado de uma carta assinada por organizações indígenas. Impactos na saúde A deputada federal Célia Xakriabá (PSOL-MG), que integra a Frente Parlamentar Ambientalista e preside subcomissão sobre minerais críticos e terras-raras na Câmara dos Deputados, pediu que o colegiado não conclua nenhum projeto de lei sem fazer diligências prévias nos territórios indígenas. Ela ressaltou que a audiência pública em Brasília não substitui o processo de consulta. Célia Xakriabá também alertou para os impactos socioambientais e sanitários da exploração mineral. A deputada citou o aumento expressivo de internações por doenças respiratórias no Vale do Jequitinhonha (MG) associado à extração de lítio, além de casos de violência sexual contra meninas indígenas ligados ao garimpo. Para a parlamentar, a simples legalização da atividade não impede violações de direitos humanos, e o mercado internacional exige regras rígidas de rastreabilidade. — Nós não queremos mineração primitiva, nós queremos uma economia recivilizatória, porque tem muita coisa que o dinheiro não pode comprar. Nós precisamos de dinheiro, mas o dinheiro não pode estar acima da vida. A ex-ministra dos Povos Indígenas e deputada federal Sonia Guajajara (PSOL-SP) endossou o pedido de ampliação do prazo do grupo de trabalho e a realização de audiências territoriais antes de qualquer proposta legislativa. Ao recordar os impactos da crise sanitária e humanitária na Terra Indígena Yanomami e os desastres de Mariana e Brumadinho, ela afirmou que o Estado precisa antes cumprir passivos históricos de demarcação e proteção territorial. — Então a gente fica realmente preocupada, porque agora o Congresso discute uma regulamentação, mas quando você faz uma regulamentação que não considera toda essa diversidade de culturas, de territórios, de fauna, de flora, pode mais uma vez a gente estar legalizando essa destruição. O que está embaixo da terra não pode valer mais do que a vida de quem está acima dela— avaliou. Insegurança jurídica e infraestrutura Representantes da área de infraestrutura e logística apontaram que a ausência de regulamentação nacional da Convenção 169 da OIT gera judicialização e paralisa obras estratégicas. O economista e consultor em planejamento logístico Frederico Bussinger apresentou levantamento indicando que, das 20 maiores obras de infraestrutura do país, 17 enfrentam paralisações ligadas a impasses na consulta livre, prévia e informada às comunidades. Segundo Bussinger, a jurisprudência brasileira distorceu o sentido original da norma internacional ao transformar o diálogo em exigência de consentimento com poder de veto e sem prazos definidos. Ele defendeu que a futura lei estabeleça a União como titular da consulta, defina etapas com prazos determinados, separe o procedimento do licenciamento ambiental e restrinja a obrigatoriedade às terras já demarcadas e homologadas. O consultor citou experiências de participação econômica de comunidades indígenas no Canadá, nos Estados Unidos e na Austrália. — Será que nós não logramos compatibilizar o pior dos dois mundos? O que eu quero dizer com isso? Nós brasileiros, nós governo, nós sociedade conseguimos travar as atividades econômicas sem que nem o meio ambiente, nem indígenas e povos tradicionais estejam sendo protegidos, e valeria lembrar que a existência de atividades lícitas é um dos instrumentos \"antiatividades\" ilícitas. Ou seja, ao paralisar, ao inviabilizar as atividades lícitas, o terreno para as atividades ilícitas grassa com muito mais facilidade, que é o que nós temos visto. O CEO da Associação de Investidores em Infraestrutura Multissetorial (MoveInfra), Ronei Glanzmann, ressaltou que o setor projeta mais de R$ 300 bilhões em investimentos no país em 2026 e precisa de previsibilidade regulatória. Ele argumentou que projetos de ferrovias e hidrovias na Região Amazônica são fundamentais para reduzir a dependência do modal rodoviário e diminuir as emissões de gases de efeito estufa. — O Brasil é um país de todos e um país para todos, e é a isso que nós convidamos este grupo de trabalho, para que a gente discuta de maneira tranquila, de coração aberto, em prol de um desenvolvimento que é um desenvolvimento para toda a sociedade brasileira; para a população indígena, ribeirinha, mas para todos os 215 milhões de habitantes que vivem no Brasil, que precisam de infraestrutura, de transporte, de rodovias, ferrovias, portos, aeroportos, hidrovias — disse Glanzmann. Autodeterminação, atuação da ANM e agricultura indígena Falando a partir de sua experiência técnica no licenciamento ambiental no Poder Executivo, a consultora legislativa Rose Mirian Hofmann pontuou que a Convenção 169 substituiu a antiga visão integracionista pelo princípio da autodeterminação dos povos. Para ela, a consulta não deve ser tratada como mera formalidade burocrática nem reduzida a um debate binário sobre poder de veto, mas conduzida como uma negociação intercultural genuína e de boa-fé antes da emissão da licença prévia. Rose Hofmann observou que eventual regulamentação legislativa deve concentrar-se em estruturar os deveres e os prazos dos órgãos estatais — evitando contradições entre instituições como o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) e o Ministério dos Povos Indígenas —, sem interferir na forma interna de organização e decisão de cada povo. Já o superintendente de Outorga de Títulos Minerários da Agência Nacional de Mineração (ANM), André Elias Marques, relatou que o órgão recebeu recentemente um requerimento de permissão de lavra garimpeira na Terra Indígena Roosevelt, apresentado com base em decisão judicial, e encaminhou o pedido à Procuradoria Federal Especializada, diante da ausência de regulamentação legal. Ele apontou a falta de equipe multidisciplinar na agência — como antropólogos e indigenistas — para conduzir consultas e alertou para o avanço da garimpagem sobre rios e ilhas, como no Rio Tapajós, além da crescente pressão por minerais críticos e estratégicos em terras indígenas. — A ANM não é um órgão pró-mineração a qualquer custo: a gente fiscaliza e cobra boas práticas de engenharia, para que o socioambiental e o econômico estejam garantidos. A agência está à disposição para tecnicamente suportar a decisão e juridicamente executar a política pública que for decidida pelo país — afirmou. Por sua vez, o presidente da União Nacional dos Produtores e Agricultores Indígenas do Brasil (Unipbras), Aguinaldo Arruda Areco, da etnia terena, defendeu investimentos públicos e políticas de fomento à produção agrícola nas aldeias para combater a insegurança alimentar e gerar renda, citando experiências produtivas em Mato Grosso do Sul. Sobre a mineração, ele reforçou a necessidade de respeitar tanto as comunidades contrárias quanto aquelas que desejam discutir alternativas econômicas, sempre com observância aos protocolos de consulta. — Não dá para o nosso povo ficar embaixo dos solos com muita riqueza e passar a riqueza para outros. O nosso povo merece muito mais, merece o melhor. Ele cuida da natureza — afirmou Areco, que entregou à presidência do colegiado uma carta com contribuições de lideranças indígenas. Continuidade dos trabalhos Ao encerrar a reunião, a senadora Tereza Cristina afirmou ser contrária a votações apressadas e informou que conversará com o relator Rogério Carvalho e com o presidente do Senado, Davi Alcolumbre, para articular a reabertura do grupo de trabalho no próximo ano legislativo — após o encerramento formal do prazo regimental em 1º de fevereiro —, com o compromisso de fazer as diligências nas terras indígenas previstas no plano de trabalho. — Eu sou contra as votações de afogadilho, sou contra as coisas que não são discutidas abertamente com todos, porque elas acabam lá na frente não dando certo. Nós não podemos deixar as coisas nas condições em que elas se encontram — concluiu Tereza Cristina. Histórico de debates O grupo de trabalho foi instituído no Senado em outubro de 2025 com a finalidade de elaborar um projeto de lei que regulamente a atividade de mineração em terras indígenas. O GT já promoveu quatro audiências públicas preparatórias, além da reunião desta semana. Em 18 de novembro de 2025, a reunião abordou o conhecimento geológico das terras indígenas brasileiras e seu potencial mineral. Em 9 de dezembro de 2025, a discussão foi sobre arranjos sustentáveis para a atividade. Já em 2026, o colegiado debateu os modelos de participação direta e indireta dos povos indígenas nos resultados da lavra, em 10 de março, e ouviu especialistas e autoridades internacionais sobre experiências de direito comparado, em 14 de abril.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/mineracao-divide-liderancas-indigenas-e-setor-produtivo-em-audiencia",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-11T18:52:39Z",
+      "impacto": "alto",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-12T03:51:34",
+      "primeira_vez_em": "2026-12-12T03:51:34"
+    },
+    "d63aa03caae40a92": {
+      "id": "d63aa03caae40a92",
+      "titulo": "Participantes de audiência alertam para efeitos do consumo de pornografia",
+      "resumo": "Pesquisas apontam aumento do consumo de pornografia nos últimos anos. As plataformas digitais facilitaram o acesso a esse tipo de conteúdo, enquanto a inteligência artificial abriu novas possibilidades de produção e exploração. As informações foram apresentadas por participantes de audiência pública da Comissão de Direitos Humanos (CDH) do Senado nesta sexta-feira (11), que discutiu os impactos individuais e sociais do vício em pornografia. A audiência foi presidida pelo senador Eduardo Girão (Novo-CE), que lembrou que o Senado já havia debatido o tema em 2023, na Comissão de Assuntos Sociais (CAS). Segundo ele, o novo encontro busca ampliar a discussão, com foco na proteção de crianças, adolescentes e famílias. Girão afirmou que o consumo de pornografia deve ser tratado como questão de saúde pública e de direitos humanos, pelos possíveis impactos na saúde mental, nos relacionamentos e na estrutura familiar. Para o senador, o enfrentamento do problema exige a participação do Estado, das escolas, das comunidades e das famílias. — O silêncio protege quem faz mal, e a informação protege quem é vulnerável — afirmou Girão. Impactos O escritor Paulo Vitor Pina, autor de dois livros sobre o tema, alertou para o início precoce do consumo e para a vulnerabilidade dos adolescentes a comportamentos compulsivos. Segundo ele, a exposição nessa fase pode influenciar a percepção sobre sexo e relacionamentos e provocar ansiedade, problemas de autoestima e insatisfação nas relações reais. Com base em relatos de pessoas que começaram a consumir pornografia na adolescência e mantiveram o hábito na vida adulta, Pina afirmou que a compulsão pode levar à busca por conteúdos cada vez mais extremos, prejudicar relacionamentos, contribuir para traições e separações e afetar a vida profissional e familiar. A representante da ChildFund Brasil Águeda Carmo afirmou que a exposição precoce pode distorcer a percepção de crianças e adolescentes sobre o corpo, os limites, o consentimento e os riscos. Ela destacou que o Estatuto Digital da Criança e do Adolescente (ECA Digital) é uma referência mundial e que sua implementação pode ampliar as medidas de prevenção e proteção. — A lei já existe. A gente precisa que ela de fato seja implementada efetivamente — disse Águeda. O professor e sexólogo Cláudio Rufino mencionou estudos de pesquisadores norte-americanos que, segundo relatou, indicariam maior potencial de dependência da pornografia em comparação ao de drogas entorpecentes. Plataformas O representante do Conselho Federal de Psicologia (CFP) Claudio Donizetti Brites da Silva alertou que os algoritmos das plataformas digitais identificam as preferências dos usuários e recomendam conteúdos semelhantes, o que pode estimular o consumo contínuo. Segundo ele, o conteúdo pornográfico não depende mais apenas da busca do usuário: chega diretamente a ele, muitas vezes sem solicitação. Brites da Silva afirmou que a inteligência artificial amplia esse cenário ao permitir a criação de conteúdos pornográficos personalizados e a manipulação de imagens de pessoas reais sem consentimento, além da produção de imagens e vídeos falsos de crianças e adolescentes. Ele defendeu a regulação e a responsabilização das plataformas e empresas de tecnologia. — Tem esse encantamento de um controle absoluto sobre uma fantasia feita à medida — afirmou Brites da Silva, sobre os efeitos da inteligência artificial. O representante do Ministério da Saúde Fernando Pessoa de Albuquerque apontou a influência das plataformas pornográficas na formação da sexualidade de meninos e homens. Segundo ele, esses conteúdos podem reproduzir comportamentos misóginos, agressivos e de objetificação das mulheres. Albuquerque defendeu ações de informação e prevenção, especialmente para proteger crianças e adolescentes. — Muitas vezes a gente banaliza o uso da pornografia como se fosse algo que não pudesse causar danos à saúde — disse Albuquerque. Outros conteúdos A diretora do Instituto Isabel, Camila Cristina Monteiro Flores, destacou a presença de conteúdos sexualmente explícitos fora dos sites pornográficos, especialmente em músicas e livros acessíveis a crianças e adolescentes. Segundo ela, crianças podem reproduzir letras e coreografias de teor sexual sem compreender seu significado, e os pais podem desconhecer o conteúdo de livros comprados para os filhos. — De pouco adianta restringirmos o acesso de crianças a sites pornográficos se não refletirmos sobre os conteúdos sexualmente explícitos que naturalizamos nos ambientes em que elas convivem — afirmou Camila.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/participantes-de-audiencia-alertam-para-efeitos-do-consumo-de-pornografia",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-11T18:11:26Z",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:34",
+      "primeira_vez_em": "2026-12-12T03:51:34"
+    },
+    "df24675481607dc9": {
+      "id": "df24675481607dc9",
+      "titulo": "Aposentadoria 2027: pedágio 100% continua valendo. Veja quem pode",
+      "resumo": "Regra de transição não sofre alterações anuais e permite que segurados completem o dobro do tempo que faltava para aposentar",
+      "link": "https://jornalcontabil.com.br/noticia/aposentadoria-2027-pedagio-100-continua-valendo-veja-quem-pode/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Fri, 11 Dec 2026 19:32:17 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:47",
+      "primeira_vez_em": "2026-12-12T03:51:47"
+    },
+    "deb0f07c3158c41c": {
+      "id": "deb0f07c3158c41c",
+      "titulo": "Fundo DI ou Tesouro Selic: onde deixar a reserva de emergência para não perder rentabilidade",
+      "resumo": "Compare rentabilidade, taxas, impostos e liquidez entre Fundo DI e Tesouro Selic para escolher o melhor destino para sua reserva de emergência com segurança",
+      "link": "https://jornalcontabil.com.br/noticia/fundo-di-ou-tesouro-selic-onde-deixar-a-reserva-de-emergencia-para-nao-perder-rentabilidade/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Fri, 11 Dec 2026 18:27:08 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:47",
+      "primeira_vez_em": "2026-12-12T03:51:47"
+    },
+    "418c34933da80c16": {
+      "id": "418c34933da80c16",
+      "titulo": "Inventário de fim de ano exige atenção a estoques e documentos fiscais",
+      "resumo": "Contagem física ajuda empresas a identificar perdas, mercadorias danificadas e divergências nos registros antes do encerramento do exercício",
+      "link": "https://jornalcontabil.com.br/noticia/inventario-de-fim-de-ano-exige-atencao-a-estoques-e-documentos-fiscais/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Fri, 11 Dec 2026 18:22:56 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:47",
+      "primeira_vez_em": "2026-12-12T03:51:47"
+    },
+    "2b2cf4f6d70946c1": {
+      "id": "2b2cf4f6d70946c1",
+      "titulo": "DeRE atualiza tabela de códigos e aceita versão anterior",
+      "resumo": "Contribuintes podem utilizar as versões 1.3.0 e 1.4.0 da Tabela 11, mas precisam observar regras para atualizar o plano de contas",
+      "link": "https://jornalcontabil.com.br/noticia/dere-atualiza-tabela-de-codigos-e-aceita-versao-anterior/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Fri, 11 Dec 2026 17:07:28 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:47",
+      "primeira_vez_em": "2026-12-12T03:51:47"
+    },
+    "0cedea866754b28c": {
+      "id": "0cedea866754b28c",
+      "titulo": "Empresas precisam revisar bancos de horas e acordos trabalhistas após mudança na jornada",
+      "resumo": "Novos limites de trabalho exigem atenção dos departamentos pessoais aos saldos acumulados, às convenções coletivas e ao pagamento de horas extras",
+      "link": "https://jornalcontabil.com.br/noticia/empresas-precisam-revisar-bancos-de-horas-e-acordos-trabalhistas-apos-mudanca-na-jornada/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Fri, 11 Dec 2026 14:44:28 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:47",
+      "primeira_vez_em": "2026-12-12T03:51:47"
+    },
+    "0ef48ebc8a4ddf41": {
+      "id": "0ef48ebc8a4ddf41",
+      "titulo": "Câmara aprova texto-base da PEC do ajuste fiscal. Veja o que mudou",
+      "resumo": "Proposta estabelece limites para despesas públicas, reduz recursos de emendas e prevê mecanismos de contenção de gastos",
+      "link": "https://jornalcontabil.com.br/noticia/camara-aprova-texto-base-da-pec-do-ajuste-fiscal-veja-o-que-mudou/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Fri, 11 Dec 2026 13:30:11 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:47",
+      "primeira_vez_em": "2026-12-12T03:51:47"
     }
   }
 }
