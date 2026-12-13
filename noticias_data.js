@@ -1,5 +1,5 @@
 const RADAR_DADOS = {
-  "geradoEm": "2026-12-12T03:55:54",
+  "geradoEm": "2026-12-13T02:33:44",
   "noticias": [
     {
       "id": "609f3786f63814cd",
@@ -14,7 +14,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-12T03:55:54",
+      "coletado_em": "2026-12-13T02:33:43",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     {
@@ -30,7 +30,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-12T03:55:50",
+      "coletado_em": "2026-12-13T02:33:40",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -44,7 +44,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:55:50",
+      "coletado_em": "2026-12-13T02:33:40",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -60,7 +60,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-12T03:55:50",
+      "coletado_em": "2026-12-13T02:33:40",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -74,7 +74,7 @@ const RADAR_DADOS = {
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:55:49",
+      "coletado_em": "2026-12-13T02:33:38",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -90,7 +90,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-12T03:55:49",
+      "coletado_em": "2026-12-13T02:33:38",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -106,7 +106,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-12T03:55:48",
+      "coletado_em": "2026-12-13T02:33:37",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     {
@@ -120,7 +120,7 @@ const RADAR_DADOS = {
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:55:45",
+      "coletado_em": "2026-12-13T02:33:35",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -134,7 +134,7 @@ const RADAR_DADOS = {
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:55:45",
+      "coletado_em": "2026-12-13T02:33:35",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -148,7 +148,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:55:45",
+      "coletado_em": "2026-12-13T02:33:35",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -164,7 +164,7 @@ const RADAR_DADOS = {
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-12T03:55:45",
+      "coletado_em": "2026-12-13T02:33:35",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -178,7 +178,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:55:45",
+      "coletado_em": "2026-12-13T02:33:35",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -192,7 +192,7 @@ const RADAR_DADOS = {
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:55:45",
+      "coletado_em": "2026-12-13T02:33:35",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -208,7 +208,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-12T03:55:44",
+      "coletado_em": "2026-12-13T02:33:33",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     {
@@ -224,7 +224,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-12T03:55:42",
+      "coletado_em": "2026-12-13T02:33:31",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     {
@@ -240,7 +240,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-12T03:55:41",
+      "coletado_em": "2026-12-13T02:33:30",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     {
@@ -254,7 +254,7 @@ const RADAR_DADOS = {
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:55:39",
+      "coletado_em": "2026-12-13T02:33:29",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     {
@@ -268,7 +268,7 @@ const RADAR_DADOS = {
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:55:38",
+      "coletado_em": "2026-12-13T02:33:27",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -284,7 +284,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-12T03:55:38",
+      "coletado_em": "2026-12-13T02:33:27",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -300,7 +300,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-12T03:55:38",
+      "coletado_em": "2026-12-13T02:33:27",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -316,7 +316,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-12T03:55:37",
+      "coletado_em": "2026-12-13T02:33:26",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -332,7 +332,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-12T03:55:37",
+      "coletado_em": "2026-12-13T02:33:26",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -348,7 +348,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-12T03:55:37",
+      "coletado_em": "2026-12-13T02:33:26",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     {
@@ -364,7 +364,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:55:35",
+      "coletado_em": "2026-12-13T02:33:24",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -380,7 +380,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-12T03:55:35",
+      "coletado_em": "2026-12-13T02:33:24",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -394,7 +394,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:54:15",
+      "coletado_em": "2026-12-13T02:31:58",
       "primeira_vez_em": "2026-11-19T19:18:53"
     },
     {
@@ -408,7 +408,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:54:15",
+      "coletado_em": "2026-12-13T02:31:58",
       "primeira_vez_em": "2026-11-20T18:57:49"
     },
     {
@@ -422,7 +422,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:54:15",
+      "coletado_em": "2026-12-13T02:31:58",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -436,7 +436,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:54:15",
+      "coletado_em": "2026-12-13T02:31:58",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -450,7 +450,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:54:15",
+      "coletado_em": "2026-12-13T02:31:58",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -464,7 +464,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:54:15",
+      "coletado_em": "2026-12-13T02:31:58",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -478,7 +478,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:54:15",
+      "coletado_em": "2026-12-13T02:31:58",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     {
@@ -492,7 +492,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:54:15",
+      "coletado_em": "2026-12-13T02:31:58",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     {
@@ -506,7 +506,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:54:15",
+      "coletado_em": "2026-12-13T02:31:58",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     {
@@ -520,7 +520,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:54:15",
+      "coletado_em": "2026-12-13T02:31:58",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     {
@@ -534,7 +534,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:53:31",
+      "coletado_em": "2026-12-13T02:31:13",
       "primeira_vez_em": "2026-12-10T01:14:01"
     },
     {
@@ -548,7 +548,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:53:31",
+      "coletado_em": "2026-12-13T02:31:13",
       "primeira_vez_em": "2026-12-11T04:01:28"
     },
     {
@@ -562,7 +562,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:53:09",
+      "coletado_em": "2026-12-13T02:30:44",
       "primeira_vez_em": "2026-11-27T19:45:59"
     },
     {
@@ -576,7 +576,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:53:09",
+      "coletado_em": "2026-12-13T02:30:44",
       "primeira_vez_em": "2026-12-03T13:02:05"
     },
     {
@@ -590,8 +590,54 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:53:09",
+      "coletado_em": "2026-12-13T02:30:44",
       "primeira_vez_em": "2026-12-10T01:13:29"
+    },
+    {
+      "id": "4d16eb417e6f99c9",
+      "titulo": "Notícias Durante o tradicional almoço na Fiec, governador Elmano exalta investimento anual recorde de R$ 6,7 bilhões 11/12/2026 – 16h37",
+      "resumo": "Notícias Durante o tradicional almoço na Fiec, governador Elmano exalta investimento anual recorde de R$ 6,7 bilhões 11/12/2026 – 16h37",
+      "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "11/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-13T02:30:26",
+      "primeira_vez_em": "2026-10-09T11:06:21"
+    },
+    {
+      "id": "1f588e686ac5fd39",
+      "titulo": "Ver mais matérias especiais arrow_forward",
+      "resumo": "Ver mais matérias especiais arrow_forward",
+      "link": "https://www.ce.gov.br/sefaz/todas-noticias/?categoria=materias-especiais",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-13T02:30:26",
+      "primeira_vez_em": "2026-10-09T11:06:21"
+    },
+    {
+      "id": "a7d35459de90aef7",
+      "titulo": "Comunicados MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária 10/12/2026 – 16h28",
+      "resumo": "Comunicados MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária 10/12/2026 – 16h28",
+      "link": "https://www.ce.gov.br/sefaz/categoria/comunicados/",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "10/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-13T02:30:26",
+      "primeira_vez_em": "2026-11-03T18:11:07"
     },
     {
       "id": "df24675481607dc9",
@@ -604,7 +650,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 11 Dec 2026 19:32:17 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:47",
+      "coletado_em": "2026-12-13T02:29:25",
       "primeira_vez_em": "2026-12-12T03:51:47"
     },
     {
@@ -618,7 +664,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 11 Dec 2026 18:27:08 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:47",
+      "coletado_em": "2026-12-13T02:29:25",
       "primeira_vez_em": "2026-12-12T03:51:47"
     },
     {
@@ -632,7 +678,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 11 Dec 2026 18:22:56 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:47",
+      "coletado_em": "2026-12-13T02:29:25",
       "primeira_vez_em": "2026-12-12T03:51:47"
     },
     {
@@ -646,7 +692,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 11 Dec 2026 17:07:28 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:47",
+      "coletado_em": "2026-12-13T02:29:25",
       "primeira_vez_em": "2026-12-12T03:51:47"
     },
     {
@@ -660,22 +706,22 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 11 Dec 2026 14:44:28 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:47",
+      "coletado_em": "2026-12-13T02:29:25",
       "primeira_vez_em": "2026-12-12T03:51:47"
     },
     {
-      "id": "0ef48ebc8a4ddf41",
-      "titulo": "Câmara aprova texto-base da PEC do ajuste fiscal. Veja o que mudou",
-      "resumo": "Proposta estabelece limites para despesas públicas, reduz recursos de emendas e prevê mecanismos de contenção de gastos",
-      "link": "https://jornalcontabil.com.br/noticia/camara-aprova-texto-base-da-pec-do-ajuste-fiscal-veja-o-que-mudou/",
+      "id": "5f2bba311c10ff3d",
+      "titulo": "Pix MEI 5 mil reais: veja quem terá direito e quando começam os pagamentos",
+      "resumo": "O Pix MEI deu mais um passo rumo à prática. O governo federal anunciou o programa em outubro de 2026, com incentivos financeiros de até R$ 5 mil para microempreendedores individuais. Agora, a proposta de incluir R$ 1,25 bilhão no Orçamento de 2027, enviada ao Congresso Nacional, dá novo impulso à iniciativa. O Pix MEI […]",
+      "link": "https://jornalcontabil.com.br/noticia/pix-mei-incentivo-5-mil-orcamento-2027/",
       "fonte": "Jornal Contábil",
       "esfera": "federal",
       "uf": "",
-      "data_publicacao": "Fri, 11 Dec 2026 13:30:11 +0000",
+      "data_publicacao": "Sat, 12 Dec 2026 19:34:16 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:47",
-      "primeira_vez_em": "2026-12-12T03:51:47"
+      "coletado_em": "2026-12-13T02:29:25",
+      "primeira_vez_em": "2026-12-13T02:29:25"
     },
     {
       "id": "f3fce5f00b2dda14",
@@ -690,7 +736,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:42",
+      "coletado_em": "2026-12-13T02:29:19",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     {
@@ -706,7 +752,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:41",
+      "coletado_em": "2026-12-13T02:29:17",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     {
@@ -723,7 +769,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-12T03:51:41",
+      "coletado_em": "2026-12-13T02:29:17",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     {
@@ -739,7 +785,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:39",
+      "coletado_em": "2026-12-13T02:29:15",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     {
@@ -755,7 +801,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:39",
+      "coletado_em": "2026-12-13T02:29:15",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     {
@@ -771,7 +817,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:39",
+      "coletado_em": "2026-12-13T02:29:15",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     {
@@ -787,7 +833,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:39",
+      "coletado_em": "2026-12-13T02:29:15",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     {
@@ -803,7 +849,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:37",
+      "coletado_em": "2026-12-13T02:29:14",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -819,7 +865,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:37",
+      "coletado_em": "2026-12-13T02:29:14",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -835,7 +881,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:37",
+      "coletado_em": "2026-12-13T02:29:14",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -851,7 +897,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:37",
+      "coletado_em": "2026-12-13T02:29:14",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     {
@@ -867,7 +913,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:37",
+      "coletado_em": "2026-12-13T02:29:14",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     {
@@ -883,7 +929,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:37",
+      "coletado_em": "2026-12-13T02:29:14",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     {
@@ -899,7 +945,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:36",
+      "coletado_em": "2026-12-13T02:29:11",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     {
@@ -916,7 +962,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:36",
+      "coletado_em": "2026-12-13T02:29:11",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     {
@@ -932,7 +978,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:36",
+      "coletado_em": "2026-12-13T02:29:11",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     {
@@ -949,7 +995,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:36",
+      "coletado_em": "2026-12-13T02:29:11",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     {
@@ -965,7 +1011,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:36",
+      "coletado_em": "2026-12-13T02:29:11",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     {
@@ -982,7 +1028,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:36",
+      "coletado_em": "2026-12-13T02:29:11",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     {
@@ -1000,7 +1046,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-12T03:51:36",
+      "coletado_em": "2026-12-13T02:29:11",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     {
@@ -1016,7 +1062,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:36",
+      "coletado_em": "2026-12-13T02:29:11",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     {
@@ -1034,7 +1080,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:36",
+      "coletado_em": "2026-12-13T02:29:11",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     {
@@ -1052,7 +1098,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:36",
+      "coletado_em": "2026-12-13T02:29:11",
       "primeira_vez_em": "2026-12-10T01:11:57"
     },
     {
@@ -1066,12 +1112,12 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-11T23:21:55Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:34",
+      "coletado_em": "2026-12-13T02:29:09",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     {
       "id": "488aec7afe294424",
-      "titulo": "Congresso promulga emenda do ajuste, que pode render R$ 1 trilhão em 10 anos",
+      "titulo": "Congresso promulga emenda do ajuste, com gatilhos para corte de gastos",
       "resumo": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, de 2026, que estabelece medidas de contenção de despesas quando a dívida pública aumenta em relação ao Produto Interno Bruto (PIB). Durante a sessão solene de promulgação, o relator da PEC na Câmara, deputado Mauro Benevides Filho (União-CE), leu o autógrafo da emenda e destacou a importância das medidas para a sustentabilidade da dívida pública. Segundo ele, o impacto fiscal da emenda poderá chegar a R$ 1 trilhão em dez anos. A sessão foi presidida por Davi Alcolumbre, presidente do Senado e do Congresso. Na Mesa, estava acompanhado por Hugo Motta, presidente da Câmara dos Deputados; e pelos ministros da Previdência, Wolney Queiroz; da Casa Civil, Miriam Belchior; e do Planejamento, Bruno Moretti. A emenda é resultado da PEC 26/2026, de autoria do senador Jaques Wagner (PT-BA), líder do governo no Senado. Relatada pelo senador Camilo Santana (PT-CE), a proposta foi aprovada pelos senadores na quinta-feira (10) e teve a votação concluída na Câmara dos Deputados nesta sexta-feira (11). Com a emenda, o financiamento de campanhas por empresas, proibido desde 2015 por decisão do Supremo Tribunal Federal (STF), volta a ser permitido. As condições para as doações deverão ser estabelecidas em lei. O texto do Senado condicionava as doações empresariais ao acionamento do mecanismo de contenção de despesas e limitava o total das contribuições a 30% dos recursos do Fundo Eleitoral de 2026, corrigidos pela inflação. As duas restrições foram retiradas pela Câmara. O texto também estabelece novas regras para o pagamento de precatórios e prevê a tributação de grandes empresas de serviços digitais, as chamadas big techs. Os deputados suprimiram três trechos do texto aprovado pelo Senado: a limitação dos repasses da União aos fundos de participação dos estados (FPE) e dos municípios (FPM) e da complementação da União ao Fundeb; as restrições ao financiamento empresarial de campanhas eleitorais; e uma das regras do procedimento de conciliação de precatórios. Contenção de despesas Quando for constatado aumento da dívida pública em relação ao PIB, o crescimento real das despesas primárias federais deverá ser inferior a 1,8% ao ano. Nessa hipótese, serão acionadas outras medidas de ajuste fiscal, entre elas: redução de 30% nas despesas de custeio administrativo, preservados os gastos com saúde e com manutenção e desenvolvimento do ensino; redução de 30% nos recursos do Fundo Eleitoral; redução de 20% nos benefícios tributários, ressalvadas as hipóteses previstas na Constituição; redução de 10% nas emendas parlamentares, ressalvadas as exceções previstas no texto. Os cortes no custeio administrativo e no Fundo Eleitoral terão como referência os valores previstos no Orçamento de 2026, corrigidos pela inflação. A emenda estabelece restrições à criação de vinculações de receitas e de pisos de despesas até 2030. Precatórios A emenda cria mecanismos de revisão dos precatórios — dívidas do poder público decorrentes de decisões judiciais — antes de sua inclusão no Orçamento da União. A verificação da regularidade desses créditos será feita no âmbito do Conselho Nacional de Justiça (CNJ). Os precatórios de elevado valor serão submetidos a uma câmara de conciliação, que permitirá a negociação de descontos e condições de pagamento. No caso de estados e municípios com débitos vencidos com a União, está prevista a compensação das dívidas. Entre as regras do procedimento de conciliação, o Senado havia aprovado um dispositivo que impedia que decisões judiciais sobre contestações à execução da dívida se tornassem definitivas. Essa regra foi retirada pela Câmara. Responsabilidade fiscal O texto incorpora à Constituição regras já previstas na Lei de Responsabilidade Fiscal (LRF). As propostas que criem ou ampliem despesas obrigatórias de caráter continuado, concedam, ampliem ou prorroguem benefícios tributários ou impliquem renúncia de receita deverão ser acompanhadas de estimativas de impacto orçamentário-financeiro e de medidas de compensação, ressalvadas as exceções previstas no texto. Serão nulas as normas que descumprirem essas exigências. A emenda cria o Conselho Federal de Governança Fiscal, integrado por representantes dos três Poderes e de órgãos autônomos, para acompanhar os resultados da política fiscal e promover ações coordenadas de controle do endividamento público. Outras medidas A União deverá instituir uma Contribuição de Intervenção no Domínio Econômico (Cide) sobre serviços digitais prestados por empresas de grande porte. A criação do tributo independe da evolução da dívida pública em relação ao PIB, e a alíquota será definida posteriormente. Entre as demais medidas previstas na emenda estão: criação do Fundo de Investimentos Estruturantes, destinado ao financiamento de projetos estratégicos; programa permanente de combate a fraudes e pagamentos indevidos de benefícios sociais e previdenciários; destinação, a partir de 2027, de pelo menos 8% dos recursos do Fundeb à criação de matrículas em tempo integral, até que sejam atingidas as metas do Plano Nacional de Educação; medidas de transparência remuneratória no serviço público; manutenção da cobrança do Imposto sobre Produtos Industrializados (IPI) até a entrada em vigor do Imposto Seletivo.",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
       "fonte": "Senado Federal",
@@ -1082,7 +1128,7 @@ const RADAR_DADOS = {
       "tags": [
         "Imposto Seletivo"
       ],
-      "coletado_em": "2026-12-12T03:51:34",
+      "coletado_em": "2026-12-13T02:29:09",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     {
@@ -1098,7 +1144,7 @@ const RADAR_DADOS = {
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-12T03:51:34",
+      "coletado_em": "2026-12-13T02:29:09",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     {
@@ -1112,7 +1158,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-11T19:45:14Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:34",
+      "coletado_em": "2026-12-13T02:29:09",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     {
@@ -1128,7 +1174,7 @@ const RADAR_DADOS = {
       "tags": [
         "CBS"
       ],
-      "coletado_em": "2026-12-12T03:51:34",
+      "coletado_em": "2026-12-13T02:29:09",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     {
@@ -1142,7 +1188,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-11T19:13:00Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:34",
+      "coletado_em": "2026-12-13T02:29:09",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     {
@@ -1158,7 +1204,7 @@ const RADAR_DADOS = {
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-12T03:51:34",
+      "coletado_em": "2026-12-13T02:29:09",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     {
@@ -1172,7 +1218,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-11T18:11:26Z",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:34",
+      "coletado_em": "2026-12-13T02:29:09",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     {
@@ -1186,7 +1232,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:30",
+      "coletado_em": "2026-12-13T02:29:06",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     {
@@ -1200,7 +1246,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:30",
+      "coletado_em": "2026-12-13T02:29:06",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     {
@@ -1214,7 +1260,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/12/2026",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:30",
+      "coletado_em": "2026-12-13T02:29:06",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     {
@@ -1228,7 +1274,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:30",
+      "coletado_em": "2026-12-13T02:29:06",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     {
@@ -1242,7 +1288,7 @@ const RADAR_DADOS = {
       "data_publicacao": "11/12/2026",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:30",
+      "coletado_em": "2026-12-13T02:29:06",
       "primeira_vez_em": "2026-12-12T03:51:30"
     },
     {
@@ -1258,7 +1304,7 @@ const RADAR_DADOS = {
       "tags": [
         "CBS"
       ],
-      "coletado_em": "2026-12-12T03:51:30",
+      "coletado_em": "2026-12-13T02:29:06",
       "primeira_vez_em": "2026-12-12T03:51:30"
     },
     {
@@ -1272,7 +1318,7 @@ const RADAR_DADOS = {
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:30",
+      "coletado_em": "2026-12-13T02:29:06",
       "primeira_vez_em": "2026-12-12T03:51:30"
     },
     {
@@ -1286,7 +1332,7 @@ const RADAR_DADOS = {
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:30",
+      "coletado_em": "2026-12-13T02:29:06",
       "primeira_vez_em": "2026-12-12T03:51:30"
     },
     {
@@ -1302,7 +1348,7 @@ const RADAR_DADOS = {
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-12T03:51:29",
+      "coletado_em": "2026-12-13T02:29:05",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     {
@@ -1316,7 +1362,7 @@ const RADAR_DADOS = {
       "data_publicacao": "30/11/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:29",
+      "coletado_em": "2026-12-13T02:29:05",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     {
@@ -1330,7 +1376,7 @@ const RADAR_DADOS = {
       "data_publicacao": "02/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:29",
+      "coletado_em": "2026-12-13T02:29:05",
       "primeira_vez_em": "2026-12-03T13:00:29"
     },
     {
@@ -1344,7 +1390,7 @@ const RADAR_DADOS = {
       "data_publicacao": "04/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:29",
+      "coletado_em": "2026-12-13T02:29:05",
       "primeira_vez_em": "2026-12-04T19:30:37"
     },
     {
@@ -1358,7 +1404,7 @@ const RADAR_DADOS = {
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:29",
+      "coletado_em": "2026-12-13T02:29:05",
       "primeira_vez_em": "2026-12-12T03:51:29"
     },
     {
@@ -1372,7 +1418,7 @@ const RADAR_DADOS = {
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:29",
+      "coletado_em": "2026-12-13T02:29:05",
       "primeira_vez_em": "2026-12-12T03:51:29"
     },
     {
@@ -1391,7 +1437,7 @@ const RADAR_DADOS = {
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:28",
+      "coletado_em": "2026-12-13T02:29:04",
       "primeira_vez_em": "2026-10-29T17:11:22"
     },
     {
@@ -1409,7 +1455,7 @@ const RADAR_DADOS = {
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-12T03:51:28",
+      "coletado_em": "2026-12-13T02:29:04",
       "primeira_vez_em": "2026-10-30T16:52:26"
     },
     {
@@ -1425,7 +1471,7 @@ const RADAR_DADOS = {
       "tags": [
         "NFSe"
       ],
-      "coletado_em": "2026-12-12T03:51:28",
+      "coletado_em": "2026-12-13T02:29:04",
       "primeira_vez_em": "2026-11-01T16:57:18"
     },
     {
@@ -1444,7 +1490,7 @@ const RADAR_DADOS = {
         "NFSe",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-12T03:51:28",
+      "coletado_em": "2026-12-13T02:29:04",
       "primeira_vez_em": "2026-11-14T16:47:06"
     },
     {
@@ -1461,7 +1507,7 @@ const RADAR_DADOS = {
         "Reforma Tributária",
         "NFSe"
       ],
-      "coletado_em": "2026-12-12T03:51:28",
+      "coletado_em": "2026-12-13T02:29:04",
       "primeira_vez_em": "2026-11-18T19:11:11"
     },
     {
@@ -1478,7 +1524,7 @@ const RADAR_DADOS = {
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:28",
+      "coletado_em": "2026-12-13T02:29:04",
       "primeira_vez_em": "2026-12-02T08:21:46"
     },
     {
@@ -1494,7 +1540,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:28",
+      "coletado_em": "2026-12-13T02:29:04",
       "primeira_vez_em": "2026-12-05T18:59:58"
     },
     {
@@ -1510,7 +1556,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:28",
+      "coletado_em": "2026-12-13T02:29:04",
       "primeira_vez_em": "2026-12-10T01:11:46"
     },
     {
@@ -1524,7 +1570,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:27",
+      "coletado_em": "2026-12-13T02:29:03",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     {
@@ -1541,7 +1587,7 @@ const RADAR_DADOS = {
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:27",
+      "coletado_em": "2026-12-13T02:29:03",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     {
@@ -1559,7 +1605,7 @@ const RADAR_DADOS = {
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:27",
+      "coletado_em": "2026-12-13T02:29:03",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     {
@@ -1573,7 +1619,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:27",
+      "coletado_em": "2026-12-13T02:29:03",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     {
@@ -1591,7 +1637,7 @@ const RADAR_DADOS = {
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:27",
+      "coletado_em": "2026-12-13T02:29:03",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     {
@@ -1609,7 +1655,7 @@ const RADAR_DADOS = {
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:27",
+      "coletado_em": "2026-12-13T02:29:03",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     {
@@ -1626,7 +1672,7 @@ const RADAR_DADOS = {
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:27",
+      "coletado_em": "2026-12-13T02:29:03",
       "primeira_vez_em": "2026-10-03T11:59:05"
     },
     {
@@ -1640,7 +1686,7 @@ const RADAR_DADOS = {
       "data_publicacao": "26/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:27",
+      "coletado_em": "2026-12-13T02:29:03",
       "primeira_vez_em": "2026-10-27T16:06:03"
     },
     {
@@ -1658,7 +1704,7 @@ const RADAR_DADOS = {
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:27",
+      "coletado_em": "2026-12-13T02:29:03",
       "primeira_vez_em": "2026-12-03T13:00:26"
     },
     {
@@ -1675,7 +1721,7 @@ const RADAR_DADOS = {
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-12T03:51:27",
+      "coletado_em": "2026-12-13T02:29:03",
       "primeira_vez_em": "2026-12-12T03:51:27"
     },
     {
@@ -1692,7 +1738,7 @@ const RADAR_DADOS = {
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-12T03:51:26",
+      "coletado_em": "2026-12-13T02:29:02",
       "primeira_vez_em": "2026-11-27T19:43:44"
     },
     {
@@ -1710,7 +1756,7 @@ const RADAR_DADOS = {
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-12T03:51:26",
+      "coletado_em": "2026-12-13T02:29:02",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     {
@@ -1724,7 +1770,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:26",
+      "coletado_em": "2026-12-13T02:29:02",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     {
@@ -1740,7 +1786,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-12T03:51:26",
+      "coletado_em": "2026-12-13T02:29:02",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     {
@@ -1756,7 +1802,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-12T03:51:26",
+      "coletado_em": "2026-12-13T02:29:02",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     {
@@ -1773,7 +1819,7 @@ const RADAR_DADOS = {
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-12T03:51:26",
+      "coletado_em": "2026-12-13T02:29:02",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     {
@@ -1789,7 +1835,7 @@ const RADAR_DADOS = {
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-12T03:51:26",
+      "coletado_em": "2026-12-13T02:29:02",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     {
@@ -1807,7 +1853,7 @@ const RADAR_DADOS = {
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-12T03:51:26",
+      "coletado_em": "2026-12-13T02:29:02",
       "primeira_vez_em": "2026-12-10T01:11:43"
     },
     {
@@ -1823,7 +1869,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-12T03:51:26",
+      "coletado_em": "2026-12-13T02:29:02",
       "primeira_vez_em": "2026-12-11T03:59:21"
     },
     {
@@ -1837,7 +1883,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:23",
+      "coletado_em": "2026-12-13T02:28:59",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     {
@@ -1851,7 +1897,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:23",
+      "coletado_em": "2026-12-13T02:28:59",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     {
@@ -1865,7 +1911,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-10T19:10:40Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:23",
+      "coletado_em": "2026-12-13T02:28:59",
       "primeira_vez_em": "2026-12-12T03:51:23"
     },
     {
@@ -1879,7 +1925,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:22",
+      "coletado_em": "2026-12-13T02:28:57",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1895,7 +1941,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-12T03:51:22",
+      "coletado_em": "2026-12-13T02:28:57",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1913,7 +1959,7 @@ const RADAR_DADOS = {
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-12T03:51:22",
+      "coletado_em": "2026-12-13T02:28:57",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1927,7 +1973,7 @@ const RADAR_DADOS = {
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-12T03:51:22",
+      "coletado_em": "2026-12-13T02:28:57",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1944,7 +1990,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-12T03:51:22",
+      "coletado_em": "2026-12-13T02:28:57",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     {
@@ -1960,7 +2006,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-12T03:51:22",
+      "coletado_em": "2026-12-13T02:28:57",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     {
@@ -1977,8 +2023,22 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-12T03:51:22",
+      "coletado_em": "2026-12-13T02:28:57",
       "primeira_vez_em": "2026-12-05T18:59:50"
+    },
+    {
+      "id": "0ef48ebc8a4ddf41",
+      "titulo": "Câmara aprova texto-base da PEC do ajuste fiscal. Veja o que mudou",
+      "resumo": "Proposta estabelece limites para despesas públicas, reduz recursos de emendas e prevê mecanismos de contenção de gastos",
+      "link": "https://jornalcontabil.com.br/noticia/camara-aprova-texto-base-da-pec-do-ajuste-fiscal-veja-o-que-mudou/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Fri, 11 Dec 2026 13:30:11 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-12T03:51:47",
+      "primeira_vez_em": "2026-12-12T03:51:47"
     },
     {
       "id": "05f49f34ca2a4766",
@@ -1993,52 +2053,6 @@ const RADAR_DADOS = {
       "tags": [],
       "coletado_em": "2026-12-11T04:02:13",
       "primeira_vez_em": "2026-12-11T04:02:13"
-    },
-    {
-      "id": "4d16eb417e6f99c9",
-      "titulo": "Notícias Sua Nota Tem Valor: bilhetes foram gerados para o 77º sorteio 09/12/2026 – 16h06",
-      "resumo": "Notícias Sua Nota Tem Valor: bilhetes foram gerados para o 77º sorteio 09/12/2026 – 16h06",
-      "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "09/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-11T04:00:46",
-      "primeira_vez_em": "2026-10-09T11:06:21"
-    },
-    {
-      "id": "1f588e686ac5fd39",
-      "titulo": "Ver mais matérias especiais arrow_forward",
-      "resumo": "Ver mais matérias especiais arrow_forward",
-      "link": "https://www.ce.gov.br/sefaz/todas-noticias/?categoria=materias-especiais",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-11T04:00:46",
-      "primeira_vez_em": "2026-10-09T11:06:21"
-    },
-    {
-      "id": "a7d35459de90aef7",
-      "titulo": "Comunicados MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária 10/12/2026 – 16h28",
-      "resumo": "Comunicados MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária 10/12/2026 – 16h28",
-      "link": "https://www.ce.gov.br/sefaz/categoria/comunicados/",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "10/12/2026",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS",
-        "CBS"
-      ],
-      "coletado_em": "2026-12-11T04:00:46",
-      "primeira_vez_em": "2026-11-03T18:11:07"
     },
     {
       "id": "ed8411faeb362674",
@@ -8058,236 +8072,6 @@ const RADAR_DADOS = {
       ],
       "coletado_em": "2026-11-13T18:17:31",
       "primeira_vez_em": "2026-10-01T15:54:20"
-    },
-    {
-      "id": "0e735492beb700a6",
-      "titulo": "Publicado há 4 semanas 14 de Outubro de 2026 12:23 Geral Inscrições para o 1º Prêmio Tesouro Estadual de Finanças Públicas terminam nesta quinta Compartilhe:",
-      "resumo": "Publicado há 4 semanas 14 de Outubro de 2026 12:23 Geral Inscrições para o 1º Prêmio Tesouro Estadual de Finanças Públicas terminam nesta quinta Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Inscricoes-para-o-1o-Premio-Tesouro-Estadual-de-Financas-Publicas-terminam-nesta-quinta",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:41:13",
-      "primeira_vez_em": "2026-10-15T11:20:20"
-    },
-    {
-      "id": "f57eab3c14d5b3dc",
-      "titulo": "Secretaria de Fazenda terá papel estratégico na execução do Prominas-Café Programa permite transferência de até R$ 100 milhões em créditos acumulados de ICMS",
-      "resumo": "Secretaria de Fazenda terá papel estratégico na execução do Prominas-Café Programa permite transferência de até R$ 100 milhões em créditos acumulados de ICMS",
-      "link": "https://www.fazenda.mg.gov.br/noticias/2026/2026.10.20_prominas_cafe/",
-      "fonte": "SEFAZ MG",
-      "esfera": "estadual",
-      "uf": "MG",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [
-        "ICMS"
-      ],
-      "coletado_em": "2026-11-12T18:40:40",
-      "primeira_vez_em": "2026-10-30T16:54:06"
-    },
-    {
-      "id": "04cc65edac399462",
-      "titulo": "Executivo terá novas possibilidades de remanejamento e suplementação de despesas",
-      "resumo": "O Congresso Nacional aprovou nesta quinta-feira (12) o projeto que altera o Orçamento de 2026 para ampliar as possibilidades de remanejamento e suplementação de despesas — por parte do Executivo — sem a necessidade de autorização do Parlamento. O projeto (PLN 18/2026), que foi apresentado pelo próprio governo, altera o artigo 4º da Lei Orçamentária Anual de 2026. A matéria segue para a sanção da Presidência da República. De acordo com o texto, as novas hipóteses de remanejamento são as seguintes: despesas de órgãos com autonomia financeira constitucional que estão fora dos limites do arcabouço fiscal (é o caso do Ministério Público da União e da Defensoria Pública da União, em cumprimento a decisões do Supremo Tribunal Federal); despesas relativas a projetos estratégicos na área de defesa nacional (previstos na Lei Complementar 221, de 2025, que destina R$ 30 bilhões para o setor nos próximos seis anos); ações de fiscalização, controle e preservação ambiental no âmbito do Ministério do Meio Ambiente e Mudança do Clima; remanejamento de recursos entre o Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf) e o Programa de Financiamento às Exportações (Proex). Com informações da Agência Câmara",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/12/executivo-tera-novas-possibilidades-de-remanejamento-e-suplementacao-de-despesas",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-12T18:26:44Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:47",
-      "primeira_vez_em": "2026-11-12T18:38:47"
-    },
-    {
-      "id": "3794977f27a464d5",
-      "titulo": "Davi defende respeito a divergências e fortalecimento do Parlamento",
-      "resumo": "O presidente do Senado e do Congresso Nacional, Davi Alcolumbre, defendeu nesta quinta-feira (12) o respeito às divergências políticas e a valorização do Poder Legislativo como fundamentais para o fortalecimento da democracia. Ao encerrar a sessão conjunta destinada à votação de projetos orçamentários, o senador criticou as agressões e ofensas no ambiente político e pediu aos parlamentares que mantenham a cordialidade e o respeito, mesmo diante de posições contrárias. — O Parlamento é isso: é a convergência do que é possível, é a divergência daqueles que pensam o contrário. Que a gente possa manter o respeito, a cordialidade, a gentileza, a atenção e respeitar aqueles que pensam diferente — afirmou. Davi ressaltou que o debate político pode ser mais produtivo quando as diferenças de opinião são tratadas com respeito. Para ele, a convivência democrática exige que os parlamentares reconheçam a legitimidade das posições divergentes, sem recorrer a ataques pessoais. O presidente do Congresso manifestou preocupação com o que classificou como “excessos”, que prejudicam não apenas a imagem do Poder Legislativo, mas também o exercício dos mandatos conferidos pela população. — Nós estamos sendo vítimas dos excessos, e os excessos não nos levam a um bom caminho. As agressões, as ofensas, fora do processo legislativo, não são boas para nós, enquanto Poder Legislativo brasileiro, principalmente para os atores políticos. Davi lembrou que os parlamentares assumiram compromissos com a população em áreas como saúde, educação, infraestrutura e segurança pública, e que o mandato deve servir para cumpri-los. Ele fez um apelo para que os próprios parlamentares contribuam para a valorização do Legislativo, em vez de enfraquecer sua atuação e sua importância institucional. — Às vezes eu fico muito sentido quando alguns congressistas tentam apequenar ou diminuir o nosso tamanho, o tamanho da nossa responsabilidade, o tamanho das nossas obrigações. Que a gente possa, em vez de diminuir o Parlamento, fortalecer o Parlamento. Porque fortalecendo o Parlamento nós estaremos fortalecendo o bem mais precioso que nós temos, que é a democracia — concluiu.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/12/davi-defende-respeito-a-divergencias-e-fortalecimento-do-parlamento",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-12T18:17:31Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:47",
-      "primeira_vez_em": "2026-11-12T18:38:47"
-    },
-    {
-      "id": "432b976ec7570a84",
-      "titulo": "Previdência e Bolsa Família terão crédito de R$ 149 bi após aval do Congresso",
-      "resumo": "O Congresso Nacional autorizou nesta quinta-feira (12) o governo a contratar operações de crédito de até R$ 149,4 bilhões para financiar o pagamento de aposentadorias, pensões, Bolsa Família e benefícios assistenciais. O texto foi aprovado em deputados e senadores, em votação nominal, e segue para sanção presidencial. A autorização está prevista no substitutivo ao Projeto de Lei do Congresso Nacional (PLN) 23/2026. Os recursos serão obtidos por meio da emissão de títulos públicos e destinados a despesas já previstas no Orçamento de 2026. Do total autorizado, R$ 119 bilhões serão destinados a benefícios previdenciários, R$ 26 bilhões ao Bolsa Família e R$ 4,4 bilhões ao Benefício de Prestação Continuada (BPC) e à Renda Mensal Vitalícia (RMV). Segundo o relator, deputado Hugo Leal (PSD-RJ), a proposta não cria novas despesas, mas altera as fontes de financiamento de gastos já autorizados. A aprovação é necessária porque as operações de crédito ultrapassam o limite estabelecido pela chamada regra de ouro, prevista no artigo 167, inciso III, da Constituição. A regra restringe a contratação de operações de crédito em valor superior ao das despesas de capital. A Constituição admite exceções mediante aprovação por maioria absoluta dos parlamentares de cada Casa do Congresso. Na Câmara, o substitutivo recebeu 402 votos favoráveis, 12 contrários e uma abstenção. No Senado, foram 55 votos favoráveis e nenhum contrário. A Comissão Mista de Orçamento (CMO) aprovou o substitutivo na terça-feira (10). O parecer recomenda que o governo apresente informações periódicas sobre as operações de crédito, a execução das despesas e os efeitos sobre a dívida pública. Também ressalta que a autorização deve respeitar o limite aprovado e não se tornar uma prática permanente de financiamento de despesas correntes por meio do endividamento.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/12/previdencia-e-bolsa-familia-terao-credito-de-r-149-bi-apos-aval-do-congresso",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-12T17:41:35Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:47",
-      "primeira_vez_em": "2026-11-12T18:38:47"
-    },
-    {
-      "id": "14f7ef50e36aa03b",
-      "titulo": "Congresso aprova indicação de suplente para o Conselho de Comunicação Social",
-      "resumo": "O Congresso Nacional aprovou, em sessão conjunta nesta quinta-feira (12), a indicação de Paulo Henrique Pimenta da Silva para ocupar uma vaga de membro suplente do Conselho de Comunicação Social (CCS), na representação das empresas de televisão. Ele substitui Fernando Justus Fischer. Paulo Henrique é diretor de Relações Institucionais do Sistema Brasileiro de Televisão (SBT). É bacharel em Comunicação Social pela Universidade de Brasília (UnB), com habilitação em Jornalismo, especialista em Gerenciamento de Crise e pós-graduando em Ciência Política na Universidade Federal do Rio Grande do Sul (UFRGS). Foi coordenador de Assuntos Legislativos da Associação Brasileira de Emissoras de Rádio e Televisão (Abert), responsável por sua indicação, e trabalhou em grupos de mídia, entidades de previdência complementar e na Câmara dos Deputados. Em 2018, recebeu o Prêmio CNBB de Comunicação na categoria melhor reportagem de revista. Conselho de Comunicação Social O CCS é formado por 13 membros titulares e 13 suplentes, que representam diferentes setores da sociedade. Entre eles estão empresas de rádio e televisão, imprensa escrita, engenheiros, cientistas da comunicação, profissionais de cinema, trabalhadores e representantes da sociedade civil. O mandato é de dois anos, com possibilidade de uma recondução consecutiva. O Conselho faz estudos, pareceres e recomendações sobre temas relacionados à comunicação social no Brasil, além de atender a solicitações encaminhadas pelo Congresso Nacional. Senadores e deputados também podem enviar propostas ao CCS para análise e manifestação dos conselheiros. O Conselho foi criado pela Lei 8.389, de 1991, e tem regimento interno próprio, aprovado pelo Ato da Mesa do Senado Federal nº 1, de 2013.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/12/congresso-aprova-indicacao-de-suplente-para-o-conselho-de-comunicacao-social",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-12T17:32:29Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:47",
-      "primeira_vez_em": "2026-11-12T18:38:47"
-    },
-    {
-      "id": "177a18141fe46c39",
-      "titulo": "Lei libera apoio a produtores de cana e até R$ 14,5 bi para renovar frota de caminhões",
-      "resumo": "Produtores de cana-de-açúcar afetados pela seca e por barreiras comerciais impostas pelos Estados Unidos poderão receber apoio financeiro de R$ 12 por tonelada produzida. A norma também autoriza até R$ 14,5 bilhões em financiamentos para a renovação sustentável da frota de transporte de cargas e passageiros. É o que estabelece a Lei 15.528, de 2026, sancionada pelo presidente da República em exercício, Geraldo Alckmin, e publicada no Diário Oficial da União desta quinta-feira (12). A medida beneficia ainda os setores de aviação civil, agronegócio e infraestrutura ao alterar regras de acesso a linhas de financiamento e fundos públicos. Para viabilizar as linhas de financiamento, o texto alterou as leis 9.818/1999, 11.540/2007 e 14.947/2024. Originado da Medida Provisória (MP) 1.374/2026, o projeto é de autoria do deputado Augusto Coutinho (Republicanos-PE) e teve como relator o senador Fernando Dueire (PSD-PE). Impactos financeiros Para a safra 2025/2026, o apoio financeiro pagará R$ 12 por tonelada de cana-de-açúcar efetivamente entregue a usinas, destilarias ou cooperativas do Nordeste. O pagamento exige comprovação por nota fiscal eletrônica. O impacto será de R$ 270 milhões neste ano. O benefício não será pago a produtores com qualquer participação societária nas empresas ou cooperativas destinatárias da matéria-prima. Segundo Dueire, o projeto não altera as receitas nem os gastos da União, pois apenas autoriza ações que o Executivo já realiza. A execução das medidas dependerá do orçamento disponível e da conveniência do Governo. Caminhões e ônibus A lei também autoriza a liberação de até R$ 14,5 bilhões em financiamentos destinados à renovação de frotas de transporte de cargas e passageiros que atendam a critérios de sustentabilidade ambiental, social e econômica. Entre os possíveis beneficiários estão caminhoneiros autônomos, pessoas físicas ligadas a cooperativas de transporte, microempreendedores individuais e empresas dos setores de transporte rodoviário ou urbano de cargas ou passageiros.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/12/lei-libera-apoio-a-produtores-de-cana-e-ate-r-14-5-bi-para-renovar-frota-de-caminhoes",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-12T17:30:10Z",
-      "impacto": "alto",
-      "tags": [
-        "NFe"
-      ],
-      "coletado_em": "2026-11-12T18:38:47",
-      "primeira_vez_em": "2026-11-12T18:38:47"
-    },
-    {
-      "id": "abd97e48dcd9465a",
-      "titulo": "Congresso aprova reforço orçamentário para ministérios e Judiciário",
-      "resumo": "O Congresso Nacional aprovou nesta quinta-feira (12) dez projetos de lei que liberam recursos para ministérios e para as justiças Federal, Eleitoral e do Trabalho, além da Defensoria Pública da União (DPU), Ministério Público da União (MPU) e Tribunal de Contas da União (TCU). A verba aprovada pelos parlamentares gira em torno de R$ 2 bilhões e será aplicada em ações como a construção e reajuste de obras em andamento, a melhoria da infraestrutura do sistema penitenciário federal, gestão de riscos de desastres, apoio ao setor audiovisual e suporte para aposentadorias compulsórias. As propostas foram aprovadas por unanimidade e seguem agora para sanção presidencial. O deputado Chico Alencar (PSol-RJ) disse ser favorável às matérias aprovadas, mas criticou o que classificou como uma \"falta de planejamento\" do governo para cumprir seus compromissos orçamentários. Ele pontuou, como exemplo, o PLN 6/2026, enviado pelo Poder Executivo ao Congresso em meados de abril, com vistas à liberação de recursos para o Ministério da Justiça garantir a segurança dos candidatos nas eleições de outubro passado. — Fato é que o orçamento, esses acréscimos e suplementações, ficam sempre no plano das ficções. Existe, claro, a necessidade de se cumprir compromissos com áreas como educação e saúde, mas vejam esse exemplo de um pedido de suplementação para garantir a segurança em uma eleição que já aconteceu — frisou. PLNs aprovados PLN 6/2026 Ministérios da Justiça e Segurança Pública e de Minas e Energia Abre crédito suplementar de R$ 543.681.108,00 para Operações Oficiais de Crédito sob Supervisão do Fundo de Desenvolvimento do Nordeste (FDNE). Destina 22,9% dos recursos para o Ministério da Justiça e Segurança Pública e despesas relacionadas à Operação Policial de Segurança dos Candidatos à Presidência da República nas Eleições 2026. O dinheiro também é destinado ao custeio da emissão e personalização de passaportes e documentos de viagem eletrônicos. PLN 10/2026 Ministérios da Educação, do Planejamento, do Desenvolvimento, e da Justiça e Segurança Pública Abre crédito especial de R$ 11.528.608,00: R$ 11,5 milhões para o Ministério da Justiça e Segurança Pública (85,83% dos recursos) - para o Fundo Nacional de Segurança Pública e para a construção e reajuste das obras em andamento. No Ministério da Educação (0,09% dos recursos) - no âmbito da Universidade Federal do Sul e Sudeste do Pará, para o pagamento de Contribuição à Associação Grupo de Tordesilhas de Universidades. PLN 12/2026 Operações Oficiais de Crédito, Ministérios da Justiça, Comunicações, Cultura e Integração Abre crédito suplementar de R$ 168.145.850,00 para Operações Oficiais de Crédito (81,4% dos recursos) e para os Ministérios das Comunicações, da Cultura e da Integração e do Desenvolvimento Regional (10,6% dos recursos) e da Justiça e Segurança Pública (8,0% dos recursos). O dinheiro será usado para ampliação Novo Fungetur, e ao Fundo Nacional de Cultura, para apoio ao setor audiovisual; combate ao crime organizado, ao Fundo Nacional Antidrogas, a despesas administrativas, ao pagamento de contribuições internacionais, ao apoio a projetos de desenvolvimento regional e à gestão de riscos de desastres. PLN 19/2026 Fundo Penitenciário Nacional, DNIT e Instituto Federal do Amazonas Abre crédito especial de R$ 130 milhões para os ministérios da Educação, da Justiça e Segurança Pública e dos Transportes. A verba vai para obras e melhorias em presídios federais, implantação de estruturas de pesagem rodoviária e atendimento a despesas do Instituto Federal do Amazonas. PLN 20/2026 FDNE, FDCO, Ministério da Integração e do Desenvolvimento, da Cultura e outros Abre crédito suplementar de R$ 520.535.876,00 para projetos do setor produtivo com recursos sob supervisão do Fundo de Desenvolvimento do Nordeste/FDNE. O restante do recursos (2,5%) serão destinados aos Ministérios da Integração e do Desenvolvimento, da Cultura, da Justiça e Segurança Pública e dos Direitos Humanos e da Cidadania. PLN 30/2026 Ministérios da Fazenda, da Justiça, dos Transportes, da Cultura, da Integração e Operações Oficiais de Crédito Abre crédito suplementar no valor de R$ 420.770.561,00, para o Ministério da Fazenda (88% dos recursos), Ministério da Justiça (6,5% dos recursos), Ministério dos Transportes (2,6% dos recursos), Operações Oficiais de Crédito (1,8% dos recursos), Ministério da Integração (1% dos recursos) e Ministério da Cultura (0,1% dos recursos). Os recursos atenderão despesas do Fundo de Compensação e Variações Salariais, segurança pública, transporte, cultura, irrigação e financiamento de projetos produtivos no Nordeste. Projetos que liberam recursos para o sistema judiciário PLN 8/2026 Aposentadoria compulsória no Poder Judiciário Abre crédito especial de R$ 21.557.807,00 para a Justiça do Trabalho (74% dos recursos) e Justiça Federal (26% dos recursos). O objetivo é cobrir despesas com aposentadorias compulsórias de magistrados. PLN 11/2026 Justiça Federal, do Trabalho e MPU Abre crédito suplementar de R$ 56.250.092,00 para reforçar o orçamento da Justiça Federal (74% dos recursos), do Ministério Público da União (25% dos recursos) e da Justiça do Trabalho (1% dos recursos). O objetivo é apoiar projetos de construção, publicidade institucional, modernização de sistemas e auxílio-moradia, entre outras ações. PLN 29/2026 Superior Tribunal de Justiça, Justiça Federal e Justiça Militar da União Abre crédito suplementar de R$ 11.785.853,00 para reforçar despesas da Justiça Federal (69% dos recursos), do Superior Tribunal de Justiça (29% dos recursos) e da Justiça Militar da União (2% dos recursos). O dinheiro será usado para comprar equipamentos, realizar obras e pagar auxílio-moradia a agentes públicos. PLN 35/2026 Tribunal de Contas da União, Justiças Federal, Eleitoral e do Trabalho, Defensoria Pública da União e Ministério Público da União Abre crédito especial de R$ 114.969.959,00 para o financiamento de compra e construção de imóveis, publicidade institucional, assistência jurídica ao cidadão e ações de fortalecimento da cidadania e do Ministério Público.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/12/congresso-aprova-reforco-orcamentario-para-ministerios-e-judiciario",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-12T17:14:58Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:47",
-      "primeira_vez_em": "2026-11-12T18:38:47"
-    },
-    {
-      "id": "b54f6415314c7fd9",
-      "titulo": "Ministério Público, PF e Judiciário tratam das investigações do Banco Master, diz Davi",
-      "resumo": "O presidente do Congresso Nacional, Davi Alcolumbre, reiterou na sessão conjunta desta quinta-feira (12) que o Ministério Público, a Polícia Federal e o Judiciário estão tratando das investigações relacionadas às fraudes do Banco Master. Questionado sobre a instalação da Comissão Parlamentar Mista de Inquérito (CPMI) do Master, Davi afirmou ainda que cabe à Presidência da Casa decidir o momento da leitura ou não dos requerimentos que criam comissões. Ele informou que no dia 30 de abril a Mesa do Congresso já havia respondido às questões de ordem de parlamentares sobre a instalação da CPMI. “A questão de ordem está dirimida”, disse Davi. — Todos nós, parlamentares e brasileiros, estamos acompanhando o desenrolar das investigações do Banco Master, tanto no Ministério Público Federal, como na Polícia Federal. Esses assuntos estão sendo tratados também no Judiciário brasileiro. Inclusive tem um questionamento no Supremo Tribunal Federal quanto à decisão da Presidência, com base nessa questão de ordem da CPMI, apresentada pelo deputado Carlos Jordy [PL-RJ] — disse o presidente do Congresso. Novos questionamentos sobre a leitura do requerimento foram feitos nesta quinta pelo deputado Marcel van Hattem (Novo-RS). Ele afirmou que “não há mais motivos eleitorais para que a CPMI não aconteça”. — Vossa Excelência disse que decide ou não se instala a CPMI do Banco Master. Não é o que diz a lei — declarou o deputado, que apresentou recurso à decisão do presidente do Congresso. Davi Alcolumbre informou que o recurso será enviado à Comissão de Constituição e Justiça (CCJ) do Senado.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/12/ministerio-publico-pf-e-judiciario-tratam-das-investigacoes-do-banco-master-diz-davi",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-12T17:09:07Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:47",
-      "primeira_vez_em": "2026-11-12T18:38:47"
-    },
-    {
-      "id": "95597f1103e1fa92",
-      "titulo": "Congresso Nacional aprova R$ 32,8 milhões para o Ministério da Saúde",
-      "resumo": "O Congresso Nacional aprovou nesta quinta-feira (12) um projeto de lei que destina R$ 39 milhões a ações de órgãos do governo federal e a transferências para estados, Distrito Federal e municípios. A maior parte dessa verba — R$ 32,8 milhões — vai para o Ministério da Saúde. O projeto (PLN 28/2026), de autoria do Executivo, trata de recursos que devem reforçar despesas já previstas no Orçamento da União. Ou seja, é o chamado crédito suplementar: uma autorização para aumentar o valor disponível para determinadas ações orçamentárias. O texto, que foi aprovado sem alterações, segue agora para a sanção da Presidência da República. Destinações Principal beneficiado pela medida, o Ministério da Saúde deve aplicar os R$ 32,8 milhões no atendimento à população — o que inclui o custeio de serviços hospitalares e ambulatoriais, a atenção primária e a estruturação de unidades de saúde. O valor restante será aplicado em ações em diversas áreas. Entre as outras destinações previstas estão, por exemplo: obras e projetos da Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (Codevasf) na Bahia e em Minas Gerais; recursos para serviços do Sistema Único de Assistência Social (Suas) em São Paulo, Rio de Janeiro e Bahia; projetos esportivos na Bahia; ações culturais no Espírito Santo e em São Paulo; iniciativas de proteção animal em Sumé, na Paraíba; ações de promoção do turismo no Rio de Janeiro; iniciativas de segurança alimentar e de apoio a mulheres. Realocação Segundo o relator da matéria, o deputado federal Lucas Ramos (PSB-PE), o dinheiro previsto no projeto não representa um aumento no total de despesas do Orçamento. De acordo com o seu parecer, os R$ 39 milhões serão obtidos com o cancelamento de dotações de outras ações orçamentárias, em igual valor — são, segundo ele, recursos de emendas individuais que terão sua destinação alterada a pedido dos parlamentares autores das emendas. “O crédito tem por finalidade dar efetividade às emendas individuais, ao permitir que seus autores ajustem a alocação dos recursos às necessidades verificadas ao longo da execução, inclusive em face de eventuais impedimentos ou de mudanças nas prioridades locais”, afirma o deputado. O projeto foi aprovado pelo Congresso Nacional sem alterações em relação ao texto que havia sido apresentado pelo governo.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/12/congresso-nacional-aprova-r-32-8-milhoes-para-o-ministerio-da-saude",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-12T16:53:20Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:47",
-      "primeira_vez_em": "2026-11-12T18:38:47"
-    },
-    {
-      "id": "585c166bee717616",
-      "titulo": "Unidade da PGFN, em Maringá, retoma atendimento presencial",
-      "resumo": "Serviço havia sido suspenso devido às chuvas na região",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/unidade-da-pgfn-em-maringa-retoma-atendimento-presencial",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "10/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:44",
-      "primeira_vez_em": "2026-11-10T18:21:57"
-    },
-    {
-      "id": "da7c705b5d8c5516",
-      "titulo": "Governo Federal divulga Relatório de Alocação e Impacto 2026",
-      "resumo": "Brasil conclui a alocação integral dos recursos de três emissões soberanas sustentáveis",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/governo-federal-divulga-relatorio-de-alocacao-e-impacto-2026",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "10/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:44",
-      "primeira_vez_em": "2026-11-10T18:21:57"
-    },
-    {
-      "id": "9c84faf1c7ab5e04",
-      "titulo": "Receita Federal e órgãos parceiros detalham próximos passos da Reforma Tributária",
-      "resumo": "O foco é promover transparência na divulgação das ações que dão prosseguimento à migração do país para o novo modelo de tributação do consumo",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-orgaos-parceiros-detalham-proximos-passos-da-reforma-tributaria",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "11/11/2026",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-11-12T18:38:44",
-      "primeira_vez_em": "2026-11-11T18:12:06"
-    },
-    {
-      "id": "1f48aa6088127f00",
-      "titulo": "Subsecretária de Transformação Ecológica destaca presença do Ministério da Fazenda na COP31",
-      "resumo": "Na conferência, Ministério da Fazenda vai apresentar resultados, compartilhar experiências e fortalecer a cooperação internacional em torno de uma economia de baixo carbono, mais competitiva e inclusiva",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/subsecretaria-de-transformacao-ecologica-destaca-presenca-do-ministerio-da-fazenda-na-cop31",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "11/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:44",
-      "primeira_vez_em": "2026-11-11T18:12:06"
-    },
-    {
-      "id": "ead7ced137406a3c",
-      "titulo": "SPA estabelece regras para uso da reserva financeira das bets na devolução de valores aos apostadores",
-      "resumo": "O dinheiro deverá ser destinado exclusivamente à restituição dos saldos",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/spa-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "11/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:44",
-      "primeira_vez_em": "2026-11-11T18:12:06"
-    },
-    {
-      "id": "d8189d70bf18bf13",
-      "titulo": "Comunicado! Alteração de data de homologação e produção de Notas Técnicas 2026.004",
-      "resumo": "Publicado por Coordenação Técnica do ENCAT",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3012",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "15/10/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-12T18:38:33",
-      "primeira_vez_em": "2026-10-16T11:17:16"
     }
   ],
   "reforma": {
