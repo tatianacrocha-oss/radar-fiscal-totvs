@@ -11,7 +11,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:28:57",
+      "coletado_em": "2026-12-14T02:15:08",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "a9b85ebff2d35b2f": {
@@ -27,7 +27,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-13T02:28:57",
+      "coletado_em": "2026-12-14T02:15:08",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "74129502b829908e": {
@@ -45,7 +45,7 @@
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-13T02:28:57",
+      "coletado_em": "2026-12-14T02:15:08",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "e5fc5ae97dc8d1c2": {
@@ -59,7 +59,7 @@
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:28:57",
+      "coletado_em": "2026-12-14T02:15:08",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "08398f1e2c89c97b": {
@@ -73,7 +73,7 @@
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:28:59",
+      "coletado_em": "2026-12-14T02:15:09",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "246d24ac1d0cd774": {
@@ -87,7 +87,7 @@
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:28:59",
+      "coletado_em": "2026-12-14T02:15:09",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "0c1964e9f04584db": {
@@ -118,7 +118,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:03",
+      "coletado_em": "2026-12-14T02:15:14",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "f6ee5f1d56c00209": {
@@ -135,7 +135,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:03",
+      "coletado_em": "2026-12-14T02:15:14",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "d00ea00b82d8e1fa": {
@@ -153,7 +153,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:03",
+      "coletado_em": "2026-12-14T02:15:14",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "09a31ac05b22905c": {
@@ -167,7 +167,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:03",
+      "coletado_em": "2026-12-14T02:15:14",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "e03b66d584fbef2c": {
@@ -185,7 +185,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:03",
+      "coletado_em": "2026-12-14T02:15:14",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "2112c58dfa782067": {
@@ -203,7 +203,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:03",
+      "coletado_em": "2026-12-14T02:15:14",
       "primeira_vez_em": "2026-09-17T15:43:03"
     },
     "a271f22fd8b60fbd": {
@@ -219,7 +219,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:14",
+      "coletado_em": "2026-12-14T02:15:24",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "c3ebc4e3910e68c9": {
@@ -235,7 +235,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:14",
+      "coletado_em": "2026-12-14T02:15:24",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "cf3d354183a6412b": {
@@ -251,7 +251,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:14",
+      "coletado_em": "2026-12-14T02:15:24",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "77284a5831435b93": {
@@ -267,7 +267,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:15",
+      "coletado_em": "2026-12-14T02:15:26",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "8edf3d8590ef2ea3": {
@@ -283,7 +283,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:15",
+      "coletado_em": "2026-12-14T02:15:26",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "1c95e3cfa05a4c5c": {
@@ -299,7 +299,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:17",
+      "coletado_em": "2026-12-14T02:15:27",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "f3fce5f00b2dda14": {
@@ -315,7 +315,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:19",
+      "coletado_em": "2026-12-14T02:15:29",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "6cff987543c8c065": {
@@ -345,7 +345,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:33:24",
+      "coletado_em": "2026-12-14T02:19:20",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "c4bd59e18d311f35": {
@@ -361,7 +361,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-13T02:33:24",
+      "coletado_em": "2026-12-14T02:19:20",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "ce7ddd9753d793fb": {
@@ -377,7 +377,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-13T02:33:26",
+      "coletado_em": "2026-12-14T02:19:22",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "da3b5c5a1cc32cf3": {
@@ -393,7 +393,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-13T02:33:26",
+      "coletado_em": "2026-12-14T02:19:22",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "be8638660c3332cb": {
@@ -407,7 +407,7 @@
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:33:27",
+      "coletado_em": "2026-12-14T02:19:23",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "5794323834606a06": {
@@ -423,7 +423,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-13T02:33:27",
+      "coletado_em": "2026-12-14T02:19:23",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "bc7500769f467d84": {
@@ -439,7 +439,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-13T02:33:27",
+      "coletado_em": "2026-12-14T02:19:23",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "552f0735a0423c26": {
@@ -453,7 +453,7 @@
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:33:29",
+      "coletado_em": "2026-12-14T02:19:24",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     "58e10eba2750e488": {
@@ -469,7 +469,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-13T02:33:30",
+      "coletado_em": "2026-12-14T02:19:26",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     "a4607235adf1b80f": {
@@ -485,7 +485,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-13T02:33:31",
+      "coletado_em": "2026-12-14T02:19:27",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     "b676f2adf3c22d0a": {
@@ -501,7 +501,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-13T02:33:33",
+      "coletado_em": "2026-12-14T02:19:28",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     "5af4c5ee52d4ce9c": {
@@ -515,7 +515,7 @@
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:33:35",
+      "coletado_em": "2026-12-14T02:19:30",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "a454d4d897b3839f": {
@@ -529,7 +529,7 @@
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:33:35",
+      "coletado_em": "2026-12-14T02:19:30",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "23085cc0899edc3f": {
@@ -543,7 +543,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:33:35",
+      "coletado_em": "2026-12-14T02:19:30",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "fd3d7b1235ebc490": {
@@ -559,7 +559,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-13T02:33:35",
+      "coletado_em": "2026-12-14T02:19:30",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "98a8cf0b506f52a9": {
@@ -573,7 +573,7 @@
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:33:35",
+      "coletado_em": "2026-12-14T02:19:30",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "7ce12346e4b886ec": {
@@ -587,7 +587,7 @@
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:33:35",
+      "coletado_em": "2026-12-14T02:19:30",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "2d256ec029c6add1": {
@@ -603,7 +603,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-13T02:33:37",
+      "coletado_em": "2026-12-14T02:19:32",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     "e31b387cddf7fd5d": {
@@ -617,7 +617,7 @@
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:33:38",
+      "coletado_em": "2026-12-14T02:19:34",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "c067fe8403247755": {
@@ -633,7 +633,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-13T02:33:38",
+      "coletado_em": "2026-12-14T02:19:34",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "4cb90c79835b4cd1": {
@@ -649,7 +649,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-13T02:33:40",
+      "coletado_em": "2026-12-14T02:19:35",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "485fb61a2a751098": {
@@ -663,7 +663,7 @@
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:33:40",
+      "coletado_em": "2026-12-14T02:19:35",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "0b1cf5b29af11e57": {
@@ -679,7 +679,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-13T02:33:40",
+      "coletado_em": "2026-12-14T02:19:35",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "606eb4007464d320": {
@@ -741,7 +741,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:11",
+      "coletado_em": "2026-12-14T02:15:22",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     "4b70d64501a39e0c": {
@@ -813,22 +813,6 @@
       "coletado_em": "2026-12-02T08:21:45",
       "primeira_vez_em": "2026-10-01T15:54:19"
     },
-    "b22c32886dc039f5": {
-      "id": "b22c32886dc039f5",
-      "titulo": "Comitê Gestor da NFS-e e Fiscos da União, Estados e Municípios reúnem-se em São Paulo",
-      "resumo": "Comitê Gestor da NFS-e e Fiscos da União, Estados e Municípios reúnem-se em São Paulo",
-      "link": "https://www.gov.br/nfse/pt-br/noticias/comite-gestor-da-nfs-e-e-fiscos-da-uniao-estados-e-municipios-reunem-se-em-sao-paulo",
-      "fonte": "NFS-e Nacional (CGNFS-e)",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "01/10/2026",
-      "impacto": "médio",
-      "tags": [
-        "NFSe"
-      ],
-      "coletado_em": "2026-11-13T18:17:31",
-      "primeira_vez_em": "2026-10-01T15:54:20"
-    },
     "12c3af8f5ccd9f28": {
       "id": "12c3af8f5ccd9f28",
       "titulo": "Nota Técnica 2026.002 v.1.11 - Publicada em 01/10/2026",
@@ -843,7 +827,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:11",
+      "coletado_em": "2026-12-14T02:15:22",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     "6afe4e6cc35198ae": {
@@ -876,7 +860,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:14",
+      "coletado_em": "2026-12-14T02:15:24",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     "a7086811f0b75d7a": {
@@ -893,7 +877,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:03",
+      "coletado_em": "2026-12-14T02:15:14",
       "primeira_vez_em": "2026-10-03T11:59:05"
     },
     "5b5a92e25b015235": {
@@ -1113,7 +1097,7 @@
       "data_publicacao": "26/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:03",
+      "coletado_em": "2026-12-14T02:15:14",
       "primeira_vez_em": "2026-10-27T16:06:03"
     },
     "c9d1b0b003f0572b": {
@@ -1129,7 +1113,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:11",
+      "coletado_em": "2026-12-14T02:15:22",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     "1da53999c2769877": {
@@ -1206,7 +1190,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:04",
+      "coletado_em": "2026-12-14T02:15:15",
       "primeira_vez_em": "2026-10-29T17:11:22"
     },
     "dae67137aa14b7f9": {
@@ -1238,7 +1222,7 @@
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-13T02:29:04",
+      "coletado_em": "2026-12-14T02:15:15",
       "primeira_vez_em": "2026-10-30T16:52:26"
     },
     "41565d70391f97ec": {
@@ -1271,7 +1255,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:11",
+      "coletado_em": "2026-12-14T02:15:22",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "c331ed445295693a": {
@@ -1340,7 +1324,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:14",
+      "coletado_em": "2026-12-14T02:15:24",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     "ddaabbaff7082b26": {
@@ -1356,7 +1340,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:15",
+      "coletado_em": "2026-12-14T02:15:26",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     "6b9079cf79ed3957": {
@@ -1372,7 +1356,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-13T02:33:26",
+      "coletado_em": "2026-12-14T02:19:22",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     "d2e13a6d9d9cb7d7": {
@@ -1388,7 +1372,7 @@
       "tags": [
         "NFSe"
       ],
-      "coletado_em": "2026-12-13T02:29:04",
+      "coletado_em": "2026-12-14T02:15:15",
       "primeira_vez_em": "2026-11-01T16:57:18"
     },
     "a7d35459de90aef7": {
@@ -1422,7 +1406,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-13T02:33:43",
+      "coletado_em": "2026-12-14T02:19:39",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     "7268b4a834ca5548": {
@@ -1523,7 +1507,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-13T02:28:57",
+      "coletado_em": "2026-12-14T02:15:08",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     "bc82b3fefb5dc60f": {
@@ -1615,34 +1599,6 @@
       "coletado_em": "2026-11-15T17:29:50",
       "primeira_vez_em": "2026-11-12T18:38:44"
     },
-    "dcf15cf7a606b182": {
-      "id": "dcf15cf7a606b182",
-      "titulo": "Fazenda cria câmara que dá voz às empresas no mercado regulado de carbono do Brasil",
-      "resumo": "Criação da Câmara de Assuntos Regulatórios (CAREG) completa a estrutura de governança do Sistema Brasileiro de Comércio de Emissões (SBCE) e garante participação direta do setor produtivo na formulação de regras",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-cria-camara-que-da-voz-as-empresas-no-mercado-regulado-de-carbono-do-brasil",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "12/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-13T18:17:33",
-      "primeira_vez_em": "2026-11-12T18:38:44"
-    },
-    "bd829cb4b023a9a1": {
-      "id": "bd829cb4b023a9a1",
-      "titulo": "PagTesouro movimenta quase R$ 6 bilhões, em 2026, e amplia participação nos pagamentos à União",
-      "resumo": "Nos recolhimentos de custas judiciais, a participação digital atingiu 40,1% em 2026 ante 2,6% em 2025",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/pagtesouro-movimenta-quase-r-6-bilhoes-em-2026-e-amplia-participacao-nos-pagamentos-a-uniao",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "11/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-13T18:17:33",
-      "primeira_vez_em": "2026-11-12T18:38:44"
-    },
     "5178ee74593de309": {
       "id": "5178ee74593de309",
       "titulo": "Receita Estadual realiza blitz em Cachoeiro e identifica irregularidades no transporte de mercadorias",
@@ -1712,7 +1668,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-13T02:28:57",
+      "coletado_em": "2026-12-14T02:15:08",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     "c37f1dad29849ecc": {
@@ -1821,85 +1777,6 @@
       "coletado_em": "2026-11-15T17:29:53",
       "primeira_vez_em": "2026-11-13T18:17:37"
     },
-    "ef5d3e5ba3243df8": {
-      "id": "ef5d3e5ba3243df8",
-      "titulo": "Senado aprova fim da 6x1 e garante dois dias de descanso semanal",
-      "resumo": "Trabalhar cinco dias por semana e ter direito a dois dias de descanso passará a ser a realidade dos trabalhadores abrangidos pela regra constitucional que estabeleceu o fim da escala 6x1 no Brasil. A Emenda Constitucional 141 reduz, de forma gradual, a jornada máxima de trabalho para 40 horas semanais, e garante dois dias de descanso remunerado, sem diminuição do salário. Após aprovação pelo Senado Federal em dois turnos de votação, em 14 de outubro, com 75 votos favoráveis e apenas um contrário, a emenda foi promulgada em sessão solene do Congresso Nacional em 16 de outubro. Mais tempo para a família A nova regra altera a Constituição Federal e estabelece dois dias de repouso semanal remunerado, preferencialmente aos domingos. O trabalhador terá mais tempo para descansar, cuidar da saúde, estudar, realizar atividades pessoais e conviver com a família. Outra mudança é a redução da jornada máxima semanal, atualmente de até 44 horas. A transição será feita em duas etapas. A partir do dia 16 de dezembro (60 dias após a publicação da emenda constitucional), os trabalhadores terão direito a dois dias de descanso semanal remunerado, com jornada máxima de 42 horas. Um ano depois desse prazo (14 meses após a publicação), o limite máximo cairá para 40 horas semanais. Um dos dias de folga deverá ocorrer preferencialmente aos domingos. O limite diário da carga horária de trabalho permanece em oito horas. A redução da jornada e a ampliação do descanso não podem resultar em diminuição salarial. A garantia também vale para os pisos salariais. Aprovação A proposta que deu origem ao fim da escala 6x1 (PEC 221/2019) chegou para análise dos senadores depois de passar pela Câmara dos Deputados. No Senado, a matéria foi apreciada pela Comissão de Constituição e Justiça (CCJ), onde recebeu parecer favorável do senador Omar Aziz (PSD-AM). Depois da aprovação na comissão, a proposta seguiu para o Plenário. Em 14 de outubro, os senadores aprovaram o texto em dois turnos, com 75 votos favoráveis e um contrário em cada votação. A mudança representa uma alteração importante nas regras do trabalho no Brasil e busca garantir mais equilíbrio entre a vida profissional e a vida pessoal dos trabalhadores. O que o trabalhador precisa saber Dois dias de descanso: a regra passa a garantir dois dias de repouso remunerado por semana, preferencialmente aos domingos. Jornada menor: o limite semanal cai gradualmente de 44 para 42 horas e, depois, para 40 horas. Salário preservado: a redução da jornada não pode provocar diminuição salarial. Mudança gradual: as novas regras entram em vigor conforme os prazos previstos na emenda constitucional. Negociação coletiva: acordos e convenções coletivas podem tratar de situações específicas, respeitados os limites constitucionais. Regulamentação A Emenda Constitucional 141 estabelece regras específicas para determinadas categorias e situações de trabalho, além de prever a possibilidade de regulamentação de regimes diferenciados por lei. Durante a fase de transição, acordos ou convenções coletivas poderão ampliar a jornada diária para acomodar as 42 horas semanais, desde que preservados os dois dias de repouso. A distribuição das folgas poderá observar regras específicas, inclusive regimes diferenciados, respeitados os limites constitucionais. Entre as regras de organização dos descansos, será permitida a compensação das folgas, com média de dois dias por semana no mês e pelo menos um dia de descanso a cada sete. Dados do Cadastro Geral de Empregados e Desempregados (Caged), do Ministério do Trabalho e Emprego, divulgados em 4 de novembro, apontam a abertura de 121,3 mil postos de trabalho com carteira assinada em setembro. Com isso, o país alcançou 48.359.577 empregos com vínculos formais de trabalho. De acordo com o MTE, aproximadamente 14,8 milhões de trabalhadores estão efetivamente na escala 6x1. A estimativa, no entanto, é de que cerca de 26,8 milhões de trabalhadores brasileiros sejam beneficiados diretamente pela nova regra constitucional. São números diferentes porque a redução da jornada também beneficia quem trabalha mais de 40 horas em outras escalas. Jornadas já fixadas em até 40 horas não sofrerão redução proporcional. Lei complementar pode estabelecer medidas de adaptação para microempreendedores individuais, microempresas e empresas de pequeno porte, condicionadas à manutenção dos empregos. As regras de duração e controle da jornada não se aplicam aos empregados com diploma de nível superior que recebam remuneração igual ou superior a 2,5 vezes o teto do Regime Geral de Previdência Social (RGPS). Nesses casos, as condições de trabalho poderão ser negociadas diretamente entre empregado e empregador, respeitada a garantia do repouso semanal remunerado. A exceção, porém, não vale para empregados públicos da administração direta e indireta da União, dos estados, do Distrito Federal e dos municípios. Por meio da análise e aprovação de leis que afetam o cotidiano dos brasileiros, o Senado participa de decisões que envolvem direitos, trabalho, saúde, educação, família e qualidade de vida. O fim da escala 6x1 é um exemplo de como o trabalho da Casa pode transformar conquistas legislativas em direitos para a população.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/13/senado-aprova-fim-da-6x1-e-garante-dois-dias-de-descanso-semanal",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-13T14:47:36Z",
-      "impacto": "médio",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-13T18:17:37",
-      "primeira_vez_em": "2026-11-13T18:17:37"
-    },
-    "782988f31cdca0b0": {
-      "id": "782988f31cdca0b0",
-      "titulo": "ECA Digital estabelece regras para proteger crianças e adolescentes",
-      "resumo": "A Lei 15.211, de 2025, o chamado Estatuto Digital da Criança e do Adolescente (ECA Digital), estabelece regras para proteger crianças e adolescentes no ambiente digital. A norma incide sobre aplicativos, jogos, redes sociais, sistemas operacionais, lojas virtuais e outros serviços de tecnologia, mesmo quando oferecidos por empresas estrangeiras. A lei é oriunda do Projeto de Lei 2.628/2022, apresentado pelo senador Alessandro Vieira (MDB-SE). No Senado, a proposta recebeu parecer favorável do senador Flávio Arns (PSB-PR) e foi aprovada em agosto de 2025. O estatuto responsabiliza as empresas de tecnologia, as big techs, pela segurança digital, sem retirar o papel das famílias. Entre as medidas previstas estão a verificação de idade, a oferta de ferramentas de supervisão parental, a adoção de configurações de privacidade mais protetivas e a remoção de conteúdos relacionados à exploração e ao abuso sexual. Proteção integral O principal fundamento da lei é o melhor interesse da criança e do adolescente. Os serviços digitais devem garantir alto nível de proteção à privacidade, aos dados pessoais e à segurança dos usuários. A norma estabelece regras para proteção contra violência, exploração, abuso e práticas comerciais prejudiciais. A dimensão do uso da internet por crianças e adolescentes ajuda a explicar a necessidade da legislação. Segundo a pesquisa TIC Kids Online Brasil 2025, 92% dos brasileiros de 9 a 17 anos utilizam a internet, o equivalente a cerca de 24 milhões de pessoas. O celular é o principal meio de acesso, utilizado por 96% deles. Além disso, entre os adolescentes de 15 a 17 anos, 99% têm perfil em redes sociais. Ao mesmo tempo, o ambiente digital apresenta riscos à segurança das crianças. Em 2025, a Polícia Federal recebeu cerca de 926 mil relatórios de possíveis casos de exploração e abuso sexual infantojuvenil encaminhados pelo NCMEC, centro norte-americano de combate a esses crimes. O número representa aumento de 59% em relação a 2024. Entre os casos relatados, constam circulação de imagens de abuso sexual, aliciamento on-line e extorsão mediante ameaça de divulgação de imagens íntimas. Os relatórios não comprovam por si só a ocorrência de crimes, mas indicam a dimensão da vulnerabilidade. Deveres das empresas As empresas devem prevenir riscos desde a concepção de seus produtos e serviços. Entre as situações que precisam ser combatidas estão exploração e abuso sexual, violência, bullying virtual, assédio, conteúdos que incentivem automutilação e suicídio, uso de drogas, jogos de azar, apostas e pornografia. As plataformas também devem adotar, por padrão, as configurações mais protetivas disponíveis para a privacidade e os dados pessoais. Caso ofereçam opções menos restritivas, precisam informar isso de maneira clara aos usuários e responsáveis. Outra obrigação é considerar a classificação indicativa dos conteúdos e evitar recursos que estimulem o uso compulsivo, como reprodução automática de vídeos, notificações e recompensas por tempo de permanência. A lei exige ainda mecanismos confiáveis de verificação de idade para restringir o acesso de menores de 18 anos a conteúdos, produtos e serviços inadequados ou proibidos para essa faixa etária. A simples declaração da idade pelo usuário não é suficiente. A verificação, no entanto, deve respeitar a privacidade. Os dados coletados para essa finalidade só podem ser utilizados para confirmar a idade, sem servir de justificativa para a coleta de informações pessoais. Supervisão parental e redes sociais Nas redes sociais, contas de usuários com até 16 anos devem oferecer o maior nível de segurança disponível e estar vinculadas às de um responsável legal. As plataformas também precisam informar claramente quando seus serviços forem impróprios para menores e aperfeiçoar continuamente os mecanismos de verificação de idade. Entre as funções previstas estão visualizar e alterar configurações de conta e privacidade, restringir compras e transações financeiras, acompanhar o tempo de uso, identificar contatos adultos e controlar o compartilhamento de localização. O download de aplicativos por crianças e adolescentes depende de consentimento livre e informado dos pais ou responsáveis. A ausência de manifestação não pode ser interpretada como autorização. Jogos e publicidade O ECA Digital proíbe as chamadas caixas de recompensa, ou loot boxes, em jogos direcionados a crianças e adolescentes ou de acesso provável por esse público. São mecanismos em que o jogador paga para receber itens virtuais ou vantagens aleatórias, sem saber antecipadamente o que vai obter. Jogos que permitem interação entre usuários por texto, áudio, vídeo ou troca de conteúdos devem adotar mecanismos de moderação e proteção contra contatos prejudiciais. Essas funcionalidades também precisam contar com ferramentas de controle parental. A lei proíbe o uso de perfilamento para direcionar publicidade comercial a crianças e adolescentes. Também veda a monetização e o impulsionamento de conteúdos que apresentem crianças e adolescentes de forma erotizada, sexualmente sugestiva ou em contexto sexual adulto. Denúncias As empresas devem remover e comunicar às autoridades competentes conteúdos que indiquem exploração ou abuso sexual, sequestro e aliciamento de crianças e adolescentes identificados em seus serviços. As plataformas devem disponibilizar canais para que usuários denunciem violações dos direitos de crianças e adolescentes. Quando receberem notificações da vítima, de seus representantes, do Ministério Público ou de entidades de defesa dos direitos infantojuvenis, devem retirar o conteúdo independentemente de ordem judicial. Conteúdos jornalísticos e aqueles submetidos a controle editorial ficam fora desse procedimento. Quem publicou o material removido tem direito de receber uma notificação com os motivos da decisão, saber se ela foi tomada por uma pessoa ou por um sistema automatizado e apresentar recurso. Plataformas com mais de 1 milhão de usuários crianças e adolescentes devem publicar relatórios semestrais, em português, sobre as medidas de proteção adotadas, as denúncias recebidas, as ações de moderação e as avaliações de riscos à segurança e à saúde desse público. Sanções Em caso de descumprimento, as empresas podem receber advertência, com prazo de até 30 dias para corrigir a irregularidade, e multa de até 10% do faturamento do grupo econômico no Brasil no último exercício. Quando não houver faturamento, a multa pode variar de R$ 10 a R$ 1 mil por usuário cadastrado, limitada a R$ 50 milhões por infração. A legislação também prevê suspensão temporária ou proibição das atividades das empresas, medidas que dependem de decisão judicial. As sanções não excluem outras responsabilidades cíveis, criminais e administrativas previstas em lei. Implementação e fiscalização A aplicação do ECA Digital foi regulamentada pelo Decreto 12.880, de 2026, e a Agência Nacional de Proteção de Dados (ANPD) ficou responsável por fiscalizar o cumprimento da lei e editar normas complementares. Embora o estatuto esteja em vigor desde março, algumas etapas de implementação ainda estão em andamento. A ANPD ainda prepara orientações definitivas sobre os mecanismos de verificação de idade, enquanto atualiza as regras de fiscalização e aplicação de sanções administrativas às empresas. A agência, no entanto, já iniciou o monitoramento das plataformas e pode atuar diante de possíveis violações da lei. Portanto, as empresas já devem cumprir as obrigações legais, como oferecer ferramentas de supervisão parental e assumir configurações de privacidade mais protetivas. Para a verificação de idade, há um período de adaptação entre agosto e novembro de 2026.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/13/eca-digital-estabelece-regras-para-proteger-criancas-e-adolescentes",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-13T14:46:25Z",
-      "impacto": "alto",
-      "tags": [
-        "Prazo/Obrigação",
-        "Multa/Penalidade"
-      ],
-      "coletado_em": "2026-11-13T18:17:37",
-      "primeira_vez_em": "2026-11-13T18:17:37"
-    },
-    "d0dc5485eab44c28": {
-      "id": "d0dc5485eab44c28",
-      "titulo": "Nova licença-paternidade amplia tempo para cuidados com recém-nascido",
-      "resumo": "Rodrigo mal havia chegado ao mundo e seus pais já enfrentavam um desafio: como dividir os cuidados com o recém-nascido sem sobrecarregar a mãe, que se recuperava de uma cesariana, e sem contar com uma rede de apoio? Para Roufran dos Santos, o tempo era curto. Depois de apenas cinco dias de licença-paternidade, ele precisou retomar a jornada de mais de oito horas de trabalho, enquanto Micaely Fernandes permanecia boa parte do dia sozinha com o bebê. A experiência da família retrata uma realidade comum, que será alterada com a Lei 15.371, que ampliou o período da licença-paternidade remunerada no Brasil, de cinco para até 20 dias, instituiu o salário-paternidade no âmbito da Previdência Social e estabeleceu novas garantias para os pais. A lei tem origem no PLS 666/2007, da então senadora Patrícia Saboya (CE). A ampliação da licença será implementada em três etapas. A partir de 1º de janeiro de 2027, o período será de dez dias. Em 2028, passará para 15 dias. Já em 2029, a previsão é de 20 dias, desde que seja cumprida a meta fiscal estabelecida na Lei de Diretrizes Orçamentárias. Caso a condição não seja atendida, a ampliação será adiada até o segundo exercício financeiro seguinte àquele em que for verificado o cumprimento da meta. A licença também será concedida em casos de adoção ou guarda judicial para fins de adoção de crianças e adolescentes, sem prejuízo do emprego e do salário. A nova lei busca ampliar o tempo de convivência entre pais e filhos e criar condições para uma maior participação paterna nos cuidados das crianças. Ao tomarem conhecimento da nova lei, Roufran e Micaely entenderam a ampliação como uma oportunidade de tornar menos desigual a divisão das responsabilidades familiares. Citam como exemplo os primeiros dias após o nascimento de Rodrigo. Segundo eles, o período foi marcado por emoções, descobertas, cansaço e insegurança. Sem familiares ou outras pessoas que pudessem ajudar, os dois precisaram aprender a cuidar do bebê enquanto se adaptavam à nova rotina. — Ninguém te prepara de verdade. Saímos da maternidade com um bebê pequenininho no colo e pensando: “E agora?”. Nos primeiros dias, dormimos pouquíssimo. Tudo era dúvida: se a mamada havia sido suficiente, se o choro era fome, cólica ou sono. A gente aprendia errando, quase sempre improvisando e tentando novamente — relembrou Micaely. Durante os cinco dias de afastamento, Roufran participou dos cuidados com o filho, trocou fraldas, ajudou nos banhos, preparou refeições e assumiu tarefas domésticas. Mas, quando começava a se adaptar à rotina, precisou retornar ao trabalho. — Cinco dias dão para viver o nascimento, mas não para aprender a ser pai. Quando você começa a entender o ritmo do bebê, já precisa voltar — relata Roufran. A volta ao trabalho também significou uma sobrecarga para Micaely, que ainda se recuperava da cesariana. Além da amamentação e dos cuidados diários com Rodrigo, ela precisou administrar consultas, noites mal dormidas e as demandas da casa. — Roufran ajudava à noite e nos fins de semana, mas ajudar não é dividir. A responsabilidade e a base, de fato, recaíram sobre mim — afirmou. Quem tem direito? A nova legislação contempla diferentes categorias de segurados da Previdência Social, incluindo empregados com carteira assinada, trabalhadores avulsos, empregados domésticos, contribuintes individuais e segurados especiais. Uma das principais novidades da lei é a criação do salário-paternidade, benefício previdenciário destinado a garantir a remuneração durante o afastamento. Para empregados e trabalhadores avulsos, o benefício corresponderá à remuneração integral, proporcional ao período da licença, e será pago pelo INSS. No caso dos empregados, o pagamento será feito pela empresa, que terá direito ao reembolso pela Previdência Social. Para empregados domésticos, o benefício terá como referência o último salário de contribuição. Já para contribuintes individuais e facultativos, o cálculo considerará os salários de contribuição previstos na legislação. Segurados especiais que não contribuam facultativamente terão como referência o salário mínimo, proporcional à duração do benefício. A lei também prevê o pagamento do salário-paternidade a desempregados que continuem segurados da Previdência Social. E determina que, durante o afastamento, o beneficiário não poderá exercer atividade remunerada e deverá participar dos cuidados e da convivência com a criança ou adolescente. Proteção ao emprego A legislação também amplia as garantias trabalhistas relacionadas à paternidade. Fica proibida a demissão arbitrária ou sem justa causa desde o início da licença até um mês após seu término. O trabalhador deverá comunicar ao empregador, com antecedência mínima de 30 dias, a previsão do afastamento, mediante apresentação de documento que indique a data provável do parto ou da concessão da guarda judicial. Em caso de nascimento antecipado, o afastamento poderá ocorrer imediatamente, com comunicação ao empregador assim que possível. Outra mudança permite ao empregado usufruir as férias imediatamente após o término da licença-paternidade, desde que manifeste essa intenção com antecedência mínima de 30 dias da data prevista para o nascimento ou para a concessão da guarda. A exigência de antecedência não se aplica aos casos de parto antecipado. Programa Empresa Cidadã A lei altera as regras do Programa Empresa Cidadã, que concede incentivos fiscais a empresas participantes para a prorrogação das licenças maternidade e paternidade. Nessas empresas, a licença-paternidade poderá ser prorrogada por mais 15 dias além do período obrigatório previsto em lei. Dessa forma, um trabalhador de empresa participante poderá ter direito a 25 dias de afastamento em 2027, 30 dias em 2028 e até 35 dias em 2029. Situações especiais A legislação estabelece regras específicas para situações que demandam maior proteção familiar. Nos casos de nascimento ou adoção de criança ou adolescente com deficiência, o período de licença será ampliado em um terço. Também está prevista a prorrogação da licença quando a mãe ou o recém-nascido precisar permanecer internado em decorrência de complicações médicas relacionadas ao parto. Nessas situações, o período de internação será acrescido ao afastamento, e a contagem do prazo da licença será retomada após a alta hospitalar. Nos casos em que não houver identificação da mãe no registro civil da criança ou quando a adoção ou a guarda judicial para fins de adoção ocorrer exclusivamente pelo pai, a licença-paternidade terá duração equivalente à licença-maternidade, inclusive quanto às garantias de estabilidade no emprego. A norma assegura a possibilidade de recebimento simultâneo do salário-maternidade e do salário-paternidade em razão do nascimento, adoção ou guarda de uma mesma criança ou adolescente. Por outro lado, a licença e o benefício poderão ser suspensos, encerrados ou negados quando houver elementos concretos que indiquem violência doméstica ou familiar ou abandono material praticados pelo pai contra a criança ou adolescente sob sua responsabilidade, observadas as regras legais.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/13/nova-licenca-paternidade-amplia-tempo-para-cuidados-com-recem-nascido",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-13T14:45:44Z",
-      "impacto": "alto",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-13T18:17:37",
-      "primeira_vez_em": "2026-11-13T18:17:37"
-    },
-    "a0a35794f0ad4869": {
-      "id": "a0a35794f0ad4869",
-      "titulo": "Mesmo com urgência, projeto de ajuste fiscal foi alterado por emendas",
-      "resumo": "Mesmo com o pouco tempo entre o recebimento do projeto de ajuste fiscal (PLP 299/2026) do senador Jaques Wagner (PT-BA) e a votação, o relatório do senador Eduardo Braga (MDB-AM) acatou mais de 20 emendas dos senadores, seja da base governista, seja da oposição. Quatro trechos foram destacados e serão votados na próxima terça-feira (17). Concluída essa etapa, o texto estará pronto para seguir para votação na Câmara dos Deputados. A proposta foi aprovada em regime de urgência nesta quinta-feira (12), por 45 votos a 31. O requerimento de urgência para votação foi acatado em uma apertada: 40 votos favoráveis e 38 contrários. Durante a sessão, os senadores contrários à votação imediata tentaram adiar a análise da matéria, argumentando que sua complexidade exigia mais tempo de discussão — e Magno Malta (PL-ES) chegou a apresentar uma questão de ordem com esse objetivo. Ao indeferir o pedido de Malta, o presidente do Senado, Davi Alcolumbre, salientou que a votação do projeto logo após a aprovação do requerimento de urgência é uma prática consolidada na Casa. Davi também lembrou que já havia adiado a votação do texto, que havia sido incluído na pauta no dia anterior. Ele destacou que fez isso para que \"os senadores pudessem fazer individualmente as suas ponderações, e tanto o fizeram que apresentaram emendas para que o relator pudesse apreciá-las\". — Essa construção política, que foi feita ao longo das últimas 24 horas, foi para que pudéssemos chegar até aqui. Tenho certeza absoluta de que todas as alterações aceitas pelo relator foram no sentido de acatar, o tanto quanto possível, as ponderações dos colegas senadores — declarou Davi. Como relator, Eduardo Braga ressaltou que negociou os termos do relatório com senadores de todas as vertentes políticas. E acrescentou que as sugestões aperfeiçoaram o texto final. Esse esforço também foi apontado pelo líder do governo no Congresso, senador Randolfe Rodrigues (PT-AP). Ele observou que o relatório final foi alterado para incorporar diversas emendas, inclusive de senadores da oposição. Eleição Para Eduardo Braga, a aprovação do ajuste fiscal é necessária para a elaboração de um Orçamento \"realista\". Ele reiterou que a proposta busca adequar as despesas à capacidade de pagamento do Estado. Além disso, o relator do projeto afirmou que o ajuste atende a uma demanda apresentada nas últimas eleições. — O eleitor fez a opção por uma política que tenha, por um lado, responsabilidade social e, por outro, responsabilidade fiscal. Oposição Ao criticar o projeto, o líder da oposição no Senado, Rogerio Marinho (PL-RN), alegou que a iniciativa transfere parte do custo do ajuste para os estados e o setor produtivo, sem conter o crescimento das despesas públicas. Segundo ele, as mudanças nos repasses relacionados à Lei Kandir (Lei Complementar 87, de 1996) podem reduzir em mais de R$ 3 bilhões ao ano os recursos destinados aos estados. Marinho disse que a oposição apresentou uma alternativa que, segundo seus cálculos, permitiria obter um resultado fiscal de R$ 75 bilhões sem aumentar impostos ou descumprir compromissos financeiros. O senador Astronauta Marcos Pontes (PL-SP) afirmou que as mudanças nos repasses vinculados à Lei Kandir podem provocar, entre 2027 e 2030, perdas de aproximadamente R$ 2,5 bilhões para São Paulo e Mato Grosso, cada um, e de R$ 2,3 bilhões para Minas Gerais. Pontes também manifestou preocupação com possíveis restrições aos recursos do Programa de Financiamento às Exportações (Proex), do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) e de fundos das Forças Armadas. Ele lembrou que a Lei Complementar 177, de 2021, sancionada quando ele era ministro da Ciência e Tecnologia, proibiu o contingenciamento de recursos do FNDCT. Para Pontes, o ajuste deveria priorizar a redução das despesas administrativas do governo, sem comprometer investimentos estratégicos. Por sua vez, o senador Carlos Portinho (PL-RJ) classificou a proposta como um \"band-aid\" e uma \"pedalada. Ele acusou a iniciativa de aumentar impostos e reduzir incentivos ao setor produtivo. Além deles, Tereza Cristina (PP-MS) e Wanderlan Cardoso (PSD-GO) também defenderam o adiamento da votação. Programas sociais Ao rebater as críticas da oposição, o senador Camilo Santana (PT-CE) destacou que a proposta de ajuste fiscal não prevê cortes em programas sociais nem nas áreas de cultura e esporte. Ex-ministro da Educação, ele defendeu a preservação de iniciativas como o programa Pé-de-Meia (voltado à permanência de estudantes no ensino médio), além de medidas como a tributação dos mais ricos e o combate aos supersalários. Camilo também propôs a redução das emendas parlamentares como forma de contribuir para o equilíbrio das contas públicas. Segundo ele, os valores passaram de R$ 3,5 bilhões empenhados em 2015 para R$ 61 bilhões previstos em 2026. — Queremos reduzir as desigualdades sociais do país. Esse é o grande equilíbrio que precisamos construir — defendeu.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/12/mesmo-com-urgencia-projeto-de-ajuste-fiscal-foi-alterado-por-emendas",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-13T01:54:15Z",
-      "impacto": "alto",
-      "tags": [],
-      "coletado_em": "2026-11-13T18:17:37",
-      "primeira_vez_em": "2026-11-13T18:17:37"
-    },
-    "ffc4cd9885bdd4ce": {
-      "id": "ffc4cd9885bdd4ce",
-      "titulo": "Texto principal do ajuste fiscal é aprovado pelo Senado",
-      "resumo": "O Plenário do Senado aprovou, nesta quinta-feira (12), o texto principal do projeto de ajuste fiscal do governo (PLP 299/2026). O texto aprovado, por 45 votos a 31, foi um substitutivo do senador Eduardo Braga (MDB-AM) ao projeto apresentado pelo senador Jaques Wagner (PT-BA) a pedido do Executivo. Ainda restam quatro pontos (destaques), que devem ser votados na próxima terça-feira (17). Concluído o processo de votação, a matéria seguirá para a análise da Câmara dos Deputados. Com as medidas previstas no projeto, o Poder Executivo estima uma melhora de R$ 45,1 bilhões a R$ 56,1 bilhões no resultado primário de 2027. Esse indicador representa a diferença entre as receitas e as despesas do governo, sem considerar os juros da dívida pública. Quando a arrecadação supera os gastos, há superávit primário. Para o relator, o projeto garante responsabilidade fiscal e condições para que o Orçamento de 2027 seja executado. Eduardo Braga disse que a proposta trata de estabelecer um fluxo real da capacidade de pagamento do Estado. — Queremos um país que possa crescer com a redução de desigualdades. Que possamos assegurar um país melhor para as futuras gerações — afirmou o relator. Emendas Foram apresentadas 74 emendas, das quais o relator acatou 21 de forma total ou parcial. Foi o caso de uma emenda apresentada pelo senador Izalci Lucas (PL-DF), que retira o Fundo Constitucional do Distrito Federal (FCDF) do alcance da proibição de crescimento anual de despesa primária, caso o governo central registre déficit primário. O relator também acatou uma emenda de Randolfe Rodrigues que impede, até o fim de 2027, o bloqueio ou cancelamento de restos a pagar de contratos e convênios plurianuais vigentes em novembro de 2026. Segundo Randolfe, a emenda dará mais segurança jurídica à execução de políticas públicas. Ajuste fiscal A proposta faz parte do esforço do governo para economizar recursos e equilibrar as contas públicas. Na área tributária, reduz diversos benefícios fiscais, como isenções, créditos e regimes especiais de tributação, além de permitir novas restrições às compensações de tributos. A redução não alcança determinados benefícios, como os destinados à indústria de tecnologia da informação e semicondutores. Conforme emenda apresentada pela senadora Damares Alves (Republicanos-DF) e acatada pelo relator, também não alcançará a compra de veículos por pessoas com deficiência ou transtorno do espectro autista. A partir de 2027, nos anos em que o governo adotar medidas de contenção fiscal e de bloqueio adicional de despesas, o crescimento dos gastos acima da inflação ficará limitado a 2%, em vez do teto atual de 2,5% previsto no arcabouço fiscal (Lei Complementar 200, de 2023). A redução valerá apenas para o ano em que for aplicada, sem afetar o cálculo dos limites de despesas dos exercícios seguintes. O relator estima uma melhora de R$ 100 bilhões na margem da chamada regra de ouro, que limita o endividamento público para financiar despesas correntes (gastos com o funcionamento dos serviços públicos, como salários, compra de bens de consumo e manutenção de equipamentos). Segundo o relator, esse resultado será possível com a desvinculação de recursos que têm destinação específica. O texto, no entanto, não detalha como será feita essa desvinculação. Bloqueio de despesas O projeto também permite ao governo ampliar o contingenciamento, que é o bloqueio temporário de despesas previstas no Orçamento. Atualmente, o governo precisa fazer esses bloqueios quando há risco de descumprimento do limite mínimo da meta fiscal estabelecida pelo governo. Com a mudança, poderá bloquear mais recursos para buscar o centro da meta, mesmo quando o resultado previsto já estiver acima do limite mínimo exigido, mas ainda abaixo do objetivo estabelecido para o ano. Em 2027, por exemplo, a meta é alcançar um superávit primário equivalente a 0,5% do Produto Interno Bruto (PIB), mas serão aceitos resultados entre 0,25% e 0,75%. Pelas regras atuais, o governo precisa bloquear despesas quando há risco de o resultado ficar abaixo de 0,25%. Com o projeto, poderá fazer bloqueios adicionais para tentar alcançar os 0,5%, mesmo que o resultado previsto já esteja dentro da margem de tolerância. O substitutivo também permite, com base em emenda apresentada pelo senador Jader Barbalho (MDB-PA), que parte da economia obtida com esses bloqueios seja utilizada no ano seguinte para financiar investimentos estruturantes, inclusive projetos indicados pelas bancadas estaduais. Para isso, o governo deverá ter superado o limite mínimo da meta fiscal no exercício anterior. O valor ficará limitado aos recursos economizados e deverá respeitar a meta do ano em que os investimentos forem realizados. Lei Kandir Em relação aos repasses a estados e municípios previstos na Lei Kandir, que trata da desoneração das exportações, o projeto permite ao governo adiar parte dos pagamentos. Entre 2027 e 2030, o valor anual cairá de R$ 4 bilhões para R$ 1 bilhão. A diferença acumulada de R$ 12 bilhões será compensada até 2037, com o pagamento de cada valor adiado em parcelas anuais iguais, a partir do ano seguinte à redução do repasse. A proposta também abre espaço fiscal extraordinário em 2026 para custear parte da subvenção ao óleo diesel rodoviário, diante da continuidade do conflito no Oriente Médio. Segundo o governo, a medida busca reduzir os efeitos da guerra sobre os preços dos combustíveis e a inflação. Até R$ 10,5 bilhões destinados ao subsídio poderão ser desconsiderados na apuração da meta fiscal de 2026. Supersalários O projeto ainda fixa prazo de 120 dias para o Congresso Nacional analisar a regulamentação dos supersalários no serviço público. No Poder Executivo federal, parte da economia resultante dessas medidas poderá financiar investimentos e atividades de segurança pública e atendimento socioeducativo. Nos demais Poderes e órgãos autônomos, os recursos economizados serão destinados à reestruturação e recomposição dos quadros de pessoal. A proposta também permite destinar recursos do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) à concessão de bolsas de estudo e pesquisa; limita gastos com compensações entre regimes de previdência; e estabelece um teto anual de R$ 1 bilhão, até 2030, para despesas com equalização de financiamentos às exportações.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/12/texto-principal-do-ajuste-fiscal-e-aprovado-pelo-senado",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-13T00:35:36Z",
-      "impacto": "baixo",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-13T18:17:37",
-      "primeira_vez_em": "2026-11-13T18:17:37"
-    },
     "0d76d57b3e694039": {
       "id": "0d76d57b3e694039",
       "titulo": "Secretaria de Fazenda conquista 1º lugar no 30º Concurso Inovação no Setor Público Iniciativa do Tesouro Estadual busca a modernização dos processos, com foco na melhoria da prestação de serviços",
@@ -1930,7 +1807,7 @@
         "NFSe",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-13T02:29:04",
+      "coletado_em": "2026-12-14T02:15:15",
       "primeira_vez_em": "2026-11-14T16:47:06"
     },
     "770ce1a6a274fa63": {
@@ -2796,7 +2673,7 @@
         "Reforma Tributária",
         "NFSe"
       ],
-      "coletado_em": "2026-12-13T02:29:04",
+      "coletado_em": "2026-12-14T02:15:15",
       "primeira_vez_em": "2026-11-18T19:11:11"
     },
     "ec358868bb1d111d": {
@@ -3355,7 +3232,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:58",
+      "coletado_em": "2026-12-14T02:17:53",
       "primeira_vez_em": "2026-11-19T19:18:53"
     },
     "031f2505da1b271e": {
@@ -3559,7 +3436,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:58",
+      "coletado_em": "2026-12-14T02:17:53",
       "primeira_vez_em": "2026-11-20T18:57:49"
     },
     "62254b6b272cc2aa": {
@@ -4474,7 +4351,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-13T02:29:02",
+      "coletado_em": "2026-12-14T02:15:13",
       "primeira_vez_em": "2026-11-27T19:43:44"
     },
     "b5caaf9658b67379": {
@@ -4670,7 +4547,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:30:44",
+      "coletado_em": "2026-12-14T02:16:47",
       "primeira_vez_em": "2026-11-27T19:45:59"
     },
     "383686a39ac760ec": {
@@ -4740,7 +4617,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:58",
+      "coletado_em": "2026-12-14T02:17:53",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "894019a17df6e318": {
@@ -4754,7 +4631,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:58",
+      "coletado_em": "2026-12-14T02:17:53",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "a330f3cbbf29e89c": {
@@ -4768,7 +4645,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:58",
+      "coletado_em": "2026-12-14T02:17:53",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "1db9ae12277b2c10": {
@@ -4782,7 +4659,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:58",
+      "coletado_em": "2026-12-14T02:17:53",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "96724021e07b49dd": {
@@ -5005,7 +4882,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:04",
+      "coletado_em": "2026-12-14T02:15:15",
       "primeira_vez_em": "2026-12-02T08:21:46"
     },
     "06075eb3bd5a19e2": {
@@ -5021,7 +4898,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-13T02:29:05",
+      "coletado_em": "2026-12-14T02:15:16",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     "98e0a59def964aea": {
@@ -5035,7 +4912,7 @@
       "data_publicacao": "30/11/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:05",
+      "coletado_em": "2026-12-14T02:15:16",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     "3d0e3f16a23a44ec": {
@@ -5351,7 +5228,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:03",
+      "coletado_em": "2026-12-14T02:15:14",
       "primeira_vez_em": "2026-12-03T13:00:26"
     },
     "ee94bc7511b6e841": {
@@ -5365,7 +5242,7 @@
       "data_publicacao": "02/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:05",
+      "coletado_em": "2026-12-14T02:15:16",
       "primeira_vez_em": "2026-12-03T13:00:29"
     },
     "d3393d69c9c3aabf": {
@@ -5591,7 +5468,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:11",
+      "coletado_em": "2026-12-14T02:15:22",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "8bcce2d42fae7330": {
@@ -5608,7 +5485,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:11",
+      "coletado_em": "2026-12-14T02:15:22",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "d022dbd4a680d79a": {
@@ -5626,7 +5503,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-13T02:29:11",
+      "coletado_em": "2026-12-14T02:15:22",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "48a06d52fb5e99f9": {
@@ -5642,7 +5519,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:14",
+      "coletado_em": "2026-12-14T02:15:24",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     "7d500fd98b3a838c": {
@@ -5658,7 +5535,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:15",
+      "coletado_em": "2026-12-14T02:15:26",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     "e6ac9f42c3114246": {
@@ -5675,7 +5552,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-13T02:29:17",
+      "coletado_em": "2026-12-14T02:15:27",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     "28b77a5d1fe5fa6b": {
@@ -5782,7 +5659,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:30:44",
+      "coletado_em": "2026-12-14T02:16:47",
       "primeira_vez_em": "2026-12-03T13:02:05"
     },
     "babda378d70767d7": {
@@ -5828,7 +5705,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-13T02:29:02",
+      "coletado_em": "2026-12-14T02:15:13",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "adaabc48ea021ed2": {
@@ -5842,7 +5719,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:02",
+      "coletado_em": "2026-12-14T02:15:13",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "87c2023c23028856": {
@@ -5858,7 +5735,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-13T02:29:02",
+      "coletado_em": "2026-12-14T02:15:13",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "9b63525329651863": {
@@ -5874,7 +5751,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-13T02:29:02",
+      "coletado_em": "2026-12-14T02:15:13",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "e7b1ef555ddff485": {
@@ -5891,7 +5768,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-13T02:29:02",
+      "coletado_em": "2026-12-14T02:15:13",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "188a34f7c196179c": {
@@ -5907,7 +5784,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-13T02:29:02",
+      "coletado_em": "2026-12-14T02:15:13",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "9ec0e58657cbea1c": {
@@ -5921,7 +5798,7 @@
       "data_publicacao": "04/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:05",
+      "coletado_em": "2026-12-14T02:15:16",
       "primeira_vez_em": "2026-12-04T19:30:37"
     },
     "47492154865eaa72": {
@@ -6200,7 +6077,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-13T02:28:57",
+      "coletado_em": "2026-12-14T02:15:08",
       "primeira_vez_em": "2026-12-05T18:59:50"
     },
     "71654377b08ad95c": {
@@ -6216,7 +6093,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:04",
+      "coletado_em": "2026-12-14T02:15:15",
       "primeira_vez_em": "2026-12-05T18:59:58"
     },
     "0e2ebaf94d137e91": {
@@ -6364,7 +6241,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:58",
+      "coletado_em": "2026-12-14T02:17:53",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     "7cc77375b007a0af": {
@@ -6378,7 +6255,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:58",
+      "coletado_em": "2026-12-14T02:17:53",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     "7866100b0adc975e": {
@@ -6649,7 +6526,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:11",
+      "coletado_em": "2026-12-14T02:15:22",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "64007d4dcc991ffe": {
@@ -6667,7 +6544,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:11",
+      "coletado_em": "2026-12-14T02:15:22",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "952c68f33cda2c6b": {
@@ -7070,7 +6947,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-13T02:29:02",
+      "coletado_em": "2026-12-14T02:15:13",
       "primeira_vez_em": "2026-12-10T01:11:43"
     },
     "dab0c0e3015ea1ed": {
@@ -7086,7 +6963,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:04",
+      "coletado_em": "2026-12-14T02:15:15",
       "primeira_vez_em": "2026-12-10T01:11:46"
     },
     "7981b8a0dd480c03": {
@@ -7272,7 +7149,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:11",
+      "coletado_em": "2026-12-14T02:15:22",
       "primeira_vez_em": "2026-12-10T01:11:57"
     },
     "0fca59e0ac8de12d": {
@@ -7372,7 +7249,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:30:44",
+      "coletado_em": "2026-12-14T02:16:47",
       "primeira_vez_em": "2026-12-10T01:13:29"
     },
     "af74af496bba1f64": {
@@ -7386,7 +7263,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:13",
+      "coletado_em": "2026-12-14T02:17:08",
       "primeira_vez_em": "2026-12-10T01:14:01"
     },
     "d5fab31f65ca332f": {
@@ -7402,7 +7279,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-13T02:29:02",
+      "coletado_em": "2026-12-14T02:15:13",
       "primeira_vez_em": "2026-12-11T03:59:21"
     },
     "73fa0443ced691ee": {
@@ -7416,7 +7293,7 @@
       "data_publicacao": "10/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:06",
+      "coletado_em": "2026-12-14T02:15:17",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     "7379d4bc551701e8": {
@@ -7430,7 +7307,7 @@
       "data_publicacao": "10/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:06",
+      "coletado_em": "2026-12-14T02:15:17",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     "040c2ef7071e97b0": {
@@ -7444,7 +7321,7 @@
       "data_publicacao": "10/12/2026",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:06",
+      "coletado_em": "2026-12-14T02:15:17",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     "622cbeffa12f5063": {
@@ -7458,7 +7335,7 @@
       "data_publicacao": "10/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:06",
+      "coletado_em": "2026-12-14T02:15:17",
       "primeira_vez_em": "2026-12-11T03:59:26"
     },
     "d7c3a27d42a695a5": {
@@ -7692,7 +7569,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:13",
+      "coletado_em": "2026-12-14T02:17:08",
       "primeira_vez_em": "2026-12-11T04:01:28"
     },
     "05f49f34ca2a4766": {
@@ -7711,8 +7588,8 @@
     },
     "728dfbeae84dba12": {
       "id": "728dfbeae84dba12",
-      "titulo": "Anteontem 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
-      "resumo": "Anteontem 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
+      "titulo": "Publicado há 4 dias 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
+      "resumo": "Publicado há 4 dias 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
       "link": "https://www.fazenda.pr.gov.br/Noticia/Fundo-Estrategico-do-Parana-conquista-2o-lugar-no-31o-Premio-Nacional-de-Financas-Publicas",
       "fonte": "SEFAZ PR",
       "esfera": "estadual",
@@ -7720,7 +7597,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:58",
+      "coletado_em": "2026-12-14T02:17:53",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     "76f8dbe2eac0658c": {
@@ -7734,7 +7611,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:31:58",
+      "coletado_em": "2026-12-14T02:17:53",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     "e9c94fe04028caf1": {
@@ -7748,7 +7625,7 @@
       "data_publicacao": "2026-12-10T19:10:40Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:28:59",
+      "coletado_em": "2026-12-14T02:15:09",
       "primeira_vez_em": "2026-12-12T03:51:23"
     },
     "ee4aeaadac7a2992": {
@@ -7765,7 +7642,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-13T02:29:03",
+      "coletado_em": "2026-12-14T02:15:14",
       "primeira_vez_em": "2026-12-12T03:51:27"
     },
     "cfa0e5e6f38a03e1": {
@@ -7779,7 +7656,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:05",
+      "coletado_em": "2026-12-14T02:15:16",
       "primeira_vez_em": "2026-12-12T03:51:29"
     },
     "3d39309dfda783be": {
@@ -7793,7 +7670,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:05",
+      "coletado_em": "2026-12-14T02:15:16",
       "primeira_vez_em": "2026-12-12T03:51:29"
     },
     "e7ddf5a908632b44": {
@@ -7807,7 +7684,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:06",
+      "coletado_em": "2026-12-14T02:15:17",
       "primeira_vez_em": "2026-12-12T03:51:30"
     },
     "eeb749aa4bcdd5ed": {
@@ -7823,7 +7700,7 @@
       "tags": [
         "CBS"
       ],
-      "coletado_em": "2026-12-13T02:29:06",
+      "coletado_em": "2026-12-14T02:15:17",
       "primeira_vez_em": "2026-12-12T03:51:30"
     },
     "6979dc4633a831c7": {
@@ -7837,7 +7714,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:06",
+      "coletado_em": "2026-12-14T02:15:17",
       "primeira_vez_em": "2026-12-12T03:51:30"
     },
     "3b182de4e1e6e57b": {
@@ -7851,7 +7728,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:06",
+      "coletado_em": "2026-12-14T02:15:17",
       "primeira_vez_em": "2026-12-12T03:51:30"
     },
     "4fa3c4bb1e775c89": {
@@ -7865,7 +7742,7 @@
       "data_publicacao": "2026-12-11T23:21:55Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:09",
+      "coletado_em": "2026-12-14T02:15:20",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     "488aec7afe294424": {
@@ -7881,7 +7758,7 @@
       "tags": [
         "Imposto Seletivo"
       ],
-      "coletado_em": "2026-12-13T02:29:09",
+      "coletado_em": "2026-12-14T02:15:20",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     "524018f0e2b3972e": {
@@ -7897,7 +7774,7 @@
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-13T02:29:09",
+      "coletado_em": "2026-12-14T02:15:20",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     "e5381647b29c8644": {
@@ -7911,7 +7788,7 @@
       "data_publicacao": "2026-12-11T19:45:14Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:09",
+      "coletado_em": "2026-12-14T02:15:20",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     "ab145aebb7512d00": {
@@ -7927,7 +7804,7 @@
       "tags": [
         "CBS"
       ],
-      "coletado_em": "2026-12-13T02:29:09",
+      "coletado_em": "2026-12-14T02:15:20",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     "6dd9dada3819a3fd": {
@@ -7941,7 +7818,7 @@
       "data_publicacao": "2026-12-11T19:13:00Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:09",
+      "coletado_em": "2026-12-14T02:15:20",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     "f9c9551984526dda": {
@@ -7957,7 +7834,7 @@
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-13T02:29:09",
+      "coletado_em": "2026-12-14T02:15:20",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     "d63aa03caae40a92": {
@@ -7971,7 +7848,7 @@
       "data_publicacao": "2026-12-11T18:11:26Z",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:09",
+      "coletado_em": "2026-12-14T02:15:20",
       "primeira_vez_em": "2026-12-12T03:51:34"
     },
     "df24675481607dc9": {
@@ -7985,7 +7862,7 @@
       "data_publicacao": "Fri, 11 Dec 2026 19:32:17 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:25",
+      "coletado_em": "2026-12-14T02:15:33",
       "primeira_vez_em": "2026-12-12T03:51:47"
     },
     "deb0f07c3158c41c": {
@@ -7999,7 +7876,7 @@
       "data_publicacao": "Fri, 11 Dec 2026 18:27:08 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:25",
+      "coletado_em": "2026-12-14T02:15:33",
       "primeira_vez_em": "2026-12-12T03:51:47"
     },
     "418c34933da80c16": {
@@ -8013,7 +7890,7 @@
       "data_publicacao": "Fri, 11 Dec 2026 18:22:56 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:25",
+      "coletado_em": "2026-12-14T02:15:33",
       "primeira_vez_em": "2026-12-12T03:51:47"
     },
     "2b2cf4f6d70946c1": {
@@ -8027,7 +7904,7 @@
       "data_publicacao": "Fri, 11 Dec 2026 17:07:28 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:25",
+      "coletado_em": "2026-12-14T02:15:33",
       "primeira_vez_em": "2026-12-12T03:51:47"
     },
     "0cedea866754b28c": {
@@ -8041,7 +7918,7 @@
       "data_publicacao": "Fri, 11 Dec 2026 14:44:28 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:25",
+      "coletado_em": "2026-12-14T02:15:33",
       "primeira_vez_em": "2026-12-12T03:51:47"
     },
     "0ef48ebc8a4ddf41": {
@@ -8069,7 +7946,7 @@
       "data_publicacao": "Sat, 12 Dec 2026 19:34:16 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:29:25",
+      "coletado_em": "2026-12-14T02:15:33",
       "primeira_vez_em": "2026-12-13T02:29:25"
     }
   }
