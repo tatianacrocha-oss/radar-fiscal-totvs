@@ -11,7 +11,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:08",
+      "coletado_em": "2026-12-15T08:06:50",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "a9b85ebff2d35b2f": {
@@ -27,7 +27,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-14T02:15:08",
+      "coletado_em": "2026-12-15T08:06:50",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "74129502b829908e": {
@@ -45,7 +45,7 @@
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-14T02:15:08",
+      "coletado_em": "2026-12-15T08:06:50",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "e5fc5ae97dc8d1c2": {
@@ -59,7 +59,7 @@
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:08",
+      "coletado_em": "2026-12-15T08:06:50",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "08398f1e2c89c97b": {
@@ -73,7 +73,7 @@
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:09",
+      "coletado_em": "2026-12-15T08:06:51",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "246d24ac1d0cd774": {
@@ -87,7 +87,7 @@
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:09",
+      "coletado_em": "2026-12-15T08:06:51",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "0c1964e9f04584db": {
@@ -219,7 +219,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:24",
+      "coletado_em": "2026-12-15T08:07:09",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "c3ebc4e3910e68c9": {
@@ -235,7 +235,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:24",
+      "coletado_em": "2026-12-15T08:07:09",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "cf3d354183a6412b": {
@@ -251,7 +251,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:24",
+      "coletado_em": "2026-12-15T08:07:09",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "77284a5831435b93": {
@@ -267,7 +267,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:26",
+      "coletado_em": "2026-12-15T08:07:11",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "8edf3d8590ef2ea3": {
@@ -283,7 +283,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:26",
+      "coletado_em": "2026-12-15T08:07:11",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "1c95e3cfa05a4c5c": {
@@ -299,7 +299,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:27",
+      "coletado_em": "2026-12-15T08:07:13",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "f3fce5f00b2dda14": {
@@ -315,7 +315,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:29",
+      "coletado_em": "2026-12-15T08:07:15",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "6cff987543c8c065": {
@@ -345,7 +345,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:19:20",
+      "coletado_em": "2026-12-15T08:11:32",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "c4bd59e18d311f35": {
@@ -361,7 +361,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-14T02:19:20",
+      "coletado_em": "2026-12-15T08:11:32",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "ce7ddd9753d793fb": {
@@ -377,7 +377,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-14T02:19:22",
+      "coletado_em": "2026-12-15T08:11:34",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "da3b5c5a1cc32cf3": {
@@ -393,7 +393,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-14T02:19:22",
+      "coletado_em": "2026-12-15T08:11:34",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "be8638660c3332cb": {
@@ -407,7 +407,7 @@
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:19:23",
+      "coletado_em": "2026-12-15T08:11:35",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "5794323834606a06": {
@@ -423,7 +423,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-14T02:19:23",
+      "coletado_em": "2026-12-15T08:11:35",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "bc7500769f467d84": {
@@ -439,7 +439,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-14T02:19:23",
+      "coletado_em": "2026-12-15T08:11:35",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "552f0735a0423c26": {
@@ -453,7 +453,7 @@
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:19:24",
+      "coletado_em": "2026-12-15T08:11:36",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     "58e10eba2750e488": {
@@ -469,7 +469,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-14T02:19:26",
+      "coletado_em": "2026-12-15T08:11:38",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     "a4607235adf1b80f": {
@@ -485,7 +485,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-14T02:19:27",
+      "coletado_em": "2026-12-15T08:11:40",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     "b676f2adf3c22d0a": {
@@ -501,7 +501,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-14T02:19:28",
+      "coletado_em": "2026-12-15T08:11:41",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     "5af4c5ee52d4ce9c": {
@@ -515,7 +515,7 @@
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:19:30",
+      "coletado_em": "2026-12-15T08:11:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "a454d4d897b3839f": {
@@ -529,7 +529,7 @@
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:19:30",
+      "coletado_em": "2026-12-15T08:11:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "23085cc0899edc3f": {
@@ -543,7 +543,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:19:30",
+      "coletado_em": "2026-12-15T08:11:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "fd3d7b1235ebc490": {
@@ -559,7 +559,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-14T02:19:30",
+      "coletado_em": "2026-12-15T08:11:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "98a8cf0b506f52a9": {
@@ -573,7 +573,7 @@
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:19:30",
+      "coletado_em": "2026-12-15T08:11:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "7ce12346e4b886ec": {
@@ -587,7 +587,7 @@
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:19:30",
+      "coletado_em": "2026-12-15T08:11:43",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "2d256ec029c6add1": {
@@ -603,7 +603,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-14T02:19:32",
+      "coletado_em": "2026-12-15T08:11:46",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     "e31b387cddf7fd5d": {
@@ -617,7 +617,7 @@
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:19:34",
+      "coletado_em": "2026-12-15T08:11:47",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "c067fe8403247755": {
@@ -633,7 +633,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-14T02:19:34",
+      "coletado_em": "2026-12-15T08:11:47",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "4cb90c79835b4cd1": {
@@ -649,7 +649,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-14T02:19:35",
+      "coletado_em": "2026-12-15T08:11:49",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "485fb61a2a751098": {
@@ -663,7 +663,7 @@
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:19:35",
+      "coletado_em": "2026-12-15T08:11:49",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "0b1cf5b29af11e57": {
@@ -679,7 +679,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-14T02:19:35",
+      "coletado_em": "2026-12-15T08:11:49",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "606eb4007464d320": {
@@ -741,7 +741,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:22",
+      "coletado_em": "2026-12-15T08:07:06",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     "4b70d64501a39e0c": {
@@ -827,7 +827,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:22",
+      "coletado_em": "2026-12-15T08:07:06",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     "6afe4e6cc35198ae": {
@@ -860,7 +860,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:24",
+      "coletado_em": "2026-12-15T08:07:09",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     "a7086811f0b75d7a": {
@@ -915,16 +915,18 @@
     },
     "4d16eb417e6f99c9": {
       "id": "4d16eb417e6f99c9",
-      "titulo": "Notícias Durante o tradicional almoço na Fiec, governador Elmano exalta investimento anual recorde de R$ 6,7 bilhões 11/12/2026 – 16h37",
-      "resumo": "Notícias Durante o tradicional almoço na Fiec, governador Elmano exalta investimento anual recorde de R$ 6,7 bilhões 11/12/2026 – 16h37",
+      "titulo": "Notícias Refis 2026: prazo para aproveitar condições especiais de regularização de débitos termina em 30 de dezembro 14/12/2026 – 08h41",
+      "resumo": "Notícias Refis 2026: prazo para aproveitar condições especiais de regularização de débitos termina em 30 de dezembro 14/12/2026 – 08h41",
       "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
       "fonte": "SEFAZ CE",
       "esfera": "estadual",
       "uf": "CE",
-      "data_publicacao": "11/12/2026",
+      "data_publicacao": "14/12/2026",
       "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-13T02:30:26",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-15T08:08:28",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1f588e686ac5fd39": {
@@ -938,7 +940,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-13T02:30:26",
+      "coletado_em": "2026-12-15T08:08:28",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "2ff2ed7a2b94c51d": {
@@ -1113,7 +1115,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:22",
+      "coletado_em": "2026-12-15T08:07:06",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     "1da53999c2769877": {
@@ -1255,7 +1257,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:22",
+      "coletado_em": "2026-12-15T08:07:06",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "c331ed445295693a": {
@@ -1324,7 +1326,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:24",
+      "coletado_em": "2026-12-15T08:07:09",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     "ddaabbaff7082b26": {
@@ -1340,7 +1342,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:26",
+      "coletado_em": "2026-12-15T08:07:11",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     "6b9079cf79ed3957": {
@@ -1356,7 +1358,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-14T02:19:22",
+      "coletado_em": "2026-12-15T08:11:34",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     "d2e13a6d9d9cb7d7": {
@@ -1390,7 +1392,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-13T02:30:26",
+      "coletado_em": "2026-12-15T08:08:28",
       "primeira_vez_em": "2026-11-03T18:11:07"
     },
     "609f3786f63814cd": {
@@ -1406,7 +1408,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-14T02:19:39",
+      "coletado_em": "2026-12-15T08:11:53",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     "7268b4a834ca5548": {
@@ -1507,7 +1509,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-14T02:15:08",
+      "coletado_em": "2026-12-15T08:06:50",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     "bc82b3fefb5dc60f": {
@@ -1668,7 +1670,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-14T02:15:08",
+      "coletado_em": "2026-12-15T08:06:50",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     "c37f1dad29849ecc": {
@@ -1926,34 +1928,6 @@
       "tags": [],
       "coletado_em": "2026-11-15T17:29:53",
       "primeira_vez_em": "2026-11-14T16:47:13"
-    },
-    "5dba8ea4a13e191a": {
-      "id": "5dba8ea4a13e191a",
-      "titulo": "Sua Nota Tem Valor Sua Nota Tem Valor: bilhetes foram gerados para o 76º sorteio 12/11/2026 – 16h18",
-      "resumo": "Sua Nota Tem Valor Sua Nota Tem Valor: bilhetes foram gerados para o 76º sorteio 12/11/2026 – 16h18",
-      "link": "https://www.ce.gov.br/sefaz/categoria/sua-nota-tem-valor/",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "12/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-14T16:48:24",
-      "primeira_vez_em": "2026-11-14T16:48:24"
-    },
-    "d7603f045f9984bd": {
-      "id": "d7603f045f9984bd",
-      "titulo": "Estágio 2026 Estagiários da Sefaz-CE participam de encontro de integração e troca de experiências 11/11/2026 – 08h59",
-      "resumo": "Estágio 2026 Estagiários da Sefaz-CE participam de encontro de integração e troca de experiências 11/11/2026 – 08h59",
-      "link": "https://www.ce.gov.br/sefaz/categoria/estagio-2026/",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "11/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-14T16:48:24",
-      "primeira_vez_em": "2026-11-14T16:48:24"
     },
     "a85e91acd1432a9b": {
       "id": "a85e91acd1432a9b",
@@ -3436,7 +3410,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:17:53",
+      "coletado_em": "2026-12-15T08:09:59",
       "primeira_vez_em": "2026-11-20T18:57:49"
     },
     "62254b6b272cc2aa": {
@@ -4617,7 +4591,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:17:53",
+      "coletado_em": "2026-12-15T08:09:59",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "894019a17df6e318": {
@@ -4631,7 +4605,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:17:53",
+      "coletado_em": "2026-12-15T08:09:59",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "a330f3cbbf29e89c": {
@@ -4645,7 +4619,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:17:53",
+      "coletado_em": "2026-12-15T08:09:59",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "1db9ae12277b2c10": {
@@ -4659,7 +4633,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:17:53",
+      "coletado_em": "2026-12-15T08:09:59",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "96724021e07b49dd": {
@@ -4898,7 +4872,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-14T02:15:16",
+      "coletado_em": "2026-12-15T08:06:59",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     "98e0a59def964aea": {
@@ -4912,7 +4886,7 @@
       "data_publicacao": "30/11/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:16",
+      "coletado_em": "2026-12-15T08:06:59",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     "3d0e3f16a23a44ec": {
@@ -5242,7 +5216,7 @@
       "data_publicacao": "02/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:16",
+      "coletado_em": "2026-12-15T08:06:59",
       "primeira_vez_em": "2026-12-03T13:00:29"
     },
     "d3393d69c9c3aabf": {
@@ -5468,7 +5442,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:22",
+      "coletado_em": "2026-12-15T08:07:06",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "8bcce2d42fae7330": {
@@ -5485,7 +5459,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:22",
+      "coletado_em": "2026-12-15T08:07:06",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "d022dbd4a680d79a": {
@@ -5503,7 +5477,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-14T02:15:22",
+      "coletado_em": "2026-12-15T08:07:06",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "48a06d52fb5e99f9": {
@@ -5519,7 +5493,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:24",
+      "coletado_em": "2026-12-15T08:07:09",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     "7d500fd98b3a838c": {
@@ -5535,7 +5509,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:26",
+      "coletado_em": "2026-12-15T08:07:11",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     "e6ac9f42c3114246": {
@@ -5552,7 +5526,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-14T02:15:27",
+      "coletado_em": "2026-12-15T08:07:13",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     "28b77a5d1fe5fa6b": {
@@ -5659,7 +5633,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:16:47",
+      "coletado_em": "2026-12-15T08:08:48",
       "primeira_vez_em": "2026-12-03T13:02:05"
     },
     "babda378d70767d7": {
@@ -5705,7 +5679,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-14T02:15:13",
+      "coletado_em": "2026-12-15T08:06:55",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "adaabc48ea021ed2": {
@@ -5719,7 +5693,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:13",
+      "coletado_em": "2026-12-15T08:06:55",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "87c2023c23028856": {
@@ -5735,7 +5709,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-14T02:15:13",
+      "coletado_em": "2026-12-15T08:06:55",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "9b63525329651863": {
@@ -5751,7 +5725,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-14T02:15:13",
+      "coletado_em": "2026-12-15T08:06:55",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "e7b1ef555ddff485": {
@@ -5768,7 +5742,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-14T02:15:13",
+      "coletado_em": "2026-12-15T08:06:55",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "188a34f7c196179c": {
@@ -5784,7 +5758,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-14T02:15:13",
+      "coletado_em": "2026-12-15T08:06:55",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "9ec0e58657cbea1c": {
@@ -5798,7 +5772,7 @@
       "data_publicacao": "04/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:16",
+      "coletado_em": "2026-12-15T08:06:59",
       "primeira_vez_em": "2026-12-04T19:30:37"
     },
     "47492154865eaa72": {
@@ -6077,7 +6051,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-14T02:15:08",
+      "coletado_em": "2026-12-15T08:06:50",
       "primeira_vez_em": "2026-12-05T18:59:50"
     },
     "71654377b08ad95c": {
@@ -6241,7 +6215,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:17:53",
+      "coletado_em": "2026-12-15T08:09:59",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     "7cc77375b007a0af": {
@@ -6255,7 +6229,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:17:53",
+      "coletado_em": "2026-12-15T08:09:59",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     "7866100b0adc975e": {
@@ -6526,7 +6500,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:22",
+      "coletado_em": "2026-12-15T08:07:06",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "64007d4dcc991ffe": {
@@ -6544,7 +6518,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:22",
+      "coletado_em": "2026-12-15T08:07:06",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "952c68f33cda2c6b": {
@@ -6947,7 +6921,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-14T02:15:13",
+      "coletado_em": "2026-12-15T08:06:55",
       "primeira_vez_em": "2026-12-10T01:11:43"
     },
     "dab0c0e3015ea1ed": {
@@ -7149,7 +7123,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-14T02:15:22",
+      "coletado_em": "2026-12-15T08:07:06",
       "primeira_vez_em": "2026-12-10T01:11:57"
     },
     "0fca59e0ac8de12d": {
@@ -7249,7 +7223,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:16:47",
+      "coletado_em": "2026-12-15T08:08:48",
       "primeira_vez_em": "2026-12-10T01:13:29"
     },
     "af74af496bba1f64": {
@@ -7263,7 +7237,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:17:08",
+      "coletado_em": "2026-12-15T08:09:13",
       "primeira_vez_em": "2026-12-10T01:14:01"
     },
     "d5fab31f65ca332f": {
@@ -7279,7 +7253,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-14T02:15:13",
+      "coletado_em": "2026-12-15T08:06:55",
       "primeira_vez_em": "2026-12-11T03:59:21"
     },
     "73fa0443ced691ee": {
@@ -7569,7 +7543,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:17:08",
+      "coletado_em": "2026-12-15T08:09:13",
       "primeira_vez_em": "2026-12-11T04:01:28"
     },
     "05f49f34ca2a4766": {
@@ -7588,8 +7562,8 @@
     },
     "728dfbeae84dba12": {
       "id": "728dfbeae84dba12",
-      "titulo": "Publicado há 4 dias 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
-      "resumo": "Publicado há 4 dias 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
+      "titulo": "Publicado há 5 dias 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
+      "resumo": "Publicado há 5 dias 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
       "link": "https://www.fazenda.pr.gov.br/Noticia/Fundo-Estrategico-do-Parana-conquista-2o-lugar-no-31o-Premio-Nacional-de-Financas-Publicas",
       "fonte": "SEFAZ PR",
       "esfera": "estadual",
@@ -7597,7 +7571,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:17:53",
+      "coletado_em": "2026-12-15T08:09:59",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     "76f8dbe2eac0658c": {
@@ -7611,7 +7585,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:17:53",
+      "coletado_em": "2026-12-15T08:09:59",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     "e9c94fe04028caf1": {
@@ -7625,7 +7599,7 @@
       "data_publicacao": "2026-12-10T19:10:40Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:09",
+      "coletado_em": "2026-12-15T08:06:51",
       "primeira_vez_em": "2026-12-12T03:51:23"
     },
     "ee4aeaadac7a2992": {
@@ -7656,7 +7630,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:16",
+      "coletado_em": "2026-12-15T08:06:59",
       "primeira_vez_em": "2026-12-12T03:51:29"
     },
     "3d39309dfda783be": {
@@ -7670,7 +7644,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:16",
+      "coletado_em": "2026-12-15T08:06:59",
       "primeira_vez_em": "2026-12-12T03:51:29"
     },
     "e7ddf5a908632b44": {
@@ -7684,7 +7658,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:17",
+      "coletado_em": "2026-12-15T08:07:00",
       "primeira_vez_em": "2026-12-12T03:51:30"
     },
     "eeb749aa4bcdd5ed": {
@@ -7700,7 +7674,7 @@
       "tags": [
         "CBS"
       ],
-      "coletado_em": "2026-12-14T02:15:17",
+      "coletado_em": "2026-12-15T08:07:00",
       "primeira_vez_em": "2026-12-12T03:51:30"
     },
     "6979dc4633a831c7": {
@@ -7714,7 +7688,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-14T02:15:17",
+      "coletado_em": "2026-12-15T08:07:00",
       "primeira_vez_em": "2026-12-12T03:51:30"
     },
     "3b182de4e1e6e57b": {
@@ -7948,6 +7922,506 @@
       "tags": [],
       "coletado_em": "2026-12-14T02:15:33",
       "primeira_vez_em": "2026-12-13T02:29:25"
+    },
+    "f7ef59812be1bdc0": {
+      "id": "f7ef59812be1bdc0",
+      "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+      "resumo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-15T08:06:55",
+      "primeira_vez_em": "2026-12-15T08:06:55"
+    },
+    "81810d5352311fb4": {
+      "id": "81810d5352311fb4",
+      "titulo": "Nota Técnica SE/CGNFS-e nº 008 versão 1.3 (02/12/2026)",
+      "resumo": "Nota Técnica da Secretaria-Executiva do Comitê Gestor da NFS-e (SE/NFS-e) que dispõe sobre o DANFSe.",
+      "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf/@@display-file/file",
+      "fonte": "NFSe - Notas Técnicas RTC",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "02/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NFSe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-15T08:06:56",
+      "primeira_vez_em": "2026-12-15T08:06:56"
+    },
+    "ec1e4387a24d3da2": {
+      "id": "ec1e4387a24d3da2",
+      "titulo": "Nota Técnica SE/CGNFS-e nº 009 versão 1.02 (23/10/2026)",
+      "resumo": "Nota Técnica da Secretaria-Executiva do Comitê Gestor da NFS-e (SE/NFS-e) que dispõe sobre as adequações do layout da NFS-e, dado o contexto da Reforma Tributária do Consumo.",
+      "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf/@@display-file/file",
+      "fonte": "NFSe - Notas Técnicas RTC",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "23/10/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "NFSe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-15T08:06:56",
+      "primeira_vez_em": "2026-12-15T08:06:56"
+    },
+    "ddce61e20762fe35": {
+      "id": "ddce61e20762fe35",
+      "titulo": "Anexo VIII versão 1.02.00 (26/10/2026) - Correlação entre Item de Serv., NBS, cClassTrib e cIndOp (AnexoVII)",
+      "resumo": "Anexo VIII versão 1.02.00 (26/10/2026) - Correlação entre Item de Serv., NBS, cClassTrib e cIndOp (AnexoVII)",
+      "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexo_viii-tabela-correlacao-v01-02-00-20261026.xlsx/@@download/file",
+      "fonte": "NFSe - Notas Técnicas RTC",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "26/10/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:06:56",
+      "primeira_vez_em": "2026-12-15T08:06:56"
+    },
+    "b30ce79df36374ee": {
+      "id": "b30ce79df36374ee",
+      "titulo": "Nota Técnica 010 SE/CGNFS-e nº 010 versão 1.00",
+      "resumo": "Nota Técnica da Secretaria-Executiva do Comitê Gestor da NFS-e (SE/NFS-e) que dispõe sobre as adequações do leiaute da NFS-e Via e do Evento de Manifestação do Adquirente.",
+      "link": "https://www.gov.br/nfse/pt-br/nfs-e-via/documentacao-tecnica/notas-tecnicas/nt-010-se-cgnfse-leiaute-nfse-via-v-1.00.pdf/@@display-file/file",
+      "fonte": "NFSe - Notas Técnicas RTC",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [
+        "NFSe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-15T08:06:56",
+      "primeira_vez_em": "2026-12-15T08:06:56"
+    },
+    "0a5c0523aa160175": {
+      "id": "0a5c0523aa160175",
+      "titulo": "Anexo VIII versão 1.01.00 - Correlação entre Item de Serv., NBS, cClassTrib e cIndOp (AnexoVII)",
+      "resumo": "Anexo VIII versão 1.01.00 - Correlação entre Item de Serv., NBS, cClassTrib e cIndOp (AnexoVII)",
+      "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexoviii-correlacaoitemnbsindopcclasstrib_ibscbs_v1-00-00.xlsx/@@download/file",
+      "fonte": "NFSe - Notas Técnicas RTC",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:06:56",
+      "primeira_vez_em": "2026-12-15T08:06:56"
+    },
+    "6576339395838376": {
+      "id": "6576339395838376",
+      "titulo": "Nota Técnica SE/CGNFS-e nº 007",
+      "resumo": "Nota Técnica da Secretaria-Executiva do Comitê Gestor da NFS-e (SE/NFS-e) que dispõe sobre as adequações do layout da NFS-e e esclarecimentos acerca da plataforma NFS-e.",
+      "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-007-se-cgnfse-v1-0.pdf/@@display-file/file",
+      "fonte": "NFSe - Notas Técnicas RTC",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [
+        "NFSe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-15T08:06:56",
+      "primeira_vez_em": "2026-12-15T08:06:56"
+    },
+    "8971825f8cddd61b": {
+      "id": "8971825f8cddd61b",
+      "titulo": "Nota Técnica SE/CGNFS-e nº 006",
+      "resumo": "Nota Técnica da Secretaria-Executiva do Comitê Gestor da NFS-e (SE/NFS-e) que dispõe sobre as adequações do layout da NFS-e Via, dado o contexto da Reforma Tributária do Consumo.",
+      "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-006-se-cgnfse-leiaute-nfse-via.pdf/@@display-file/file",
+      "fonte": "NFSe - Notas Técnicas RTC",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "NFSe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-15T08:06:56",
+      "primeira_vez_em": "2026-12-15T08:06:56"
+    },
+    "f506372a65761565": {
+      "id": "f506372a65761565",
+      "titulo": "AnexoVIII versão 1.00.00 - Correlação entre Item de Serviço, NBS, cClassTrib e cIndOp (AnexoVII)",
+      "resumo": "AnexoVIII versão 1.00.00 - Correlação entre Item de Serviço, NBS, cClassTrib e cIndOp (AnexoVII)",
+      "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexoviii-correlacaoitemnbsindopcclasstrib_ibscbs_v1-01-00.xlsx/@@download/file",
+      "fonte": "NFSe - Notas Técnicas RTC",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:06:56",
+      "primeira_vez_em": "2026-12-15T08:06:56"
+    },
+    "2015d9caf03ad0d5": {
+      "id": "2015d9caf03ad0d5",
+      "titulo": "Nota Técnica SE/CGNFS-e nº 005",
+      "resumo": "Nota Técnica da Secretaria-Executiva do Comitê Gestor da NFS-e (SE/NFS-e) que dispõe sobre as adequações do layout da NFS-e, dado o contexto da Reforma Tributária do Consumo.",
+      "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-005-se-cgnfse-novo-layout-rtc.pdf/@@display-file/file",
+      "fonte": "NFSe - Notas Técnicas RTC",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "NFSe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-15T08:06:56",
+      "primeira_vez_em": "2026-12-15T08:06:56"
+    },
+    "373b995fda54694e": {
+      "id": "373b995fda54694e",
+      "titulo": "Nota Técnica SE/CGNFS-e nº 004",
+      "resumo": "Nota Técnica da Secretaria-Executiva do Comitê Gestor da NFS-e (SE/NFS-e) que dispõe sobre as adequações do layout da NFS-e, dado o contexto da Reforma Tributária do Consumo.",
+      "link": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/nt-004-se-cgnfse-novo-layout-rtc-v2-00-20251210.pdf/@@display-file/file",
+      "fonte": "NFSe - Notas Técnicas RTC",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "NFSe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-15T08:06:56",
+      "primeira_vez_em": "2026-12-15T08:06:56"
+    },
+    "47b925bfcfa90755": {
+      "id": "47b925bfcfa90755",
+      "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+      "resumo": "Nova Instrução Normativa cria o Pedido de Utilização de Créditos (PUC) e estabelece regras para aproveitamento de créditos da não-cumulatividade remanescentes para compensação com débitos da CBS",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "14/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "CBS",
+        "PIS/COFINS"
+      ],
+      "coletado_em": "2026-12-15T08:07:00",
+      "primeira_vez_em": "2026-12-15T08:07:00"
+    },
+    "0e601d3f3477231d": {
+      "id": "0e601d3f3477231d",
+      "titulo": "Prisma Fiscal: projeção de déficit primário do Governo Central em 2026 recua para R$ 52,790 bilhões em dezembro",
+      "resumo": "Levantamento foi divulgado nesta segunda-feira (14/12) pela Secretaria de Política Econômica do Ministério da Fazenda",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prisma-fiscal-projecao-de-deficit-primario-do-governo-central-em-2026-recua-para-r-52-790-bilhoes-em-dezembro",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "14/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:07:00",
+      "primeira_vez_em": "2026-12-15T08:07:00"
+    },
+    "e9271010598deede": {
+      "id": "e9271010598deede",
+      "titulo": "Receita Federal divulga comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
+      "resumo": "Documento divulga orientações operacionais para implementação da devolução personalizada da CBS, na modalidade Cashback Desconto, pelos prestadores de serviços de fornecimento domiciliar de energia elétrica, abastecimento de água, esgotamento sanitário, gás canalizado e telecomunicações",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-comunicado-sobre-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "14/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "CBS"
+      ],
+      "coletado_em": "2026-12-15T08:07:00",
+      "primeira_vez_em": "2026-12-15T08:07:00"
+    },
+    "889130bbbf91f199": {
+      "id": "889130bbbf91f199",
+      "titulo": "Ministério da Fazenda e Banco Mundial avançam no desenho de leilões de até R$ 18,3 bilhões em créditos fiscais para hidrogênio de baixo carbono",
+      "resumo": "O próximo marco concreto será a elaboração do edital do leilão e de seus elementos, que estarão sob Consulta Pública no primeiro semestre de 2027",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-e-banco-mundial-avancam-no-desenho-de-leiloes-de-ate-r-18-3-bilhoes-em-creditos-fiscais-para-hidrogenio-de-baixo-carbono",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "14/12/2026",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:07:00",
+      "primeira_vez_em": "2026-12-15T08:07:00"
+    },
+    "616599cb80f67edf": {
+      "id": "616599cb80f67edf",
+      "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+      "resumo": "Ato Conjunto reúne em um único normativo as regras relativas a 18 documentos fiscais eletrônicos, preserva as bases do trabalho de adaptação já realizado pelas empresas e amplia a segurança jurídica para a implementação da Reforma Tributária do Consumo",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "14/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS"
+      ],
+      "coletado_em": "2026-12-15T08:07:00",
+      "primeira_vez_em": "2026-12-15T08:07:00"
+    },
+    "89e5115fa5983c45": {
+      "id": "89e5115fa5983c45",
+      "titulo": "Governo anuncia prioridades para última semana de votações no Congresso",
+      "resumo": "Regulação da inteligência artificial, criminalização da misoginia, incentivo a catadores de lixo e Copa do Mundo Feminina de 2027. Esses temas estão entre as prioridades do governo para a última semana de votações no Senado e na Câmara. A pauta foi anunciada pelo líder do governo no Congresso, senador Randolfe Rodrigues (PT-AP), na noite desta segunda-feira (14). Randolfe participou de um encontro no Palácio do Planalto com o presidente da República em exercício, Geraldo Alckmin, e os presidentes do Senado, Davi Alcolumbre, e da Câmara dos Deputados, Hugo Motta. A reunião contou ainda com a presença do líder do governo na Câmara, deputado Paulo Pimenta (PT-RS). Segundo Randolfe, sete proposições são consideradas prioritárias para o governo nesta última semana de votações: PLP 321/2026: amplia os créditos tributários na aquisição de resíduos sólidos de catadores e cooperativas de reciclagem; PL 2.338/2023: regulamenta o desenvolvimento e o uso da inteligência artificial no Brasil; PL 896/2023: inclui a misoginia entre os crimes previstos na Lei do Racismo; PL 1.893/2026: regulamenta a negociação coletiva no serviço público, conforme a Convenção 151 da Organização Internacional do Trabalho (OIT); PL 4.133/2023: estabelece diretrizes para a política industrial, tecnológica, de inovação e de comércio exterior brasileira; PL 4.675/2025: regulamenta a concorrência nos mercados digitais e amplia os poderes do Cade para fiscalizar as big techs; PL 5.742/2026: concede benefícios tributários e aduaneiros para a realização da Copa do Mundo Feminina de 2027. Os três últimos já passaram pela Câmara dos Deputados e dependem de aprovação pelo Senado. Randolfe disse que, por causa da pauta extensa, a votação de indicações de autoridades para representações brasileiras no exterior pode ficar para o próximo ano. — Temos no Senado pelo menos 25 projetos para serem votados até quinta-feira. Esperamos vencer a pauta. Se não vencermos a pauta, as indicações, inclusive para a embaixada do Brasil nos Estados Unidos, ficarão obviamente para a próxima legislatura, em fevereiro. Não há nenhuma discriminação ou prioridade defendida pelo governo: votar embaixador para Itália é tão importante quanto votar embaixador para os Estados Unidos — disse. Congresso Randolfe confirmou a sessão conjunta do Congresso Nacional, marcada para o meio-dia desta quinta-feira (17). Segundo ele, senadores e deputados devem votar os projetos da Lei de Diretrizes Orçamentárias (PLN 2/2026) e da Lei Orçamentária Anual (PLN 24/2026). A pauta traz ainda 36 vetos do Poder Executivo a matérias aprovadas pelo Poder Legislativo. — A sessão de quinta-feira será eventualmente para a apreciação de vetos. Vamos dialogar ainda com o presidente Davi Alcolumbre sobre quais vetos vão estar em pauta. Há vetos com impacto fiscal, e não tem acordo com o governo para sua apreciação — explicou. Supersalários Segundo Randolfe, o presidente em exercício Geraldo Alckmin consultou os presidentes Davi Alcolumbre e Hugo Motta sobre a viabilidade de um projeto de lei para combater os supersalários no serviço público. — O presidente Alckmin buscou nesta primeira reunião ouvir os presidentes das duas Casas. Alckmin dialogou anteriormente com o presidente do Supremo Tribunal Federal, ministro Luiz Edson Fachin. A intenção do governo, obviamente, é uma das prioridades: a votação deste projeto. Necessita-se julgar o melhor momento. A decisão final vai ser do presidente Lula — disse Randolfe.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/governo-anuncia-prioridades-para-ultima-semana-de-votacoes-no-congresso",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-15T00:59:54Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:07:04",
+      "primeira_vez_em": "2026-12-15T08:07:04"
+    },
+    "55ca4eed23657c2d": {
+      "id": "55ca4eed23657c2d",
+      "titulo": "CMO eleva em mais R$ 15,1 bilhões previsão de receita para 2027",
+      "resumo": "A previsão de receitas primárias da União para 2027 ficou R$ 15,1 bilhões maior, principalmente por causa da contribuição sobre plataformas digitais criada pelo projeto de ajuste fiscal. A revisão foi aprovada nesta segunda-feira (14) pela Comissão Mista de Orçamento (CMO). Com ela, a estimativa supera em R$ 52,2 bilhões o valor da proposta original do governo (PLN 24/2026). Descontadas as transferências obrigatórias para estados e municípios, o aumento acumulado da receita líquida da União será de R$ 31,5 bilhões. O primeiro relatório da receita havia elevado a estimativa em R$ 37,1 bilhões, principalmente pela revisão dos valores das participações da União na exploração de petróleo. Com a nova revisão, as receitas primárias previstas para 2027 somam cerca de R$ 3,5 trilhões. Segundo o relator, deputado Neto Carletto (Avante-BA), a revisão foi necessária em razão da aprovação do projeto de ajuste fiscal (PL 6.155/2026). A principal mudança é a criação da Contribuição de Intervenção no Domínio Econômico (Cide) sobre as plataformas digitais, com alíquota de 5%. De acordo com Carletto, a Cide digital e o aumento de 20% para 25% da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) paga pelos bancos só devem entrar em vigor 90 dias após a publicação da lei. O relator complementou seu voto para considerar uma renúncia de receita de R$ 207 milhões decorrente da concessão de bônus de adimplência (pagamento sem atraso) aos contribuintes. Outras votações A CMO aprovou o relatório do Comitê sobre Obras com Indícios de Irregularidades Graves (COI) sem recomendar o bloqueio de recursos do Orçamento de 2027 para nenhuma obra. O Tribunal de Contas da União (TCU) havia recomendado a paralisação das obras do metrô de Teresina. O autor do relatório, senador Marcelo Castro (MDB-PI), afirmou, porém, que estão sendo adotadas medidas para corrigir o sobrepreço identificado e que os custos da paralisação poderiam ser maiores. O senador deu prazo de 90 dias para que o TCU informe à comissão se as irregularidades persistem. O relatório pede ao governo federal atenção aos problemas do setor nuclear, especialmente à decisão sobre a continuidade ou o abandono das obras da usina de Angra 3. A comissão aprovou ainda dois projetos que abrem créditos adicionais de R$ 5,91 milhões no Orçamento de 2026. Os textos seguem para análise do Plenário do Congresso Nacional: PLN 5/2026: crédito suplementar de R$ 3,15 milhões para projetos de irrigação do Ministério da Integração e do Desenvolvimento Regional; PLN 31/2026: crédito especial de R$ 2,76 milhões para o pagamento de contribuições do Brasil a organismos internacionais e outras despesas não previstas na lei orçamentária. Com informações da Agência Câmara",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/cmo-eleva-em-mais-r-15-1-bilhoes-previsao-de-receita-para-2027",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-14T21:26:17Z",
+      "impacto": "médio",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-15T08:07:04",
+      "primeira_vez_em": "2026-12-15T08:07:04"
+    },
+    "4d46b47bec04e957": {
+      "id": "4d46b47bec04e957",
+      "titulo": "Debatedores apontam riscos de restrições à liberdade de expressão",
+      "resumo": "Participantes de audiência pública na Comissão de Direitos Humanos (CDH) manifestaram preocupação com possíveis restrições à liberdade de expressão no Brasil. No debate, realizado nesta segunda-feira (14), eles apontaram riscos para a democracia e para o exercício do jornalismo e criticaram decisões de órgãos públicos que consideram formas de censura. Autor do requerimento para a audiência (REQ 116/2026 – CDH), o senador Eduardo Girão (Novo-CE) afirmou que, apesar da garantia constitucional da liberdade de expressão, o país tem enfrentado controvérsias sobre os limites da atuação do poder público na restrição à circulação de conteúdos, especialmente nos ambientes digitais. Responsável por conduzir o debate, Girão disse que a liberdade de expressão deve preocupar todos os cidadãos. Segundo ele, há uma perseguição a quem critica os detentores do poder. — O que está acontecendo no Brasil hoje é surreal. Não existe democracia plena onde as pessoas têm medo de falar, jornalistas têm receio de investigar e cidadãos são impedidos de expressar suas opiniões — argumentou. STF Girão apontou como um dos episódios que motivaram o debate a decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), de determinar a retirada do ar de uma reportagem da revista Crusoé, em abril de 2019. Intitulada \"O amigo do amigo de meu pai\", a publicação fazia referência ao então presidente do STF, Dias Toffoli. O senador também mencionou a suspensão da rede social X, em agosto de 2024, e criticou a interrupção da veiculação de documentários. Citou ainda o caso do deputado Marcel van Hattem (Novo-RS), denunciado pela Procuradoria-Geral da República (PGR) por calúnia e injúria contra o delegado da Polícia Federal Fábio Alvarez Shor, após declarações feitas da tribuna da Câmara dos Deputados. — Quando vemos esses episódios, entendemos que a discussão sobre censura no Brasil não é abstrata. Quais são os limites do Estado diante das liberdades individuais? Essa é a pergunta. Sem liberdade de expressão, não há democracia verdadeira — afirmou. O advogado André Marsiglia afirmou que, até 2019, a censura no Brasil era mais circunstancial. Na avaliação dele, a partir da decisão sobre a reportagem da revista Crusoé e da abertura do inquérito das Fake News no STF, ela passou a ter caráter institucional. Marsiglia disse que, desde 2022, a censura também se manifesta de forma residual e vem se tornando estrutural. O advogado criticou ainda a taxação das grandes empresas de tecnologia. Para ele, a medida pode constranger a atuação dessas companhias e atingir as redes sociais. Marsiglia afirmou que a direita bolsonarista tem forte presença nessas plataformas e está entre os grupos afetados pelas medidas que considera censura. — As pessoas olham para isso como se fosse o normal. Mas não é. Há sempre alguém que se beneficia com a censura. A liberdade de expressão da Constituição já não é parâmetro para a liberdade que temos no país — declarou. O diretor jurídico da Free Speech Union, Hugo Freitas Reis, afirmou que o Brasil vive uma situação atípica, em que, na avaliação dele, o principal risco para a liberdade de expressão vem do Judiciário. Segundo Reis, o Judiciário deveria propor soluções para os problemas relacionados à censura no país. O advogado Otacílio Guimarães de Paula também defendeu a liberdade de expressão, inclusive para questionar as leis. Ele criticou o que chamou de \"peso da ideologia\" nos processos judiciais. — A Constituição é clara ao proteger a liberdade de pensamento — declarou. Sociedade O diretor de Jornalismo da Associação Brasileira de Imprensa (ABI), Moacyr de Oliveira Filho, afirmou que a liberdade de imprensa é fundamental para a qualidade da democracia e representa uma conquista da sociedade. Moacyr criticou o assédio judicial contra jornalistas, caracterizado, segundo ele, pela apresentação de múltiplas ações judiciais e por pedidos desproporcionais, que tornam mais onerosa a defesa dos profissionais. Para o diretor da ABI, essa prática funciona como forma de intimidação e afeta toda a sociedade. Ele ressaltou que as críticas à imprensa são legítimas, mas ameaças e violência não podem ser admitidas. — A violência digital merece atenção especial. Jornalistas são atacados em ações coordenadas. Mulheres são agredidas de forma específica. O exercício do jornalismo continua sendo um desafio nacional. Não existe democracia sem imprensa livre, nem liberdade de expressão quando o medo substitui o direito de informar — afirmou. O diretor do Instituto Sivis, Jamil Assis, criticou o que considera censura a livros no Brasil. Ele lembrou que o Partido da Causa Operária (PCO) teve suas redes sociais suspensas em 2022 e afirmou que medidas desse tipo interferem na relação entre o Estado, a sociedade e os cidadãos. Para Assis, a censura também ameaça o sigilo da fonte, o exercício do jornalismo e a formação da consciência da população sobre a liberdade de expressão. Interativa A audiência também recebeu manifestações pelo Portal e-Cidadania. Girão leu mensagens enviadas por participantes. Roberto, de São Paulo, defendeu o direito de todo cidadão de expressar suas opiniões. Luiza, do Distrito Federal, manifestou preocupação com os critérios para diferenciar medidas de combate à desinformação de restrições que configurem censura prévia. Já Andréa, do Rio de Janeiro, defendeu o endurecimento das leis contra a divulgação de notícias falsas e afirmou que liberdade de expressão não deve ser confundida com a divulgação de fake news.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/debatedores-apontam-riscos-de-restricoes-a-liberdade-de-expressao",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-14T21:14:11Z",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:07:04",
+      "primeira_vez_em": "2026-12-15T08:07:04"
+    },
+    "785d9379174a954f": {
+      "id": "785d9379174a954f",
+      "titulo": "Destaques da semana (7 a 11 de dezembro)",
+      "resumo": "Destaques da semana (7 a 11 de dezembro)",
+      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/destaques-da-semana-7-a-11-de-dezembro",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-14T21:07:40Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:07:04",
+      "primeira_vez_em": "2026-12-15T08:07:04"
+    },
+    "3d1aad8b9ad75ce8": {
+      "id": "3d1aad8b9ad75ce8",
+      "titulo": "Girão pede votação da MP que proíbe as bets antes que ela perca a validade",
+      "resumo": "O senador Eduardo Girão (Novo-CE) cobrou nesta segunda-feira (14), em pronunciamento no Plenário, a análise da medida provisória que proíbe as apostas on-line no país. Ele alertou que a medida perderá a validade em março de 2027 se não for votada. — Defendo a proibição definitiva das bets e a rejeição da legalização de cassinos no Brasil — disse. A MP 1.394/2026 proíbe a exploração, a oferta, a intermediação e a publicidade de apostas de quota fixa no território nacional. Girão criticou o projeto de lei que prevê a legalização de cassinos, bingos e jogo do bicho (PL 2.234/2022). SAFs O senador pediu a investigação de possíveis irregularidades em operações financeiras envolvendo clubes de futebol e fundos de investimento vinculados ao Banco Master. Ele citou um aporte de R$ 33,4 milhões do fundo Astralo 95 na Exa Mídia, empresa criada para participar da comercialização de direitos de transmissão de partidas. Girão informou que encaminhou ofícios à Comissão de Valores Mobiliários (CVM), ao Banco Central e à Polícia Federal, com cópia à Procuradoria-Geral da República (PGR), para pedir a apuração dos fatos. Ele defendeu regras mais rigorosas para identificar a origem dos recursos investidos nas Sociedades Anônimas do Futebol (SAFs). — É imprescindível que essas instituições investiguem a fundo essa possível teia de negociatas envolvendo SAFs no futebol brasileiro, que é a nossa paixão nacional — declarou.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/girao-pede-votacao-da-mp-que-proibe-as-bets-antes-que-ela-perca-a-validade",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-14T20:56:39Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:07:04",
+      "primeira_vez_em": "2026-12-15T08:07:04"
+    },
+    "0a6948b7c7d1ad36": {
+      "id": "0a6948b7c7d1ad36",
+      "titulo": "Semana de 42 horas e dois dias de folga começa a valer nesta quarta-feira",
+      "resumo": "A jornada máxima de trabalho em todo o país passará de 44 para 42 horas semanais a partir da quarta-feira (16), com direito a dois dias de descanso remunerado por semana, sem redução salarial. A mudança marca a primeira etapa da implementação da escala 5x2, de cinco dias de trabalho para dois de descanso. Em 16 de dezembro de 2027, o limite semanal será reduzido para 40 horas. As mudanças estão previstas na Emenda Constitucional 141, promulgada em 16 de outubro pelo Congresso Nacional. A PEC 221/2019, que deu origem à norma, foi relatada no Senado por Omar Aziz (PSD-AM) e aprovada por 75 votos a 1 nos dois turnos de votação. Segundo o Ministério do Trabalho e Emprego (MTE), a medida deverá beneficiar 14,8 milhões de trabalhadores que cumprem a escala 6x1 e outros 21,7 milhões que já têm dois dias de folga, mas trabalham 44 horas semanais. Quem já cumpre jornada de 40 horas ou menos não terá redução proporcional da carga horária, mas também terá direito aos dois dias de descanso. Regulamentação O governo federal regulamentou as mudanças por meio do Decreto 13.173, de 2026, e das Portarias 2.041, de 2026, e 2.141, de 2026, do MTE. As normas estabelecem critérios para a concessão das folgas, o cálculo do valor da hora trabalhada, a compensação de horários e a aplicação das novas regras às categorias com jornadas especiais. Os dois dias de descanso não precisam ser consecutivos, mas um deles deve ser, preferencialmente, aos domingos. Acordos e convenções coletivas poderão estabelecer uma distribuição diferente das folgas, desde que garantida a média de dois dias de repouso por semana. As cláusulas de instrumentos coletivos que contrariem os novos limites constitucionais deixarão de produzir efeitos, preservadas as demais condições e os benefícios mais favoráveis aos trabalhadores. Jornadas especiais A regulamentação estabelece regras específicas para profissionais sujeitos a jornadas diferenciadas, como jornalistas, radialistas, telefonistas, operadores de telemarketing, trabalhadores de minas subterrâneas, artistas e profissionais de serviços auxiliares do transporte aéreo. Nesses casos, acordos ou convenções coletivas poderão estabelecer regimes de compensação de horários, respeitados os limites constitucionais e os períodos de descanso. Para os profissionais que trabalham na escala 12x36 — 12 horas de trabalho por 36 de descanso —, as horas que ultrapassarem o limite semanal, considerada a média mensal, deverão ser compensadas ou pagas como horas extras, conforme negociação coletiva. Motoristas de longa distância, petroleiros, aquaviários, aeronautas e trabalhadores da mineração que permaneçam por períodos prolongados fora de casa ou da base de trabalho poderão usufruir parte das folgas após o retorno, desde que haja previsão em acordo ou convenção coletiva e sejam respeitados os descansos exigidos pela legislação específica. Discussão no STF O Supremo Tribunal Federal (STF) julgará, entre segunda-feira (14) e terça-feira (15), quatro ações que questionam as regras de transição para a escala 5x2. O julgamento ocorrerá de forma virtual e deverá ser concluído na véspera do início da nova jornada. Em novembro, o ministro Flávio Dino manteve o cronograma das mudanças, mas estabeleceu regras para facilitar a adaptação das empresas. Entre os pontos que serão analisados pelo STF estão os prazos de implementação, a distribuição da jornada diária, a compensação das folgas e a renegociação de acordos coletivos. Segundo o Supremo, a manutenção da escala 6x1 não está em discussão.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/semana-de-42-horas-e-dois-dias-de-folga-comeca-a-valer-nesta-quarta-feira",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-14T20:51:13Z",
+      "impacto": "médio",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-15T08:07:04",
+      "primeira_vez_em": "2026-12-15T08:07:04"
+    },
+    "755e5e8b9f235b0d": {
+      "id": "755e5e8b9f235b0d",
+      "titulo": "Leany apresenta projetos para ampliar a cooperação científica internacional",
+      "resumo": "A senadora Leany Lemos (PSB-DF) apresentou um projeto de lei para simplificar o reconhecimento de diplomas de mestrado e doutorado obtidos em universidades estrangeiras de excelência (PL 6.156/2026). Também apresentou um projeto de lei que prevê recursos para iniciativas de instituições brasileiras de pesquisas feitas em parcerias com universidades estrangeiras (PL 6.201/2026). Ela defendeu a aprovação das propostas durante pronunciamento em Plenário nesta segunda-feira (14). De acordo com o PL 6.156/2026, que simplifica o processo de reconhecimento de diplomas de mestrado e doutorado obtidos no exterior, serão consideradas universidades de excelência aquelas que aparecerem entre as 200 melhores posições em pelo menos duas classificações acadêmicas internacionais reconhecidas. — O cenário atual coloca obstáculos desnecessários à formação e à circulação internacional de conhecimento, ao retorno ao país de pesquisadores brasileiros que se qualificaram no exterior e à atração de talentos acadêmicos para o país — afirmou ela. O PL 6.201/2026, por sua vez, reserva parte dos recursos do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) para destiná-los a projetos de instituições brasileiras com universidades estrangeiras de reconhecida excelência.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/leany-apresenta-projetos-para-ampliar-a-cooperacao-cientifica-internacional",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-14T20:49:42Z",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:07:04",
+      "primeira_vez_em": "2026-12-15T08:07:04"
+    },
+    "5714a9c5f1b816a9": {
+      "id": "5714a9c5f1b816a9",
+      "titulo": "Em nota, Davi destaca legado de coragem do cacique Raoni",
+      "resumo": "O presidente do Senado, Davi Alcolumbre, lamentou nesta segunda-feira (14) a morte do cacique Raoni Metuktire, aos 94 anos. Um dos maiores líderes indígenas do Brasil, Raoni estava em cuidados paliativos desde setembro, quando foi diagnosticado com câncer no aparelho digestivo. Segundo Davi, o cacique Raoni “dedicou sua vida à defesa dos direitos e dos territórios dos povos indígenas e à preservação da Amazônia. Reconhecido mundialmente por sua atuação, deixou um legado de coragem e perseverança que permanecerá na história do Brasil”, destacou o presidente do Senado. Leia a íntegra da nota: Nota de pesar Em nome do Senado Federal e do Congresso Nacional, lamento a morte do cacique Raoni Metuktire, que faleceu aos 94 anos nesta segunda-feira (14). Liderança do povo Kayapó, Raoni dedicou sua vida à defesa dos direitos e dos territórios dos povos indígenas e à preservação da Amazônia. Reconhecido mundialmente por sua atuação, deixou um legado de coragem e perseverança que permanecerá na história do Brasil. Neste momento de luto, manifesto minha solidariedade aos seus familiares, ao povo Kayapó e a todos os povos indígenas do Brasil. Davi Alcolumbre Presidente do Senado Federal e do Congresso Nacional Líder do MDB Em outra nota, o líder do MBD, senador Eduardo Braga (AM), disse receber “com profunda consternação” a notícia da morte do cacique Raoni. “Sua firmeza e sua serenidade fizeram dele uma referência mundial na luta pelos direitos originários e pela preservação da natureza”, salientou Braga. Leia a íntegra: Nota de pesar Com profunda consternação, recebo a notícia da morte do cacique Raoni Metuktire, aos 94 anos, em Mato Grosso. Líder do povo Kayapó, Raoni dedicou a vida à defesa dos povos indígenas e da floresta amazônica, levando essa causa muito além das fronteiras do Brasil. Sua firmeza e sua serenidade fizeram dele uma referência mundial na luta pelos direitos originários e pela preservação da natureza. À família, ao povo Kayapó e a todos que se inspiraram em sua trajetória, minha solidariedade neste momento de dor. Que seu exemplo siga fortalecendo a causa indígena entre as novas gerações. Senador Eduardo Braga (MDB-AM), líder do MDB no Senado Federal",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/14/em-nota-davi-destaca-legado-de-coragem-do-cacique-raoni",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-14T20:32:49Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:07:04",
+      "primeira_vez_em": "2026-12-15T08:07:04"
+    },
+    "ea0ade915e48c011": {
+      "id": "ea0ade915e48c011",
+      "titulo": "Seguro-desemprego: prazos diferentes para pedir o benefício",
+      "resumo": "Para trabalhadores com carteira assinada, o limite é de 120 dias. Para empregados domésticos, cai para 90 dias",
+      "link": "https://jornalcontabil.com.br/noticia/seguro-desemprego-prazos-diferentes-para-pedir-o-beneficio/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 14 Dec 2026 20:03:50 +0000",
+      "impacto": "médio",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-15T08:07:20",
+      "primeira_vez_em": "2026-12-15T08:07:20"
+    },
+    "e713f1d8144f44db": {
+      "id": "e713f1d8144f44db",
+      "titulo": "Split payment: empresas terão de rever recebimentos e capital de giro",
+      "resumo": "Contadores precisam preparar clientes para a retenção de IBS e CBS no momento da liquidação",
+      "link": "https://jornalcontabil.com.br/noticia/split-payment-empresas-terao-de-rever-recebimentos-e-capital-de-giro/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 14 Dec 2026 19:25:04 +0000",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-15T08:07:20",
+      "primeira_vez_em": "2026-12-15T08:07:20"
+    },
+    "792c70a4d8e844bc": {
+      "id": "792c70a4d8e844bc",
+      "titulo": "Receita libera novas APIs para apuração da CBS e emissão de DARF",
+      "resumo": "Ferramentas permitem consultar débitos, créditos e pagamentos, além de gerar documentos de arrecadação",
+      "link": "https://jornalcontabil.com.br/noticia/receita-libera-novas-apis-para-apuracao-da-cbs-e-emissao-de-darf/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 14 Dec 2026 19:01:37 +0000",
+      "impacto": "alto",
+      "tags": [
+        "CBS"
+      ],
+      "coletado_em": "2026-12-15T08:07:20",
+      "primeira_vez_em": "2026-12-15T08:07:20"
+    },
+    "f65df9a99fdfa04b": {
+      "id": "f65df9a99fdfa04b",
+      "titulo": "O ativo invisível que vale milhões: como o registro de marca no INPI protege e valoriza o seu negócio",
+      "resumo": "Enquanto muitos empresários concentram esforços apenas em estoque, equipamentos e faturamento, o verdadeiro patrimônio da empresa pode estar desprotegido — e sujeito a ser perdido de um dia para o outro.",
+      "link": "https://jornalcontabil.com.br/noticia/o-ativo-invisivel-que-vale-milhoes-como-o-registro-de-marca-no-inpi-protege-e-valoriza-o-seu-negocio/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 14 Dec 2026 18:36:21 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:07:20",
+      "primeira_vez_em": "2026-12-15T08:07:20"
+    },
+    "cdc3403f8df14636": {
+      "id": "cdc3403f8df14636",
+      "titulo": "Publicada nova versão 3.2.5 do Guia Prático da EFD ICMS IPI",
+      "resumo": "A nova versão atualiza as instruções sobre a Reforma Tributária, o preenchimento dos documentos fiscais e os critérios de validação da escrituração.",
+      "link": "https://jornalcontabil.com.br/noticia/publicada-nova-versao-3-2-5-do-guia-pratico-da-efd-icms-ipi/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 14 Dec 2026 18:12:39 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "ICMS"
+      ],
+      "coletado_em": "2026-12-15T08:07:20",
+      "primeira_vez_em": "2026-12-15T08:07:20"
+    },
+    "2bee450a6d1bb96a": {
+      "id": "2bee450a6d1bb96a",
+      "titulo": "Reforma Tributária: unificadas regras de 18 documentos fiscais em nova norma",
+      "resumo": "Ato conjunto organiza procedimentos para emissão de notas e outros documentos eletrônicos e prevê prazo maior para ajustes em alguns sistemas",
+      "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-unificadas-regras-de-18-documentos-fiscais-em-nova-norma/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 14 Dec 2026 17:23:28 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-15T08:07:20",
+      "primeira_vez_em": "2026-12-15T08:07:20"
+    },
+    "13e1d1e51c6c2d62": {
+      "id": "13e1d1e51c6c2d62",
+      "titulo": "Nota Premiada Capixaba distribui R$ 184,5 mil em prêmios no último sorteio do ano",
+      "resumo": "Nota Premiada Capixaba distribui R$ 184,5 mil em prêmios no último sorteio do ano",
+      "link": "https://sefaz.es.gov.br/nota-premiada-capixaba-distribui-r-184-5-mil-em-premios-no-ultimo-sorteio-do-ano",
+      "fonte": "SEFAZ ES",
+      "esfera": "estadual",
+      "uf": "ES",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:08:48",
+      "primeira_vez_em": "2026-12-15T08:08:48"
+    },
+    "8396bc6614b5cfcd": {
+      "id": "8396bc6614b5cfcd",
+      "titulo": "16:06 Nota Paraná Nota Paraná: mais de R$ 108 milhões em créditos expiraram por falta de saque em 2026 Compartilhe:",
+      "resumo": "16:06 Nota Paraná Nota Paraná: mais de R$ 108 milhões em créditos expiraram por falta de saque em 2026 Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Nota-Parana-mais-de-R-108-milhoes-em-creditos-expiraram-por-falta-de-saque-em-2026",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-15T08:09:59",
+      "primeira_vez_em": "2026-12-15T08:09:59"
     }
   }
 }
