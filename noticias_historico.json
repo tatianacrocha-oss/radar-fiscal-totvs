@@ -11,7 +11,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:35",
+      "coletado_em": "2026-12-16T20:05:33",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "a9b85ebff2d35b2f": {
@@ -27,7 +27,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-16T04:53:35",
+      "coletado_em": "2026-12-16T20:05:33",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "74129502b829908e": {
@@ -45,7 +45,7 @@
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-16T04:53:35",
+      "coletado_em": "2026-12-16T20:05:33",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "e5fc5ae97dc8d1c2": {
@@ -59,7 +59,7 @@
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:35",
+      "coletado_em": "2026-12-16T20:05:33",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "08398f1e2c89c97b": {
@@ -73,7 +73,7 @@
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:36",
+      "coletado_em": "2026-12-16T20:05:34",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "246d24ac1d0cd774": {
@@ -87,7 +87,7 @@
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:36",
+      "coletado_em": "2026-12-16T20:05:34",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "0c1964e9f04584db": {
@@ -219,7 +219,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:52",
+      "coletado_em": "2026-12-16T20:05:50",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "c3ebc4e3910e68c9": {
@@ -235,7 +235,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:52",
+      "coletado_em": "2026-12-16T20:05:50",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "cf3d354183a6412b": {
@@ -251,7 +251,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:52",
+      "coletado_em": "2026-12-16T20:05:50",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "77284a5831435b93": {
@@ -267,7 +267,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:54",
+      "coletado_em": "2026-12-16T20:05:52",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "8edf3d8590ef2ea3": {
@@ -283,7 +283,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:54",
+      "coletado_em": "2026-12-16T20:05:52",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "1c95e3cfa05a4c5c": {
@@ -299,7 +299,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:55",
+      "coletado_em": "2026-12-16T20:05:54",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "f3fce5f00b2dda14": {
@@ -315,7 +315,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:57",
+      "coletado_em": "2026-12-16T20:05:56",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "6cff987543c8c065": {
@@ -345,7 +345,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:57:59",
+      "coletado_em": "2026-12-16T20:09:43",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "c4bd59e18d311f35": {
@@ -361,7 +361,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-16T04:57:59",
+      "coletado_em": "2026-12-16T20:09:43",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "ce7ddd9753d793fb": {
@@ -377,7 +377,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-16T04:58:01",
+      "coletado_em": "2026-12-16T20:09:44",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "da3b5c5a1cc32cf3": {
@@ -393,7 +393,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-16T04:58:01",
+      "coletado_em": "2026-12-16T20:09:44",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "be8638660c3332cb": {
@@ -407,7 +407,7 @@
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:58:02",
+      "coletado_em": "2026-12-16T20:09:46",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "5794323834606a06": {
@@ -423,7 +423,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-16T04:58:02",
+      "coletado_em": "2026-12-16T20:09:46",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "bc7500769f467d84": {
@@ -439,7 +439,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-16T04:58:02",
+      "coletado_em": "2026-12-16T20:09:46",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "552f0735a0423c26": {
@@ -453,7 +453,7 @@
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:58:03",
+      "coletado_em": "2026-12-16T20:09:47",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     "58e10eba2750e488": {
@@ -469,7 +469,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-16T04:58:05",
+      "coletado_em": "2026-12-16T20:09:49",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     "a4607235adf1b80f": {
@@ -485,7 +485,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-16T04:58:07",
+      "coletado_em": "2026-12-16T20:09:50",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     "b676f2adf3c22d0a": {
@@ -501,7 +501,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-16T04:58:08",
+      "coletado_em": "2026-12-16T20:09:52",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     "5af4c5ee52d4ce9c": {
@@ -515,7 +515,7 @@
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:58:09",
+      "coletado_em": "2026-12-16T20:09:53",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "a454d4d897b3839f": {
@@ -529,7 +529,7 @@
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:58:09",
+      "coletado_em": "2026-12-16T20:09:53",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "23085cc0899edc3f": {
@@ -543,7 +543,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:58:09",
+      "coletado_em": "2026-12-16T20:09:53",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "fd3d7b1235ebc490": {
@@ -559,7 +559,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-16T04:58:09",
+      "coletado_em": "2026-12-16T20:09:53",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "98a8cf0b506f52a9": {
@@ -573,7 +573,7 @@
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:58:09",
+      "coletado_em": "2026-12-16T20:09:53",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "7ce12346e4b886ec": {
@@ -587,7 +587,7 @@
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:58:09",
+      "coletado_em": "2026-12-16T20:09:53",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "2d256ec029c6add1": {
@@ -603,7 +603,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-16T04:58:12",
+      "coletado_em": "2026-12-16T20:09:56",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     "e31b387cddf7fd5d": {
@@ -617,7 +617,7 @@
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:58:14",
+      "coletado_em": "2026-12-16T20:09:57",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "c067fe8403247755": {
@@ -633,7 +633,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-16T04:58:14",
+      "coletado_em": "2026-12-16T20:09:57",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "4cb90c79835b4cd1": {
@@ -649,7 +649,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-16T04:58:15",
+      "coletado_em": "2026-12-16T20:09:59",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "485fb61a2a751098": {
@@ -663,7 +663,7 @@
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:58:15",
+      "coletado_em": "2026-12-16T20:09:59",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "0b1cf5b29af11e57": {
@@ -679,7 +679,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-16T04:58:15",
+      "coletado_em": "2026-12-16T20:09:59",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "606eb4007464d320": {
@@ -741,7 +741,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:50",
+      "coletado_em": "2026-12-16T20:05:48",
       "primeira_vez_em": "2026-09-26T11:03:34"
     },
     "4b70d64501a39e0c": {
@@ -827,7 +827,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:50",
+      "coletado_em": "2026-12-16T20:05:48",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     "6afe4e6cc35198ae": {
@@ -860,7 +860,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:52",
+      "coletado_em": "2026-12-16T20:05:50",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     "a7086811f0b75d7a": {
@@ -915,18 +915,16 @@
     },
     "4d16eb417e6f99c9": {
       "id": "4d16eb417e6f99c9",
-      "titulo": "Notícias Refis 2026: prazo para aproveitar condições especiais de regularização de débitos termina em 30 de dezembro 14/12/2026 – 08h41",
-      "resumo": "Notícias Refis 2026: prazo para aproveitar condições especiais de regularização de débitos termina em 30 de dezembro 14/12/2026 – 08h41",
+      "titulo": "Notícias Motoristas e entregadores de aplicativos terão isenção do IPVA no Ceará a partir de 2027; proposta foi aprovada na Alece 16/12/2026 – 08h14",
+      "resumo": "Notícias Motoristas e entregadores de aplicativos terão isenção do IPVA no Ceará a partir de 2027; proposta foi aprovada na Alece 16/12/2026 – 08h14",
       "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
       "fonte": "SEFAZ CE",
       "esfera": "estadual",
       "uf": "CE",
-      "data_publicacao": "14/12/2026",
+      "data_publicacao": "16/12/2026",
       "impacto": "médio",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-12-16T04:55:06",
+      "tags": [],
+      "coletado_em": "2026-12-16T20:06:50",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1f588e686ac5fd39": {
@@ -940,7 +938,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:55:06",
+      "coletado_em": "2026-12-16T20:06:50",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "2ff2ed7a2b94c51d": {
@@ -1101,7 +1099,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:50",
+      "coletado_em": "2026-12-16T20:05:48",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     "1da53999c2769877": {
@@ -1243,7 +1241,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:50",
+      "coletado_em": "2026-12-16T20:05:48",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "c331ed445295693a": {
@@ -1312,7 +1310,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:52",
+      "coletado_em": "2026-12-16T20:05:50",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     "ddaabbaff7082b26": {
@@ -1328,7 +1326,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:54",
+      "coletado_em": "2026-12-16T20:05:52",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     "6b9079cf79ed3957": {
@@ -1344,7 +1342,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-16T04:58:01",
+      "coletado_em": "2026-12-16T20:09:44",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     "d2e13a6d9d9cb7d7": {
@@ -1394,7 +1392,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-16T04:58:19",
+      "coletado_em": "2026-12-16T20:10:03",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     "7268b4a834ca5548": {
@@ -1453,7 +1451,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-16T04:53:35",
+      "coletado_em": "2026-12-16T20:05:33",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     "bc82b3fefb5dc60f": {
@@ -1600,7 +1598,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-16T04:53:35",
+      "coletado_em": "2026-12-16T20:05:33",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     "0d76d57b3e694039": {
@@ -4505,7 +4503,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-16T04:53:43",
+      "coletado_em": "2026-12-16T20:05:41",
       "primeira_vez_em": "2026-12-02T08:21:47"
     },
     "98e0a59def964aea": {
@@ -4849,7 +4847,7 @@
       "data_publicacao": "02/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:43",
+      "coletado_em": "2026-12-16T20:05:41",
       "primeira_vez_em": "2026-12-03T13:00:29"
     },
     "d3393d69c9c3aabf": {
@@ -5075,7 +5073,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:50",
+      "coletado_em": "2026-12-16T20:05:48",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "8bcce2d42fae7330": {
@@ -5092,7 +5090,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:50",
+      "coletado_em": "2026-12-16T20:05:48",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "d022dbd4a680d79a": {
@@ -5110,7 +5108,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-16T04:53:50",
+      "coletado_em": "2026-12-16T20:05:48",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "48a06d52fb5e99f9": {
@@ -5126,7 +5124,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:52",
+      "coletado_em": "2026-12-16T20:05:50",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     "7d500fd98b3a838c": {
@@ -5142,7 +5140,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:54",
+      "coletado_em": "2026-12-16T20:05:52",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     "e6ac9f42c3114246": {
@@ -5159,7 +5157,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-16T04:53:55",
+      "coletado_em": "2026-12-16T20:05:54",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     "28b77a5d1fe5fa6b": {
@@ -5312,7 +5310,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-16T04:53:40",
+      "coletado_em": "2026-12-16T20:05:37",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "adaabc48ea021ed2": {
@@ -5326,7 +5324,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:40",
+      "coletado_em": "2026-12-16T20:05:37",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "87c2023c23028856": {
@@ -5342,7 +5340,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-16T04:53:40",
+      "coletado_em": "2026-12-16T20:05:37",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "9b63525329651863": {
@@ -5358,7 +5356,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-16T04:53:40",
+      "coletado_em": "2026-12-16T20:05:37",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "e7b1ef555ddff485": {
@@ -5405,7 +5403,7 @@
       "data_publicacao": "04/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:43",
+      "coletado_em": "2026-12-16T20:05:41",
       "primeira_vez_em": "2026-12-04T19:30:37"
     },
     "47492154865eaa72": {
@@ -5684,7 +5682,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-16T04:53:35",
+      "coletado_em": "2026-12-16T20:05:33",
       "primeira_vez_em": "2026-12-05T18:59:50"
     },
     "71654377b08ad95c": {
@@ -6133,7 +6131,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:50",
+      "coletado_em": "2026-12-16T20:05:48",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "64007d4dcc991ffe": {
@@ -6151,7 +6149,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:50",
+      "coletado_em": "2026-12-16T20:05:48",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "952c68f33cda2c6b": {
@@ -6554,7 +6552,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-16T04:53:40",
+      "coletado_em": "2026-12-16T20:05:37",
       "primeira_vez_em": "2026-12-10T01:11:43"
     },
     "dab0c0e3015ea1ed": {
@@ -6756,7 +6754,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:50",
+      "coletado_em": "2026-12-16T20:05:48",
       "primeira_vez_em": "2026-12-10T01:11:57"
     },
     "0fca59e0ac8de12d": {
@@ -6886,7 +6884,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-16T04:53:40",
+      "coletado_em": "2026-12-16T20:05:37",
       "primeira_vez_em": "2026-12-11T03:59:21"
     },
     "73fa0443ced691ee": {
@@ -7176,7 +7174,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:55:48",
+      "coletado_em": "2026-12-16T20:07:34",
       "primeira_vez_em": "2026-12-11T04:01:28"
     },
     "05f49f34ca2a4766": {
@@ -7232,7 +7230,7 @@
       "data_publicacao": "2026-12-10T19:10:40Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:36",
+      "coletado_em": "2026-12-16T20:05:34",
       "primeira_vez_em": "2026-12-12T03:51:23"
     },
     "ee4aeaadac7a2992": {
@@ -7263,7 +7261,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:43",
+      "coletado_em": "2026-12-16T20:05:41",
       "primeira_vez_em": "2026-12-12T03:51:29"
     },
     "3d39309dfda783be": {
@@ -7277,7 +7275,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:43",
+      "coletado_em": "2026-12-16T20:05:41",
       "primeira_vez_em": "2026-12-12T03:51:29"
     },
     "e7ddf5a908632b44": {
@@ -7569,7 +7567,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-16T04:53:40",
+      "coletado_em": "2026-12-16T20:05:37",
       "primeira_vez_em": "2026-12-15T08:06:55"
     },
     "81810d5352311fb4": {
@@ -7586,7 +7584,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:41",
+      "coletado_em": "2026-12-16T20:05:39",
       "primeira_vez_em": "2026-12-15T08:06:56"
     },
     "ec1e4387a24d3da2": {
@@ -7604,7 +7602,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:41",
+      "coletado_em": "2026-12-16T20:05:39",
       "primeira_vez_em": "2026-12-15T08:06:56"
     },
     "ddce61e20762fe35": {
@@ -7618,7 +7616,7 @@
       "data_publicacao": "26/10/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:41",
+      "coletado_em": "2026-12-16T20:05:39",
       "primeira_vez_em": "2026-12-15T08:06:56"
     },
     "b30ce79df36374ee": {
@@ -7635,7 +7633,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:41",
+      "coletado_em": "2026-12-16T20:05:39",
       "primeira_vez_em": "2026-12-15T08:06:56"
     },
     "0a5c0523aa160175": {
@@ -7649,7 +7647,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:41",
+      "coletado_em": "2026-12-16T20:05:39",
       "primeira_vez_em": "2026-12-15T08:06:56"
     },
     "6576339395838376": {
@@ -7666,7 +7664,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:41",
+      "coletado_em": "2026-12-16T20:05:39",
       "primeira_vez_em": "2026-12-15T08:06:56"
     },
     "8971825f8cddd61b": {
@@ -7684,7 +7682,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:41",
+      "coletado_em": "2026-12-16T20:05:39",
       "primeira_vez_em": "2026-12-15T08:06:56"
     },
     "f506372a65761565": {
@@ -7698,7 +7696,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:41",
+      "coletado_em": "2026-12-16T20:05:39",
       "primeira_vez_em": "2026-12-15T08:06:56"
     },
     "2015d9caf03ad0d5": {
@@ -7716,7 +7714,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:41",
+      "coletado_em": "2026-12-16T20:05:39",
       "primeira_vez_em": "2026-12-15T08:06:56"
     },
     "373b995fda54694e": {
@@ -7734,7 +7732,7 @@
         "NFSe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-16T04:53:41",
+      "coletado_em": "2026-12-16T20:05:39",
       "primeira_vez_em": "2026-12-15T08:06:56"
     },
     "47b925bfcfa90755": {
@@ -8039,7 +8037,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:55:24",
+      "coletado_em": "2026-12-16T20:07:10",
       "primeira_vez_em": "2026-12-15T08:08:48"
     },
     "8396bc6614b5cfcd": {
@@ -8067,7 +8065,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:40",
+      "coletado_em": "2026-12-16T20:05:37",
       "primeira_vez_em": "2026-12-16T04:53:40"
     },
     "55653e9ca5148c98": {
@@ -8081,7 +8079,7 @@
       "data_publicacao": "15/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:53:43",
+      "coletado_em": "2026-12-16T20:05:41",
       "primeira_vez_em": "2026-12-16T04:53:43"
     },
     "e6c39e5e36aeff62": {
@@ -8100,7 +8098,7 @@
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-16T04:53:45",
+      "coletado_em": "2026-12-16T20:05:42",
       "primeira_vez_em": "2026-12-16T04:53:45"
     },
     "907527ed2c7a8bf7": {
@@ -8118,7 +8116,7 @@
         "Simples Nacional",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-16T04:53:45",
+      "coletado_em": "2026-12-16T20:05:42",
       "primeira_vez_em": "2026-12-16T04:53:45"
     },
     "4f36b2290fd01414": {
@@ -8323,7 +8321,7 @@
         "ICMS",
         "Multa/Penalidade"
       ],
-      "coletado_em": "2026-12-16T04:55:24",
+      "coletado_em": "2026-12-16T20:07:10",
       "primeira_vez_em": "2026-12-16T04:55:24"
     },
     "2c7189fd671e52d7": {
@@ -8337,8 +8335,220 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-16T04:55:48",
+      "coletado_em": "2026-12-16T20:07:34",
       "primeira_vez_em": "2026-12-16T04:55:48"
+    },
+    "f439f3c6dfebca40": {
+      "id": "f439f3c6dfebca40",
+      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "resumo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-16T20:05:37",
+      "primeira_vez_em": "2026-12-16T20:05:37"
+    },
+    "a5e532eabdea461d": {
+      "id": "a5e532eabdea461d",
+      "titulo": "Fazenda e MMA lançam relatório com recomendações para créditos de carbono em terras públicas federais",
+      "resumo": "Documento reúne recomendações para aumentar a segurança jurídica e garantir salvaguardas socioambientais",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-e-mma-lancam-relatorio-com-recomendacoes-para-creditos-de-carbono-em-terras-publicas-federais",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "16/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-16T20:05:42",
+      "primeira_vez_em": "2026-12-16T20:05:42"
+    },
+    "205f2024672983b8": {
+      "id": "205f2024672983b8",
+      "titulo": "Portal Tributação sobre o Consumo ficará indisponível até 31/12, mas acesso ao sistema de opção pelo regime regular permanece disponível",
+      "resumo": "Contribuintes poderão continuar acessando o sistema de Opção pelo Regime Regular do IBS e da CBS por meio do Portal do Simples Nacional e do Portal de Serviços da Receita Federal",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/portal-tributacao-sobre-o-consumo-ficara-indisponivel-ate-31-12-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "16/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "Simples Nacional"
+      ],
+      "coletado_em": "2026-12-16T20:05:42",
+      "primeira_vez_em": "2026-12-16T20:05:42"
+    },
+    "adc3e841b2911bef": {
+      "id": "adc3e841b2911bef",
+      "titulo": "Tesouro lança nova versão do Raio-X das Empresas dos Estados com dados inéditos sobre diversidade e inclusão",
+      "resumo": "Portal ganha visualizações mais dinâmicas e passa a divulgar informações sobre gênero, raça, pessoas com deficiência e participação em cargos de liderança nas empresas estatais estaduais e distritais",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-lanca-nova-versao-do-raio-x-das-empresas-dos-estados-com-dados-ineditos-sobre-diversidade-e-inclusao",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "16/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-16T20:05:42",
+      "primeira_vez_em": "2026-12-16T20:05:42"
+    },
+    "aa896041ef598188": {
+      "id": "aa896041ef598188",
+      "titulo": "Prêmio de Excelência em Governança Regulatória e Sancionatória prorroga prazo para envio de trabalhos até 22 de janeiro de 2027",
+      "resumo": "Os três primeiros colocados receberão prêmios em dinheiro e certificado institucional e divulgação nos sites do CRSFN, CRSNSP e IASP",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/premio-de-excelencia-em-governanca-regulatoria-e-sancionatoria-prorroga-prazo-para-envio-de-trabalhos-ate-22-de-janeiro-de-2027",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "16/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-16T20:05:42",
+      "primeira_vez_em": "2026-12-16T20:05:42"
+    },
+    "bfb3100dacd09adb": {
+      "id": "bfb3100dacd09adb",
+      "titulo": "Ivete cita exemplo de Santa Catarina para pedir mais poder aos municípios",
+      "resumo": "A senadora Ivete da Silveira (MDB-SC) pediu nesta quarta-feira (16), em pronunciamento no Plenário, a descentralização da administração pública como forma de ampliar a participação dos municípios nas decisões governamentais e estimular o desenvolvimento regional. Segundo ela, a concentração de recursos e de poder dificulta a execução de políticas públicas adequadas às necessidades de cada localidade. — Não se trata simplesmente de distribuir estruturas administrativas pelo território, mas de compartilhar o poder de decisão, as responsabilidades e os recursos necessários à realização das políticas públicas — disse. Ivete citou a experiência de Santa Catarina nos governos de seu marido, o ex-senador Luiz Henrique da Silveira (1940–2015), quando foram criados secretarias e conselhos de desenvolvimento regional. Segundo a senadora, o modelo ampliou a participação das comunidades na definição de prioridades e na destinação dos recursos públicos, além de contribuir para reduzir as desigualdades entre os municípios. — Quando obras e serviços são contratados nas próprias regiões, criam-se oportunidades para as empresas locais, estimula-se a geração de empregos e ampliam-se as possibilidades de desenvolvimento no interior — declarou.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/ivete-cita-exemplo-de-santa-catarina-para-pedir-mais-poder-aos-municipios",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-16T19:31:36Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-16T20:05:46",
+      "primeira_vez_em": "2026-12-16T20:05:46"
+    },
+    "3aa2acd53c066e77": {
+      "id": "3aa2acd53c066e77",
+      "titulo": "CE: projeto facilita reconhecimento de diplomas estrangeiros de pós-graduação",
+      "resumo": "A Comissão de Educação do Senado (CE) aprovou nesta quarta-feira (16) um projeto de lei que simplifica o processo de reconhecimento, no Brasil, de diplomas de mestrado e doutorado obtidos em instituições de excelência no exterior. O projeto (PL 6.156/2026) é de autoria da senadora Leany Lemos (PSB-DF). O relator da matéria, senador Confúcio Moura (MDB-RO), apresentou parecer favorável à iniciativa, com emendas de redação. Como foi aprovada pela CE em decisão terminativa, a proposta poderá seguir diretamente para a análise da Câmara dos Deputados — a não ser que seja apresentado recurso para que haja, antes, votação no Plenário do Senado. O projeto O texto altera a Lei de Diretrizes e Bases da Educação Nacional (LDB) para beneficiar quem fez mestrado ou doutorado no exterior em instituições ou programas de pós-graduação classificados entre os 200 melhores em pelo menos dois rankings acadêmicos internacionais. Nesses casos, o reconhecimento ficará restrito à verificação da autenticidade e da regularidade dos documentos e da correspondência do título ao nível de mestrado ou doutorado. De acordo com o projeto, não poderão ser exigidas avaliações ou complementações de estudos que não tenham sido obrigatórias na instituição de origem. A proposta também determina que o Poder Executivo federal deverá publicar e atualizar periodicamente a lista dos beneficiados. Retorno de pesquisadores Segundo Leany Lemos, o excesso de procedimentos burocráticos durante o processo de reconhecimento desses diplomas desestimula o retorno de pesquisadores brasileiros ao país e dificulta a atração de profissionais estrangeiros. — Os nossos pesquisadores são convidados para ficar fora do Brasil e muitas vezes ficam. Essa é uma contribuição para os nossos meninos voltarem e contribuírem para o país — declarou ela. O projeto estabelece que o procedimento simplificado valerá apenas para os pedidos apresentados após a publicação da primeira lista do Executivo com os programas ou instituições de ensino superior estrangeiros considerados de excelência.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/ce-projeto-facilita-reconhecimento-de-diplomas-estrangeiros-de-pos-graduacao",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-16T19:28:42Z",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-16T20:05:46",
+      "primeira_vez_em": "2026-12-16T20:05:46"
+    },
+    "0ba7eb6afca4f42d": {
+      "id": "0ba7eb6afca4f42d",
+      "titulo": "Especialistas apontam dependência externa na produção de vacinas no Brasil",
+      "resumo": "O Brasil precisa ampliar sua capacidade de desenvolver e produzir vacinas para reduzir a dependência de outros países e garantir o abastecimento do Sistema Único de Saúde (SUS), especialmente em emergências sanitárias. A necessidade de investimentos contínuos em pesquisa, infraestrutura e produção nacional foi destacada por especialistas em audiência pública nesta quarta-feira (16) na Subcomissão Permanente de Acompanhamento do Desenvolvimento Científico e Tecnológico de Vacinas de Interesse Nacional (CCTVACIN). Presidente da subcomissão e autor do pedido de audiência, o senador Astronauta Marcos Pontes (PL-SP) ressaltou a necessidade de preparar o país para futuras pandemias. — Você tem que pensar no próximo acidente, como a gente vai evitar aquilo ou mitigar os riscos. E a gente precisa tomar providências agora — disse. Pontes destacou o papel do Orion, complexo de laboratórios em construção em Campinas (SP), que abrigará o primeiro laboratório de biossegurança máxima do mundo conectado a uma fonte de luz síncrotron, gerada por um acelerador de partículas. Segundo o senador, a estrutura poderá acelerar o desenvolvimento de vacinas e medicamentos, além de gerar conhecimento e empregos. O diretor do Departamento do Programa Nacional de Imunizações (PNI) do Ministério da Saúde, Eder Gatti Fernandes, informou que o SUS responde por cerca de 90% do consumo de vacinas no país e compra entre 70% e 75% das doses de laboratórios públicos. Boa parte desses imunizantes, porém, depende de insumos produzidos no exterior. Segundo Gatti Fernandes, só três vacinas têm produção integral no Brasil: as de febre amarela, tríplice viral e influenza. O orçamento do PNI, que variava entre R$ 4 bilhões e R$ 5 bilhões por ano, passou de R$ 9 bilhões em 2026, principalmente por causa da recomposição dos estoques e da incorporação de novos produtos. — É importante destacar que hoje o Brasil tem um dos calendários públicos de vacinação mais robustos do mundo — declarou. O representante da Academia Brasileira de Ciências (ABC), Jorge Elias Kalil Filho, lembrou que, desde 1974, a vacinação evitou mais de 140 milhões de mortes no mundo. — Nós tínhamos uma previsão de melhoria na vacinação mundial, mas a covid-19 reverteu completamente esse cenário — afirmou. Gargalos O diretor do Centro de Tecnologia de Vacinas (CTVacinas) da Universidade Federal de Minas Gerais (UFMG), Ricardo Tostes Gazzinelli, apontou obstáculos ao desenvolvimento de vacinas no país, como infraestrutura insuficiente, escassez de pessoal qualificado, dificuldades na produção de lotes clínicos para testes em humanos e falta de cooperação entre empresas farmacêuticas e universidades. — Precisamos de um programa permanente de financiamento, de formação de pessoal e de maior agilidade regulatória para tornar os processos mais dinâmicos — defendeu. O coordenador de Pesquisa Clínica em Medicamentos e Produtos Biológicos da Agência Nacional de Vigilância Sanitária (Anvisa), Claudiosvam Martins Alves de Sousa, informou que a agência criou um comitê para acompanhar e apoiar o desenvolvimento de tecnologias inovadoras, incluindo vacinas. — O objetivo é fazer com que os processos cheguem mais completos e evitem atrasos ou a reprovação das vacinas — explicou. Integração Para o coordenador-geral de Ciências da Saúde, Biotecnológicas e Agrárias do Ministério da Ciência, Tecnologia e Inovação (MCTI), Thiago de Mello Moraes, a integração de políticas públicas e a garantia de recursos contínuos são fundamentais para a produção nacional de vacinas. — Nosso grande desafio é conectar todos esses atores essenciais, como a política industrial, a política de acesso do SUS e a política de financiamento do desenvolvimento — afirmou. O assessor para Assuntos Governamentais e Internacionais do Instituto de Tecnologia em Imunobiológicos (Bio-Manguinhos/Fiocruz), João Miguel Estephanio, destacou a participação da Fiocruz em parcerias internacionais para ampliar a produção de vacinas na América Latina, na África e na Ásia. Ele lembrou uma frase do diretor-geral da Organização Mundial da Saúde (OMS), Tedros Adhanom Ghebreyesus: \"Quem produz decide, e quem não produz espera\". — A concentração da produção em poucos países levou a uma profunda desigualdade no acesso às vacinas durante a pandemia — disse Estephanio. A diretora médica do Instituto Butantan, Fernanda Castro Boulos, também participou do debate.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/especialistas-apontam-dependencia-externa-na-producao-de-vacinas-no-brasil",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-16T19:11:15Z",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-16T20:05:46",
+      "primeira_vez_em": "2026-12-16T20:05:46"
+    },
+    "b846d57f06b5e450": {
+      "id": "b846d57f06b5e450",
+      "titulo": "CE aprova Käsekuchen, bolo de queijo de Panambi (RS), como manifestação cultural",
+      "resumo": "Herança da imigração alemã no Sul do país, o Käsekuchen, um tradicional bolo de queijo produzido em Panambi (RS), pode ser reconhecido como manifestação da cultura nacional. O projeto foi aprovado nesta quarta-feira (16), em votação final, pela Comissão de Educação (CE). Do deputado Bohn Gass (PT-RS), o PL 1.206/2022 segue para sanção, salvo se houver recurso para votação no Plenário do Senado. O parecer favorável, da senadora Damares Alves (Republicanos-DF), foi apresentado pelo senador Confúcio Moura (MDB-RO). Segundo o texto, a receita passou por adaptações ao longo das gerações, incorporou práticas culinárias locais e se tornou símbolo da identidade do município. “O reconhecimento oficial do Käsekuchen valoriza o saber tradicional de uma comunidade que personifica a herança germânica e a resiliência dos grupos formadores da nossa sociedade”, destaca a senadora no relatório. Turismo gastronômico Fonte de renda para padarias e confeitarias da região, a produção artesanal do bolo obteve, em junho deste ano, o registro de indicação geográfica do Instituto Nacional da Propriedade Industrial (INPI), com o apoio do Instituto Federal Farroupilha. Desde 2018, o município também promove o Festival do Käsekuchen, com oficinas de preparo do bolo e roteiros gastronômicos que ajudam a preservar a tradição culinária e a incentivar o turismo local.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/ce-aprova-kasekuchen-bolo-de-queijo-de-panambi-rs-como-manifestacao-cultural",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-16T19:01:30Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-16T20:05:46",
+      "primeira_vez_em": "2026-12-16T20:05:46"
+    },
+    "24f84ba135100b11": {
+      "id": "24f84ba135100b11",
+      "titulo": "Limoeiro do Norte (CE) poderá ser a Capital Nacional do Repente",
+      "resumo": "O município de Limoeiro do Norte, no Ceará, poderá receber o título de Capital Nacional do Repente. É o que prevê projeto de lei aprovado nesta quarta-feira (16), em decisão final, pela Comissão de Educação (CE). De autoria do senador Eduardo Girão (Novo-CE), o PL 5.391/2025 recebeu parecer favorável do senador Laércio Oliveira (PP-SE). O relatório foi apresentado na reunião pelo senador Confúcio Moura (MDB-RO). O texto segue para a Câmara dos Deputados, salvo recurso para votação no Plenário do Senado. Na justificativa do projeto, Girão explica que o repente é uma expressão poética e musical típica do Nordeste, na qual dois cantadores, acompanhados de viola ou outros instrumentos, improvisam versos com regras rigorosas de métrica e rima. O relatório destaca que Limoeiro do Norte é um dos principais centros de preservação e difusão dessa tradição. Desde 2008, o município sedia o Festival Internacional de Trovadores e Repentistas, que reúne em praça pública cantadores de diversos estados nordestinos e trovadores estrangeiros.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/limoeiro-do-norte-ce-podera-ser-a-capital-nacional-do-repente",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-16T18:49:44Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-16T20:05:46",
+      "primeira_vez_em": "2026-12-16T20:05:46"
+    },
+    "edec588355d4541f": {
+      "id": "edec588355d4541f",
+      "titulo": "CDH aprova sala acolhedora para escutar vítima de tentativa de feminicídio",
+      "resumo": "Vítimas de tentativa de feminicídio, familiares das vítimas e testemunhas do crime poderão ter direito a salas privadas e acolhedoras ao serem ouvidas pelas polícias civil ou federal. A medida está prevista em projeto aprovado pela Comissão de Direitos Humanos (CDH), nesta quarta-feira (16). O texto segue agora para a análise da Comissão de Segurança Pública (CSP). O PL 984/2025, da senadora Jussara Lima (PSD-PI), prevê a instalação de ambiente com estrutura que reduza o estresse e o desconforto emocional das pessoas atendidas, com policiais capacitados em escuta humanizada. A proposta busca dar efetividade a diversas normas de proteção a mulheres vítimas de violência, segundo o relatório do senador Astronauta Marcos Pontes (PL-SP). O relator considerou insuficiente as 476 unidades especializadas em atendimento a esse público nas polícias civis de todo o país, em 2022. Em 2025, o número caiu para 472. Responsável por ler o relatório, o senador Eduardo Girão (Novo-CE) apontou que o ambiente poderá favorecer a denúncia das vítimas sobreviventes. — Vítimas têm medo de denunciar o criminoso e atrair a fúria dele e, com isso, novas agressões. Ou sentem vergonha da violência sofrida e temem a exposição de sua intimidade perante a autoridade policial. Emendas Pontes retirou do texto original a exigência de que as salas estivessem exclusivamente ligadas aos núcleos investigativos de feminicídio, previstos na Lei Maria da Penha. Assim, estruturas já existentes poderão atender à futura norma, como as chamadas salas lilás instaladas em alguns estados como o Piauí. O relator também excluiu a exigência de gravação dos depoimentos por vídeo e áudio.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/cdh-aprova-sala-acolhedora-para-escutar-vitima-de-tentativa-de-feminicidio",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-16T18:48:11Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-16T20:05:46",
+      "primeira_vez_em": "2026-12-16T20:05:46"
+    },
+    "a3f551bf73b045a1": {
+      "id": "a3f551bf73b045a1",
+      "titulo": "Sem categoria Natal das Crianças chega à 13ª edição com 208 crianças apadrinhadas 16/12/2026 – 16h57",
+      "resumo": "Sem categoria Natal das Crianças chega à 13ª edição com 208 crianças apadrinhadas 16/12/2026 – 16h57",
+      "link": "https://www.ce.gov.br/sefaz/categoria/sem-categoria/",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "16/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-16T20:06:50",
+      "primeira_vez_em": "2026-12-16T20:06:50"
+    },
+    "431d17790361a0be": {
+      "id": "431d17790361a0be",
+      "titulo": "Sefaz alerta emissores de NF-e e NFC-e para o preenchimento dos campos de IBS e CBS",
+      "resumo": "Sefaz alerta emissores de NF-e e NFC-e para o preenchimento dos campos de IBS e CBS",
+      "link": "https://sefaz.es.gov.br/sefaz-alerta-emissores-de-nf-e-e-nfc-e-para-o-preenchimento-dos-campos-de-ibs-e-cbs",
+      "fonte": "SEFAZ ES",
+      "esfera": "estadual",
+      "uf": "ES",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "NFe"
+      ],
+      "coletado_em": "2026-12-16T20:07:10",
+      "primeira_vez_em": "2026-12-16T20:07:10"
+    },
+    "9689fabea43cda90": {
+      "id": "9689fabea43cda90",
+      "titulo": "ATENÇÃO: Credenciamento de Provedores PAA",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Pes/Avisos/3024",
+      "fonte": "PES - Plataforma de Emissão Simplificada (ENCAT/SVRS)",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "16/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-16T20:09:59",
+      "primeira_vez_em": "2026-12-16T20:09:59"
     }
   }
 }
