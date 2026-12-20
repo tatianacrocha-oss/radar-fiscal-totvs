@@ -1,5 +1,5 @@
 const RADAR_DADOS = {
-  "geradoEm": "2026-12-19T15:44:09",
+  "geradoEm": "2026-12-20T15:59:13",
   "noticias": [
     {
       "id": "609f3786f63814cd",
@@ -14,7 +14,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-19T15:44:08",
+      "coletado_em": "2026-12-20T15:59:12",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     {
@@ -30,7 +30,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-19T15:44:03",
+      "coletado_em": "2026-12-20T15:59:08",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -44,7 +44,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:44:03",
+      "coletado_em": "2026-12-20T15:59:08",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -60,7 +60,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-19T15:44:03",
+      "coletado_em": "2026-12-20T15:59:08",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -76,7 +76,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-19T15:44:03",
+      "coletado_em": "2026-12-20T15:59:08",
       "primeira_vez_em": "2026-12-16T20:09:59"
     },
     {
@@ -90,7 +90,7 @@ const RADAR_DADOS = {
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:44:02",
+      "coletado_em": "2026-12-20T15:59:06",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -106,7 +106,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-19T15:44:02",
+      "coletado_em": "2026-12-20T15:59:06",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -122,7 +122,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-19T15:44:00",
+      "coletado_em": "2026-12-20T15:59:05",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     {
@@ -136,7 +136,7 @@ const RADAR_DADOS = {
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:43:57",
+      "coletado_em": "2026-12-20T15:59:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -150,7 +150,7 @@ const RADAR_DADOS = {
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:43:57",
+      "coletado_em": "2026-12-20T15:59:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -164,7 +164,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:43:57",
+      "coletado_em": "2026-12-20T15:59:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -180,7 +180,7 @@ const RADAR_DADOS = {
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-19T15:43:57",
+      "coletado_em": "2026-12-20T15:59:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -194,7 +194,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:43:57",
+      "coletado_em": "2026-12-20T15:59:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -208,7 +208,7 @@ const RADAR_DADOS = {
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:43:57",
+      "coletado_em": "2026-12-20T15:59:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -224,7 +224,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-19T15:43:55",
+      "coletado_em": "2026-12-20T15:59:01",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     {
@@ -240,7 +240,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-19T15:43:53",
+      "coletado_em": "2026-12-20T15:58:59",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     {
@@ -256,7 +256,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-19T15:43:51",
+      "coletado_em": "2026-12-20T15:58:58",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     {
@@ -270,7 +270,7 @@ const RADAR_DADOS = {
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:43:49",
+      "coletado_em": "2026-12-20T15:58:56",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     {
@@ -284,7 +284,7 @@ const RADAR_DADOS = {
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:43:48",
+      "coletado_em": "2026-12-20T15:58:55",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -300,7 +300,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-19T15:43:48",
+      "coletado_em": "2026-12-20T15:58:55",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -316,7 +316,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-19T15:43:48",
+      "coletado_em": "2026-12-20T15:58:55",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -332,7 +332,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-19T15:43:46",
+      "coletado_em": "2026-12-20T15:58:53",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -348,7 +348,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-19T15:43:46",
+      "coletado_em": "2026-12-20T15:58:53",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -364,7 +364,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-19T15:43:46",
+      "coletado_em": "2026-12-20T15:58:53",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     {
@@ -380,7 +380,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:43:44",
+      "coletado_em": "2026-12-20T15:58:52",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -396,7 +396,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-19T15:43:44",
+      "coletado_em": "2026-12-20T15:58:52",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -410,7 +410,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:41:29",
+      "coletado_em": "2026-12-20T15:56:42",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     {
@@ -424,7 +424,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:41:29",
+      "coletado_em": "2026-12-20T15:56:42",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     {
@@ -440,7 +440,7 @@ const RADAR_DADOS = {
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-19T15:41:03",
+      "coletado_em": "2026-12-20T15:56:18",
       "primeira_vez_em": "2026-12-17T17:01:32"
     },
     {
@@ -454,7 +454,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:41:03",
+      "coletado_em": "2026-12-20T15:56:18",
       "primeira_vez_em": "2026-12-17T17:01:32"
     },
     {
@@ -468,8 +468,50 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:41:03",
+      "coletado_em": "2026-12-20T15:56:18",
       "primeira_vez_em": "2026-12-18T16:34:47"
+    },
+    {
+      "id": "6cff987543c8c065",
+      "titulo": "DAE para pagamento de IPVA - boleto/pix",
+      "resumo": "DAE para pagamento de IPVA - boleto/pix",
+      "link": "https://servicos.ce.gov.br/catalogo-de-servicos/2426",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-20T15:55:59",
+      "primeira_vez_em": "2026-09-17T15:43:33"
+    },
+    {
+      "id": "4d16eb417e6f99c9",
+      "titulo": "Notícias IPVA 2027 terá redução média de 4,4% no Ceará; descontos podem chegar a 10% 18/12/2026 – 15h12",
+      "resumo": "Notícias IPVA 2027 terá redução média de 4,4% no Ceará; descontos podem chegar a 10% 18/12/2026 – 15h12",
+      "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "18/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-20T15:55:59",
+      "primeira_vez_em": "2026-10-09T11:06:21"
+    },
+    {
+      "id": "1f588e686ac5fd39",
+      "titulo": "Ver mais matérias especiais arrow_forward",
+      "resumo": "Ver mais matérias especiais arrow_forward",
+      "link": "https://www.ce.gov.br/sefaz/todas-noticias/?categoria=materias-especiais",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-20T15:55:59",
+      "primeira_vez_em": "2026-10-09T11:06:21"
     },
     {
       "id": "ad5b117b0c6ad2a7",
@@ -484,21 +526,7 @@ const RADAR_DADOS = {
       "tags": [
         "CBS"
       ],
-      "coletado_em": "2026-12-19T15:39:36",
-      "primeira_vez_em": "2026-12-18T16:33:32"
-    },
-    {
-      "id": "679b392f3fccd52c",
-      "titulo": "Certidões vencidas podem impedir empresas de fechar negócios em 2027",
-      "resumo": "Empresa pode perder contratos em 2027 por causa de certidão vencida? Veja o que conferir",
-      "link": "https://jornalcontabil.com.br/noticia/certidoes-vencidas-podem-impedir-empresas-de-fechar-negocios-em-2027/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Fri, 18 Dec 2026 15:08:00 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-19T15:39:36",
+      "coletado_em": "2026-12-20T15:54:38",
       "primeira_vez_em": "2026-12-18T16:33:32"
     },
     {
@@ -514,7 +542,7 @@ const RADAR_DADOS = {
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-19T15:39:36",
+      "coletado_em": "2026-12-20T15:54:38",
       "primeira_vez_em": "2026-12-19T15:39:36"
     },
     {
@@ -528,7 +556,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 18 Dec 2026 19:00:16 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:36",
+      "coletado_em": "2026-12-20T15:54:38",
       "primeira_vez_em": "2026-12-19T15:39:36"
     },
     {
@@ -542,7 +570,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 18 Dec 2026 18:02:24 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:36",
+      "coletado_em": "2026-12-20T15:54:38",
       "primeira_vez_em": "2026-12-19T15:39:36"
     },
     {
@@ -556,8 +584,24 @@ const RADAR_DADOS = {
       "data_publicacao": "Fri, 18 Dec 2026 17:35:13 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:36",
+      "coletado_em": "2026-12-20T15:54:38",
       "primeira_vez_em": "2026-12-19T15:39:36"
+    },
+    {
+      "id": "944a6b451f3913a4",
+      "titulo": "Adiamento da reforma tributária: governo propõe ao STF cobrança a partir de março de 2027",
+      "resumo": "O governo vai propor ao STF prorrogar os testes da reforma por dois meses. Enquanto isso, porém, o calendário de 1º de janeiro continua valendo.",
+      "link": "https://jornalcontabil.com.br/noticia/adiamento-da-reforma-tributaria-marco-2027/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Sun, 20 Dec 2026 13:22:13 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária"
+      ],
+      "coletado_em": "2026-12-20T15:54:38",
+      "primeira_vez_em": "2026-12-20T15:54:38"
     },
     {
       "id": "f3fce5f00b2dda14",
@@ -572,7 +616,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:30",
+      "coletado_em": "2026-12-20T15:54:32",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     {
@@ -588,7 +632,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:28",
+      "coletado_em": "2026-12-20T15:54:30",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     {
@@ -605,7 +649,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-19T15:39:28",
+      "coletado_em": "2026-12-20T15:54:30",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     {
@@ -621,7 +665,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:25",
+      "coletado_em": "2026-12-20T15:54:28",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     {
@@ -637,7 +681,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:25",
+      "coletado_em": "2026-12-20T15:54:28",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     {
@@ -653,7 +697,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:25",
+      "coletado_em": "2026-12-20T15:54:28",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     {
@@ -669,7 +713,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:25",
+      "coletado_em": "2026-12-20T15:54:28",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     {
@@ -685,7 +729,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:23",
+      "coletado_em": "2026-12-20T15:54:25",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -701,7 +745,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:23",
+      "coletado_em": "2026-12-20T15:54:25",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -717,7 +761,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:23",
+      "coletado_em": "2026-12-20T15:54:25",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -733,7 +777,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:23",
+      "coletado_em": "2026-12-20T15:54:25",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     {
@@ -749,7 +793,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:23",
+      "coletado_em": "2026-12-20T15:54:25",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     {
@@ -765,7 +809,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:23",
+      "coletado_em": "2026-12-20T15:54:25",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     {
@@ -782,7 +826,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:21",
+      "coletado_em": "2026-12-20T15:54:22",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     {
@@ -798,7 +842,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:21",
+      "coletado_em": "2026-12-20T15:54:22",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     {
@@ -815,7 +859,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:21",
+      "coletado_em": "2026-12-20T15:54:22",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     {
@@ -831,7 +875,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:21",
+      "coletado_em": "2026-12-20T15:54:22",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     {
@@ -848,7 +892,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:21",
+      "coletado_em": "2026-12-20T15:54:22",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     {
@@ -866,7 +910,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-19T15:39:21",
+      "coletado_em": "2026-12-20T15:54:22",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     {
@@ -882,7 +926,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:21",
+      "coletado_em": "2026-12-20T15:54:22",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     {
@@ -900,7 +944,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:21",
+      "coletado_em": "2026-12-20T15:54:22",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     {
@@ -918,7 +962,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:21",
+      "coletado_em": "2026-12-20T15:54:22",
       "primeira_vez_em": "2026-12-10T01:11:57"
     },
     {
@@ -936,7 +980,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-19T15:39:21",
+      "coletado_em": "2026-12-20T15:54:22",
       "primeira_vez_em": "2026-12-19T15:39:21"
     },
     {
@@ -952,7 +996,7 @@ const RADAR_DADOS = {
       "tags": [
         "Multa/Penalidade"
       ],
-      "coletado_em": "2026-12-19T15:39:18",
+      "coletado_em": "2026-12-20T15:54:20",
       "primeira_vez_em": "2026-12-18T16:33:12"
     },
     {
@@ -966,7 +1010,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-18T21:39:45Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:18",
+      "coletado_em": "2026-12-20T15:54:20",
       "primeira_vez_em": "2026-12-19T15:39:18"
     },
     {
@@ -982,7 +1026,7 @@ const RADAR_DADOS = {
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-19T15:39:18",
+      "coletado_em": "2026-12-20T15:54:20",
       "primeira_vez_em": "2026-12-19T15:39:18"
     },
     {
@@ -999,7 +1043,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-19T15:39:18",
+      "coletado_em": "2026-12-20T15:54:20",
       "primeira_vez_em": "2026-12-19T15:39:18"
     },
     {
@@ -1015,7 +1059,7 @@ const RADAR_DADOS = {
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-19T15:39:18",
+      "coletado_em": "2026-12-20T15:54:20",
       "primeira_vez_em": "2026-12-19T15:39:18"
     },
     {
@@ -1029,7 +1073,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-18T18:54:05Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:18",
+      "coletado_em": "2026-12-20T15:54:20",
       "primeira_vez_em": "2026-12-19T15:39:18"
     },
     {
@@ -1043,7 +1087,7 @@ const RADAR_DADOS = {
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:13",
+      "coletado_em": "2026-12-20T15:54:15",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     {
@@ -1060,7 +1104,7 @@ const RADAR_DADOS = {
         "Reforma Tributária",
         "CBS"
       ],
-      "coletado_em": "2026-12-19T15:39:13",
+      "coletado_em": "2026-12-20T15:54:15",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     {
@@ -1074,7 +1118,7 @@ const RADAR_DADOS = {
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:13",
+      "coletado_em": "2026-12-20T15:54:15",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     {
@@ -1088,7 +1132,7 @@ const RADAR_DADOS = {
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:13",
+      "coletado_em": "2026-12-20T15:54:15",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     {
@@ -1102,7 +1146,7 @@ const RADAR_DADOS = {
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:13",
+      "coletado_em": "2026-12-20T15:54:15",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     {
@@ -1116,7 +1160,7 @@ const RADAR_DADOS = {
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:13",
+      "coletado_em": "2026-12-20T15:54:15",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     {
@@ -1132,7 +1176,7 @@ const RADAR_DADOS = {
       "tags": [
         "CBS"
       ],
-      "coletado_em": "2026-12-19T15:39:13",
+      "coletado_em": "2026-12-20T15:54:15",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     {
@@ -1146,7 +1190,7 @@ const RADAR_DADOS = {
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:13",
+      "coletado_em": "2026-12-20T15:54:15",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     {
@@ -1160,7 +1204,7 @@ const RADAR_DADOS = {
       "data_publicacao": "04/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:11",
+      "coletado_em": "2026-12-20T15:54:14",
       "primeira_vez_em": "2026-12-04T19:30:37"
     },
     {
@@ -1174,7 +1218,7 @@ const RADAR_DADOS = {
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:11",
+      "coletado_em": "2026-12-20T15:54:14",
       "primeira_vez_em": "2026-12-12T03:51:29"
     },
     {
@@ -1188,7 +1232,7 @@ const RADAR_DADOS = {
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:11",
+      "coletado_em": "2026-12-20T15:54:14",
       "primeira_vez_em": "2026-12-12T03:51:29"
     },
     {
@@ -1202,7 +1246,7 @@ const RADAR_DADOS = {
       "data_publicacao": "15/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:11",
+      "coletado_em": "2026-12-20T15:54:14",
       "primeira_vez_em": "2026-12-16T04:53:43"
     },
     {
@@ -1216,7 +1260,7 @@ const RADAR_DADOS = {
       "data_publicacao": "16/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:11",
+      "coletado_em": "2026-12-20T15:54:14",
       "primeira_vez_em": "2026-12-17T16:59:51"
     },
     {
@@ -1230,7 +1274,7 @@ const RADAR_DADOS = {
       "data_publicacao": "17/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:11",
+      "coletado_em": "2026-12-20T15:54:14",
       "primeira_vez_em": "2026-12-18T16:33:07"
     },
     {
@@ -1248,7 +1292,7 @@ const RADAR_DADOS = {
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-19T15:39:07",
+      "coletado_em": "2026-12-20T15:54:10",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     {
@@ -1262,7 +1306,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:07",
+      "coletado_em": "2026-12-20T15:54:10",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     {
@@ -1278,23 +1322,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-19T15:39:07",
-      "primeira_vez_em": "2026-12-04T19:30:33"
-    },
-    {
-      "id": "9b63525329651863",
-      "titulo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
-      "resumo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
-      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-19T15:39:07",
+      "coletado_em": "2026-12-20T15:54:10",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     {
@@ -1312,7 +1340,7 @@ const RADAR_DADOS = {
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-19T15:39:07",
+      "coletado_em": "2026-12-20T15:54:10",
       "primeira_vez_em": "2026-12-10T01:11:43"
     },
     {
@@ -1328,7 +1356,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-19T15:39:07",
+      "coletado_em": "2026-12-20T15:54:10",
       "primeira_vez_em": "2026-12-11T03:59:21"
     },
     {
@@ -1344,7 +1372,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-19T15:39:07",
+      "coletado_em": "2026-12-20T15:54:10",
       "primeira_vez_em": "2026-12-15T08:06:55"
     },
     {
@@ -1358,7 +1386,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:07",
+      "coletado_em": "2026-12-20T15:54:10",
       "primeira_vez_em": "2026-12-16T04:53:40"
     },
     {
@@ -1376,8 +1404,25 @@ const RADAR_DADOS = {
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-19T15:39:07",
+      "coletado_em": "2026-12-20T15:54:10",
       "primeira_vez_em": "2026-12-16T20:05:37"
+    },
+    {
+      "id": "3b95aa4ab1ecaac7",
+      "titulo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+      "resumo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+      "link": "https://www.cgibs.gov.br/mni",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS"
+      ],
+      "coletado_em": "2026-12-20T15:54:10",
+      "primeira_vez_em": "2026-12-20T15:54:10"
     },
     {
       "id": "08398f1e2c89c97b",
@@ -1390,7 +1435,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:02",
+      "coletado_em": "2026-12-20T15:54:07",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     {
@@ -1404,7 +1449,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:02",
+      "coletado_em": "2026-12-20T15:54:07",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     {
@@ -1418,7 +1463,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-10T19:10:40Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:02",
+      "coletado_em": "2026-12-20T15:54:07",
       "primeira_vez_em": "2026-12-12T03:51:23"
     },
     {
@@ -1432,7 +1477,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:01",
+      "coletado_em": "2026-12-20T15:54:06",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1448,7 +1493,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-19T15:39:01",
+      "coletado_em": "2026-12-20T15:54:06",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1466,7 +1511,7 @@ const RADAR_DADOS = {
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-19T15:39:01",
+      "coletado_em": "2026-12-20T15:54:06",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1480,7 +1525,7 @@ const RADAR_DADOS = {
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-19T15:39:01",
+      "coletado_em": "2026-12-20T15:54:06",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1497,7 +1542,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-19T15:39:01",
+      "coletado_em": "2026-12-20T15:54:06",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     {
@@ -1513,7 +1558,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-19T15:39:01",
+      "coletado_em": "2026-12-20T15:54:06",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     {
@@ -1530,36 +1575,38 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-19T15:39:01",
+      "coletado_em": "2026-12-20T15:54:06",
       "primeira_vez_em": "2026-12-05T18:59:50"
     },
     {
-      "id": "4d16eb417e6f99c9",
-      "titulo": "Notícias TJCE e Sefaz firmam acordo para capacitar servidores e modernizar gestão 18/12/2026 – 11h45",
-      "resumo": "Notícias TJCE e Sefaz firmam acordo para capacitar servidores e modernizar gestão 18/12/2026 – 11h45",
-      "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "18/12/2026",
+      "id": "679b392f3fccd52c",
+      "titulo": "Certidões vencidas podem impedir empresas de fechar negócios em 2027",
+      "resumo": "Empresa pode perder contratos em 2027 por causa de certidão vencida? Veja o que conferir",
+      "link": "https://jornalcontabil.com.br/noticia/certidoes-vencidas-podem-impedir-empresas-de-fechar-negocios-em-2027/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Fri, 18 Dec 2026 15:08:00 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-18T16:34:28",
-      "primeira_vez_em": "2026-10-09T11:06:21"
+      "coletado_em": "2026-12-19T15:39:36",
+      "primeira_vez_em": "2026-12-18T16:33:32"
     },
     {
-      "id": "1f588e686ac5fd39",
-      "titulo": "Ver mais matérias especiais arrow_forward",
-      "resumo": "Ver mais matérias especiais arrow_forward",
-      "link": "https://www.ce.gov.br/sefaz/todas-noticias/?categoria=materias-especiais",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
+      "id": "9b63525329651863",
+      "titulo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
+      "resumo": "Comitê Gestor do IBS e Receita Federal publicam a versão 1.4.0 da documentação técnica da DeRE",
+      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-publicam-a-versao-1-4-0-da-documentacao-tecnica-da-dere",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
       "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-18T16:34:28",
-      "primeira_vez_em": "2026-10-09T11:06:21"
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-19T15:39:07",
+      "primeira_vez_em": "2026-12-04T19:30:33"
     },
     {
       "id": "a038acf278d9892e",
@@ -4215,20 +4262,6 @@ const RADAR_DADOS = {
       "tags": [],
       "coletado_em": "2026-12-10T01:14:01",
       "primeira_vez_em": "2026-12-04T19:33:12"
-    },
-    {
-      "id": "6cff987543c8c065",
-      "titulo": "DAE para pagamento de IPVA - boleto/pix",
-      "resumo": "DAE para pagamento de IPVA - boleto/pix",
-      "link": "https://servicos.ce.gov.br/catalogo-de-servicos/2426",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-10T01:13:10",
-      "primeira_vez_em": "2026-09-17T15:43:33"
     },
     {
       "id": "0fca59e0ac8de12d",
@@ -8398,187 +8431,6 @@ const RADAR_DADOS = {
       ],
       "coletado_em": "2026-11-20T18:55:03",
       "primeira_vez_em": "2026-10-10T11:03:27"
-    },
-    {
-      "id": "2ff2ed7a2b94c51d",
-      "titulo": "Publicado há 3 meses 3 de Agosto de 2026 14:29 Receita Estadual Reforma Tributária: emissão de notas fiscais com CBS e IBS entra em vigor no Paraná nesta segunda-feira (03) Compartilhe:",
-      "resumo": "Publicado há 3 meses 3 de Agosto de 2026 14:29 Receita Estadual Reforma Tributária: emissão de notas fiscais com CBS e IBS entra em vigor no Paraná nesta segunda-feira (03) Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Reforma-Tributaria-emissao-de-notas-fiscais-com-CBS-e-IBS-entra-em-vigor-no-Parana-nesta",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS",
-        "CBS",
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-19T19:18:53",
-      "primeira_vez_em": "2026-10-09T11:07:36"
-    },
-    {
-      "id": "031f2505da1b271e",
-      "titulo": "Publicado há 4 meses 3 de Julho de 2026 14:22 Economia Município Nota A ganha reforço de IA e amplia ferramentas para gestores municipais Compartilhe:",
-      "resumo": "Publicado há 4 meses 3 de Julho de 2026 14:22 Economia Município Nota A ganha reforço de IA e amplia ferramentas para gestores municipais Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Municipio-Nota-ganha-reforco-de-IA-e-amplia-ferramentas-para-gestores-municipais",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-19T19:18:53",
-      "primeira_vez_em": "2026-11-19T19:18:53"
-    },
-    {
-      "id": "829cbbf8a74a772b",
-      "titulo": "Feriado de 20 de novembro: pagamento em dobro ou folga?",
-      "resumo": "Dia da Consciência Negra é feriado nacional e garante direitos específicos aos trabalhadores. Entenda",
-      "link": "https://jornalcontabil.com.br/noticia/feriado-de-20-de-novembro-pagamento-em-dobro-ou-folga/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Thu, 19 Nov 2026 15:34:01 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-19T19:16:16",
-      "primeira_vez_em": "2026-11-19T19:16:16"
-    },
-    {
-      "id": "213dca721a1421c4",
-      "titulo": "Jardins se consolida como polo de clinicas de massagem em São Paulo",
-      "resumo": "Quem circula pelas alamedas do Jardim Paulista no começo da noite já percebeu: entre restaurantes, galerias e consultórios, as casas de massagem com hora marcada passaram a fazer parte do roteiro de quem mora ou circula pela região central. A combinação de localização central, metrô a poucos quarteirões e funcionamento até tarde explica boa parte […]",
-      "link": "https://jornalcontabil.com.br/noticia/jardins-se-consolida-como-polo-de-clinicas-de-massagem-em-sao-paulo/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Thu, 19 Nov 2026 15:02:06 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-19T19:16:16",
-      "primeira_vez_em": "2026-11-19T19:16:16"
-    },
-    {
-      "id": "328fef868b551ff5",
-      "titulo": "Leis destinam R$ 522 milhões para gestão fiscal e encargos de fundos internacionais",
-      "resumo": "O presidente Luiz Inácio Lula da Silva sancionou duas leis que destinam R$ 522,1 milhões à implantação de soluções tecnológicas para a reforma tributária e à participação do Brasil no capital de instituições financeiras internacionais. As medidas estão previstas nas Leis 15.532 e 15.538, publicadas nesta quinta-feira (19) no Diário Oficial da União. Os recursos serão obtidos por meio do remanejamento de verbas já previstas no Orçamento de 2026. A Lei 15.532 destina R$ 34 milhões ao Ministério da Fazenda para o aprimoramento de sistemas necessários à entrada em vigor da reforma tributária sobre o consumo. Os recursos serão aplicados no âmbito do Programa de Modernização da Gestão Fiscal (Profisco III), que prevê financiamento do Banco Interamericano de Desenvolvimento (BID) para melhorar a administração das receitas e a gestão fiscal. A lei não especifica quais sistemas receberão os recursos. A medida teve origem no PLN 4/2026, aprovado pelo Congresso Nacional em 12 de novembro. A proposta original previa R$ 240 milhões, mas o valor foi reduzido pelo governo para R$ 34 milhões. A lei também autoriza a contratação de empréstimo externo para financiar o Profisco III, operação que depende de autorização do Senado. Bancos de desenvolvimento A Lei 15.538 destina R$ 488,1 milhões à participação do Brasil no capital de instituições internacionais que financiam projetos de desenvolvimento. Os recursos serão usados no pagamento de parcelas referentes à participação brasileira no Fundo Financeiro para o Desenvolvimento da Bacia do Prata (Fonplata) e no BID Invest, braço do Banco Interamericano de Desenvolvimento voltado ao setor privado. O Fonplata financia projetos de integração regional, infraestrutura, conectividade, desenvolvimento urbano, meio ambiente e áreas de fronteira. O Brasil é um dos cinco país fundadores do fundo, ao lado de Argentina, Paraguai, Uruguai e Bolívia. Já o BID Invest financia empresas na América Latina e Caribe. A lei teve origem no PLN 13/2026, aprovado pelo Congresso Nacional também em 12 de novembro. Para financiar a medida, serão remanejados R$ 288,1 milhões inicialmente destinados à manutenção de sistemas informatizados da Receita Federal e do Conselho Administrativo de Recursos Fiscais (Carf), além de R$ 100 milhões previstos para remuneração de agentes financeiros e outros R$ 100 milhões reservados a pagamentos do Seguro de Crédito à Exportação.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/19/leis-destinam-r-522-milhoes-para-gestao-fiscal-e-encargos-de-fundos-internacionais",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-19T18:59:36Z",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-11-19T19:15:58",
-      "primeira_vez_em": "2026-11-19T19:15:58"
-    },
-    {
-      "id": "540c660d2218c5eb",
-      "titulo": "Na CMO, debatedores defendem recursos permanentes para proteção animal",
-      "resumo": "A Comissão Mista de Orçamento (CMO) debateu, nesta quinta-feira (19), alternativas para garantir recursos no Orçamento da União de 2027 destinados ao Programa Nacional de Proteção e Manejo Populacional Ético de Cães e Gatos (ProPatinhas) e ao fortalecimento do Sistema do Cadastro Nacional de Animais Domésticos (SinPatinhas). A audiência discutiu formas de ampliar o financiamento das políticas de proteção animal e de mobilizar o poder público e a sociedade para sua implementação. O ProPatinhas é um programa federal que apoia ações de castração, identificação, microchipagem e combate ao abandono e aos maus-tratos de cães e gatos. Uma de suas ferramentas é o SinPatinhas, sistema gratuito de cadastro nacional que reúne informações sobre os animais e seus responsáveis para subsidiar políticas públicas de proteção e bem-estar animal. Autora do requerimento para a realização do debate, a deputada Professora Luciene Cavalcante (Psol-SP) defendeu a previsão de recursos permanentes para as políticas existentes e para novas ações de proteção animal e promoção da saúde pública. — Precisamos ter políticas mais fortes de manejo ético, da castração e tudo o mais, através do SinPatinhas e do ProPatinhas. Agora temos um cadastro nacional, isso é uma luta histórica. Para que possamos ter e estabelecer políticas públicas, precisamos de dados — afirmou. Ex-diretora do Departamento de Proteção, Defesa e Direitos Animais do Ministério do Meio Ambiente, Vanessa Bicho Negrini estimou em R$ 400 milhões os recursos necessários para atender às demandas do ProPatinhas e do SinPatinhas. Segundo ela, o valor permitiria alcançar a meta de castrar anualmente 10% da população de cães e gatos, estimada em 1,4 milhão de animais, com prioridade para aqueles que pertencem a famílias de baixa renda. Vanessa apontou alternativas de financiamento, além das emendas parlamentares individuais. Uma delas seria o Fundo Social do Pré-Sal, cuja arrecadação até 2032 tem estimativa de R$ 968 bilhões. Ela mencionou a possibilidade de utilizar recursos adicionais destinados à educação e à saúde por cinco anos, conforme autorização legal, e defendeu a inclusão de uma previsão específica para o ProPatinhas no projeto de lei complementar de ajuste fiscal aprovado pelo Senado. A representante da Confederação Nacional de Municípios (CNM), Cláudia Lins, afirmou que a falta de recursos dificulta a adesão das prefeituras ao ProPatinhas. Segundo ela, alguns municípios recorrem ao orçamento da saúde para financiar ações de proteção animal, embora também enfrentem limitações financeiras. A diretora técnica do Fórum Nacional de Proteção e Defesa Animal, Vania Plaza Nunes, acrescentou que municípios com menor capacidade financeira e técnica não conseguem manter, de forma isolada, serviços contínuos de castração, vacinação, diagnóstico, identificação e assistência veterinária. — A União precisa assegurar o financiamento regular, com critérios para a distribuição, sempre baseado nas necessidades epidemiológicas, populacionais e socioeconômicas dessa população — defendeu Vania. O diretor-executivo da Federação Brasileira da Causa Animal (Febraca), Cadu Pinotti, ressaltou a importância de incluir recursos para a proteção animal na Lei Orçamentária Anual (LOA). Ele citou levantamento que identificou 2.613 organizações não governamentais formalizadas na área e afirmou que mais de 70% delas nunca receberam convênios ou recursos públicos. Também apontou que 82% não têm funcionários registrados. Pinotti relacionou o abandono de animais a problemas de saúde e segurança pública e mencionou estimativa de 30 milhões de animais nessa situação no país. Representante da Sinergia Animal Brasil, Arthur Regis defendeu a previsão de recursos estáveis para os programas, a participação da sociedade nas decisões e na fiscalização e a ampliação das políticas de proteção para além de cães e gatos. O deputado Jadyel Alencar (Republicanos-PI) também defendeu a destinação de recursos para que as secretarias de Segurança Pública e de Meio Ambiente possam manter ações de proteção e defesa dos direitos dos animais.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/19/na-cmo-debatedores-defendem-recursos-permanentes-para-protecao-animal",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-19T16:19:12Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-19T19:15:58",
-      "primeira_vez_em": "2026-11-19T19:15:58"
-    },
-    {
-      "id": "8170726535a01b30",
-      "titulo": "CE aprova incentivo a creches em institutos federais",
-      "resumo": "A Comissão de Educação e Cultura (CE) aprovou, na quarta-feira (18), projeto que incentiva a construção e a manutenção de creches e pré-escolas para filhos de estudantes de instituições federais de ensino superior e de educação profissional. A votação foi unânime, e o texto ainda passará por turno suplementar na comissão. O substitutivo — texto alternativo que modifica a versão original — apresentado pelo senador Paulo Paim (PT-RS) ao PL 1.062/2022, do ex-senador Rodrigo Cunha (AL). A proposta altera a lei que institui a Política Nacional de Assistência Estudantil e determina que sejam respeitadas a autonomia das instituições e a disponibilidade orçamentária. O relator retirou do projeto original a previsão de que instituições de ensino superior públicas e privadas que mantivessem creches recebessem pontuação maior na avaliação do Ministério da Educação. Para Paim, esse critério poderia prejudicar instituições sem condições financeiras ou estruturais para manter esses espaços. “A introdução de critério não necessariamente relacionado às atribuições de todas as instituições pode resultar em prejuízo a instituições que, embora cumpram adequadamente suas funções acadêmicas e legais, não disponham de condições materiais, orçamentárias ou institucionais para manter creches”, diz no relatório. A proposta também prevê prioridade de atendimento para estudantes beneficiários do Programa de Assistência Estudantil. O incentivo à oferta de creches e pré-escolas poderá ocorrer em colaboração com o Distrito Federal e os municípios. Audiência pública A CE aprovou ainda a realização de audiência pública para discutir o Fator Amazônico, mecanismo proposto para considerar as características e os custos locais no cálculo dos repasses federais destinados à educação básica na Amazônia Legal. O debate vai subsidiar a análise do PL 3.760/2026, de autoria do senador Camilo Santana (PT-CE). O requerimento para a audiência foi apresentado pelo senador Alessandro Vieira (MDB-SE). O senador Camilo Santana apresentou pedido para incluir convidados no debate (REQ 48/2026 - CE e REQ 50/2026 - CE). A data da audiência ainda será definida. A Amazônia Legal abrange os sete estados da Região Norte, além de Mato Grosso e parte do Maranhão.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/19/ce-aprova-incentivo-a-creches-em-institutos-federais",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-19T15:44:01Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-19T19:15:58",
-      "primeira_vez_em": "2026-11-19T19:15:58"
-    },
-    {
-      "id": "d0ac186ce790fe1e",
-      "titulo": "Sessão solene marca os 60 anos da Embratur",
-      "resumo": "O Congresso Nacional celebrou em sessão solene os 60 anos da Agência Brasileira de Promoção Internacional do Turismo (Embratur), responsável pela promoção do Brasil como destino turístico no exterior. A homenagem desta quinta-feira (19) foi requerida pelo senador Randolfe Rodrigues (PT-AP) e pelos deputados federais Lídice da Mata (PSB-BA) e Eduardo Bismarck (PV-CE). Presidente da sessão, Lídice da Mata destacou a contribuição da Embratur para a promoção internacional dos destinos brasileiros. — Temos a força da nossa cultura popular, da música, da gastronomia, das festas tradicionais, do patrimônio histórico e das manifestações que expressam a identidade do povo brasileiro. É nesse contexto que a atuação da Embratur ganha mais ainda relevância. Promover o Brasil internacionalmente também significa apresentar ao mundo a diversidade que nos constitui e valorizar destinos que muitas vezes ainda não recebem a atenção e as oportunidades que merecem — afirmou a deputada. Lídice defendeu maior participação do turismo na agenda política nacional. Segundo ela, a atividade gera empregos, atrai investimentos e pode contribuir para o desenvolvimento sustentável, especialmente quando integrada às economias digital, verde e criativa. Promoção internacional O diretor-presidente da Embratur, Bruno Reis, apresentou resultados da promoção turística nos últimos anos. De acordo com ele, em 2025 o Brasil recebeu 9,3 milhões de turistas internacionais, maior número da série histórica, que geraram mais de US$ 10 bilhões em receitas. O dirigente também destacou a ampliação da conectividade aérea internacional. No Nordeste, os voos internacionais passaram de 2,7 mil, em 2023, para 5,7 mil, em 2026. Em todo o país, foram criadas 44 novas rotas internacionais. — Cada um desses voos é a pousada que abre, é o restaurante que contrata, é o guia que passa a viver do lugar onde nasceu. É a oportunidade chegando aonde antes não chegava — afirmou. A presidente do Conselho de Administração da Associação Brasileira de Agências de Viagens (Abav Nacional), Ana Carolina Medeiros, destacou a contribuição da Embratur para a organização do setor e o desenvolvimento dos destinos brasileiros. Segundo ela, a atuação da agência amplia as oportunidades para os agentes de viagens, ao favorecer a preparação dos destinos e a formação de parcerias. O deputado federal Orlando Silva (PCdoB-SP) destacou a atuação da Embratur na estratégia de inserção do Brasil no calendário internacional de grandes eventos esportivos. Ao recordar sua passagem pelo Ministério do Esporte, o parlamentar ressaltou a parceria entre as duas áreas para atrair competições internacionais e estimular investimentos em infraestrutura, com reflexos para o turismo. — O turismo é um instrumento poderosíssimo para mostrar quem somos ao mundo — afirmou. Importância econômica O presidente da Federação Brasileira de Hospedagem e Alimentação (FBHA) e membro do Conselho Deliberativo da Embratur, Alexandre Sampaio, ressaltou a importância econômica e social do turismo. Ele destacou a relação entre o setor, o comércio e os serviços e defendeu que a atividade tenha prioridade nas políticas públicas e nas decisões sobre o orçamento. — A importância econômica e social do turismo precisa se refletir nas prioridades do governo e nas decisões sobre o orçamento público — afirmou. Sampaio também pediu aos parlamentares que considerem o turismo na destinação de emendas, com apoio a projetos estruturados em parceria com os municípios. Segundo ele, os recursos podem contribuir para melhorar a infraestrutura, valorizar os atrativos turísticos e ampliar a capacidade de receber visitantes e eventos durante todo o ano. Também participaram da sessão o superintendente dos Correios no Distrito Federal, Tiago Vivaldo da Silva; os ex-presidentes da Embratur, Jeanine Pires e Bismarck Maia; e a secretária de Turismo de Sergipe, Daniela Mesquita.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/19/sessao-solene-marca-os-60-anos-da-embratur",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-19T15:28:07Z",
-      "impacto": "médio",
-      "tags": [
-        "SPED"
-      ],
-      "coletado_em": "2026-11-19T19:15:58",
-      "primeira_vez_em": "2026-11-19T19:15:58"
-    },
-    {
-      "id": "59b4bc4ca4a5d997",
-      "titulo": "Vai à CDH política de combate a desigualdade racial nas escolas",
-      "resumo": "A Comissão de Educação (CE) aprovou, na quarta-feira (18), a Política Nacional para as Relações Étnico-Raciais e Educação Quilombola, destinada a combater o racismo e as desigualdades raciais nas escolas. O PL 4.978/2026 segue agora análise da Comissão de Direitos Humanos (CDH), em caráter terminativo. Se não houver recurso para votação em Plenário, poderá seguir para a Câmara. Entre os objetivos da medida está a criação de um sistema de metas e monitoramento para assegurar o ensino da história e da cultura afro-brasileira nas escolas — obrigação desde 2003, pela Lei de Diretrizes e Bases da Educação Nacional. A política prevê ainda a formação de profissionais da educação e o apoio financeiro da União aos estados e municípios que aderirem. O senador Paulo Paim (PT-RS) questionou se a obrigação tem sido suficiente para superar a desigualdade nas escolas. Ele propôs um um texto alternativo ao original apresentado pelo senador Camilo Santana (PT-CE). — Estudantes negros e quilombolas continuam sujeitos a maiores vulnerabilidades educacionais mesmo depois que a lei tornou obrigatório o ensino da história afro-brasileira, o que exige planejamento de longo prazo e governança permanente. A proposição busca conferir estabilidade normativa e segurança jurídica à política pública já instituída pelo MEC. A política depende de regulamento futuro, e será oferecida com foco nas redes de ensino consideradas mais desiguais do ponto de vista étnico-racial. A adesão de estados, do Distrito Federal e dos municípios será voluntária. Ações As ações serão realizadas pelas redes estaduais e municipais de educação. A União poderá dar apoio técnico ou financeiro com recursos do Programa Dinheiro Direto na Escola (PDDE), com orçamento de R$ 1,8 bilhões para 2027 destinado à educação básica, e do Plano de Ações Articuladas (PAR). Os gastos dependerão de disponibilidade orçamentária. A política busca formar mais profissionais da educação com orientação especial para escolas quilombolas e para as relações étnico-raciais — abordagem que orienta as pessoas a compreender o racismo historicamente e a desenvolver práticas para combatê-lo. A União também criará uma rede de agentes de coordenação estadual, com direito a bolsa, para apoiar a implementação da política nas escolas. Outras ações previstas são: a produção de material didático que envolvem o tema; a criação de protocolos para identificar e responder ao racismo; a afirmação das trajetórias negras e quilombolas. Gestão e controle No âmbito da nova política, será criada a Câmara Tripartite de Gestão e Monitoramento, responsável por fixar metas e direcionar as ações. A Câmara terá representantes do Ministério da Educação (MEC) e das secretarias estaduais e municipais de educação. Já a Câmara Nacional de Participação e Controle Social terá caráter consultivo e avaliará a implementação das ações. Será formada por representantes do MEC, das comissões do MEC de relações étnico-raciais e de educação quilombola. Selo A política institui o Selo Petronilha Beatriz Gonçalves e Silva de Educação para as Relações Étnico-Raciais. O selo reconhecerá e valorizará publicamente as escolas que implementam ações de equidade racial e que fortaleçam a escola quilombola.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/19/vai-a-cdh-politica-de-combate-a-desigualdade-racial-nas-escolas",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-19T14:46:22Z",
-      "impacto": "alto",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-19T19:15:58",
-      "primeira_vez_em": "2026-11-19T19:15:58"
-    },
-    {
-      "id": "a980fd96b49801f6",
-      "titulo": "Reconhecimento oficial de línguas indígenas em estados e municípios avança",
-      "resumo": "A Comissão de Educação e Cultura (CE) aprovou, na quarta-feira (18), projeto que reforça a possibilidade de estados e municípios considerarem oficiais línguas indígenas, juntamente com o português. A proposta segue para análise da Comissão de Constituição e Justiça (CCJ). A cooficialização se aplica à comunicação entre os falantes das línguas reconhecidas e a administração pública ou prestadores de serviços públicos. De acordo com o PL 3.074/2019, do deputado Dagoberto Nogueira (PP-MS), documentos e publicações oficiais de interesse geral deverão ser progressivamente disponibilizados nos idiomas cooficiais, conforme regulamentação e legislação estadual ou municipal. O relator, senador Nelsinho Trad, apresentou um substitutivo (versão alternativa) ao texto aprovado na Câmara dos Deputados para evitar que a proposta seja interpretada como uma obrigação de adoção imediata de medidas pelos governos locais, sem previsão orçamentária ou avaliação das condições de execução. — O texto [original] poderá levar à exigência imediata, por parte dos municípios, de medidas como a tradução de documentos oficiais, o oferecimento de atendimento bilíngue em repartições públicas ou a adaptação de materiais educacionais sem a devida previsão orçamentária ou análise de viabilidade local — disse Trad. Além da tradução, o projeto estabelece que o poder público deverá estimular gradualmente: a aprendizagem das línguas cooficiais nas escolas e nos cursos de formação de professores; o uso das línguas cooficiais nas repartições públicas; a produção de conteúdos nesses idiomas em meios como rádio, TV, plataformas digitais e mídias impressas. A cooficialização de línguas indígenas já ocorre em alguns municípios. Em São Gabriel da Cachoeira (AM), por exemplo, o nheengatu, o tukano e o baniwa são reconhecidos como línguas cooficiais. O Censo 2022 do IBGE registrou 1,6 milhão de pessoas indígenas no Brasil, o equivalente a 0,83% da população total.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/19/reconhecimento-oficial-de-linguas-indigenas-em-estados-e-municipios-avanca",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-19T14:43:04Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-19T19:15:58",
-      "primeira_vez_em": "2026-11-19T19:15:58"
-    },
-    {
-      "id": "30a8b6198b54189c",
-      "titulo": "Operação Fronteira Receita Federal 2026 retira de circulação R$ 581 milhões em mercadorias ilícitas e drogas",
-      "resumo": "Sexta edição registrou recorde de apreensão de mercadorias e mobilizou mais de 600 servidores da Receita Federal e 1.400 agentes de órgãos parceiros",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/operacao-fronteira-receita-federal-2026-retira-de-circulacao-r-581-milhoes-em-mercadorias-ilicitas-e-drogas",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "16/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-19T19:15:54",
-      "primeira_vez_em": "2026-11-17T19:29:20"
-    },
-    {
-      "id": "606eb4007464d320",
-      "titulo": "Receita Federal e Comitê Gestor do IBS divulgam Orientação Conjunta destinada às sociedades cooperativas",
-      "resumo": "Receita Federal e Comitê Gestor do IBS divulgam Orientação Conjunta destinada às sociedades cooperativas",
-      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-imposto-sobre-bens-e-servicos-divulgam-orientacao-conjunta",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-11-19T19:15:48",
-      "primeira_vez_em": "2026-09-22T11:03:37"
     }
   ],
   "reforma": {
