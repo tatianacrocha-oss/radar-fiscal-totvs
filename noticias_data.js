@@ -1,5 +1,5 @@
 const RADAR_DADOS = {
-  "geradoEm": "2026-12-20T15:59:13",
+  "geradoEm": "2026-12-21T20:04:01",
   "noticias": [
     {
       "id": "609f3786f63814cd",
@@ -14,7 +14,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-20T15:59:12",
+      "coletado_em": "2026-12-21T20:04:01",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     {
@@ -30,7 +30,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-20T15:59:08",
+      "coletado_em": "2026-12-21T20:03:57",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -44,7 +44,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-20T15:59:08",
+      "coletado_em": "2026-12-21T20:03:57",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -60,7 +60,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-20T15:59:08",
+      "coletado_em": "2026-12-21T20:03:57",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -76,7 +76,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-20T15:59:08",
+      "coletado_em": "2026-12-21T20:03:57",
       "primeira_vez_em": "2026-12-16T20:09:59"
     },
     {
@@ -90,7 +90,7 @@ const RADAR_DADOS = {
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-20T15:59:06",
+      "coletado_em": "2026-12-21T20:03:56",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -106,7 +106,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-20T15:59:06",
+      "coletado_em": "2026-12-21T20:03:56",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -122,7 +122,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-20T15:59:05",
+      "coletado_em": "2026-12-21T20:03:54",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     {
@@ -136,7 +136,7 @@ const RADAR_DADOS = {
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-20T15:59:02",
+      "coletado_em": "2026-12-21T20:03:52",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -150,7 +150,7 @@ const RADAR_DADOS = {
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-20T15:59:02",
+      "coletado_em": "2026-12-21T20:03:52",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -164,7 +164,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-20T15:59:02",
+      "coletado_em": "2026-12-21T20:03:52",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -180,7 +180,7 @@ const RADAR_DADOS = {
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-20T15:59:02",
+      "coletado_em": "2026-12-21T20:03:52",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -194,7 +194,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-20T15:59:02",
+      "coletado_em": "2026-12-21T20:03:52",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -208,7 +208,7 @@ const RADAR_DADOS = {
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-20T15:59:02",
+      "coletado_em": "2026-12-21T20:03:52",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -224,7 +224,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-20T15:59:01",
+      "coletado_em": "2026-12-21T20:03:50",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     {
@@ -240,7 +240,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-20T15:58:59",
+      "coletado_em": "2026-12-21T20:03:49",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     {
@@ -256,7 +256,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-20T15:58:58",
+      "coletado_em": "2026-12-21T20:03:47",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     {
@@ -270,7 +270,7 @@ const RADAR_DADOS = {
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-20T15:58:56",
+      "coletado_em": "2026-12-21T20:03:46",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     {
@@ -284,7 +284,7 @@ const RADAR_DADOS = {
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-20T15:58:55",
+      "coletado_em": "2026-12-21T20:03:44",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -300,7 +300,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-20T15:58:55",
+      "coletado_em": "2026-12-21T20:03:44",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -316,7 +316,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-20T15:58:55",
+      "coletado_em": "2026-12-21T20:03:44",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -332,7 +332,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-20T15:58:53",
+      "coletado_em": "2026-12-21T20:03:43",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -348,7 +348,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-20T15:58:53",
+      "coletado_em": "2026-12-21T20:03:43",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -364,7 +364,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-20T15:58:53",
+      "coletado_em": "2026-12-21T20:03:43",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     {
@@ -380,7 +380,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-20T15:58:52",
+      "coletado_em": "2026-12-21T20:03:41",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -396,7 +396,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-20T15:58:52",
+      "coletado_em": "2026-12-21T20:03:41",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -410,7 +410,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-20T15:56:42",
+      "coletado_em": "2026-12-21T20:01:31",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     {
@@ -424,7 +424,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-20T15:56:42",
+      "coletado_em": "2026-12-21T20:01:31",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     {
@@ -440,8 +440,1158 @@ const RADAR_DADOS = {
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-20T15:56:18",
+      "coletado_em": "2026-12-21T20:00:57",
       "primeira_vez_em": "2026-12-17T17:01:32"
+    },
+    {
+      "id": "c837d526b1fd1598",
+      "titulo": "Nota Premiada Capixaba: confira os ganhadores do último sorteio de 2026",
+      "resumo": "Nota Premiada Capixaba: confira os ganhadores do último sorteio de 2026",
+      "link": "https://sefaz.es.gov.br/nota-premiada-capixaba-confira-os-ganhadores-do-ultimo-sorteio-de-2026",
+      "fonte": "SEFAZ ES",
+      "esfera": "estadual",
+      "uf": "ES",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T20:00:57",
+      "primeira_vez_em": "2026-12-18T16:34:47"
+    },
+    {
+      "id": "f71adbbd1c09e60b",
+      "titulo": "Sefaz intensifica bloqueios preventivos no setor de combustíveis",
+      "resumo": "Sefaz intensifica bloqueios preventivos no setor de combustíveis",
+      "link": "https://sefaz.es.gov.br/sefaz-intensifica-bloqueios-preventivos-no-setor-de-combustiveis",
+      "fonte": "SEFAZ ES",
+      "esfera": "estadual",
+      "uf": "ES",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T20:00:57",
+      "primeira_vez_em": "2026-12-21T20:00:57"
+    },
+    {
+      "id": "6cff987543c8c065",
+      "titulo": "DAE para pagamento de IPVA - boleto/pix",
+      "resumo": "DAE para pagamento de IPVA - boleto/pix",
+      "link": "https://servicos.ce.gov.br/catalogo-de-servicos/2426",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T20:00:39",
+      "primeira_vez_em": "2026-09-17T15:43:33"
+    },
+    {
+      "id": "4d16eb417e6f99c9",
+      "titulo": "Notícias Centro de Memória da Fazenda recebe alunos para debate sobre tributação no Brasil e nos EUA 21/12/2026 – 10h01",
+      "resumo": "Notícias Centro de Memória da Fazenda recebe alunos para debate sobre tributação no Brasil e nos EUA 21/12/2026 – 10h01",
+      "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "21/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T20:00:39",
+      "primeira_vez_em": "2026-10-09T11:06:21"
+    },
+    {
+      "id": "1f588e686ac5fd39",
+      "titulo": "Ver mais matérias especiais arrow_forward",
+      "resumo": "Ver mais matérias especiais arrow_forward",
+      "link": "https://www.ce.gov.br/sefaz/todas-noticias/?categoria=materias-especiais",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T20:00:39",
+      "primeira_vez_em": "2026-10-09T11:06:21"
+    },
+    {
+      "id": "fc033627be122c7a",
+      "titulo": "Mercado financeiro global desperta interesse de uma nova geração de investidores brasileiros",
+      "resumo": "Durante boa parte do século XX, acompanhar o desempenho das bolsas internacionais era uma atividade restrita a grandes instituições financeiras, economistas e investidores com acesso a informações especializadas. As notícias sobre Wall Street chegavam aos brasileiros pelos jornais impressos do dia seguinte, enquanto as movimentações dos mercados asiáticos e europeus permaneciam distantes da realidade de […]",
+      "link": "https://jornalcontabil.com.br/noticia/mercado-financeiro-global-desperta-interesse-de-uma-nova-geracao-de-investidores-brasileiros/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 21 Dec 2026 19:36:15 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:45",
+      "primeira_vez_em": "2026-12-21T19:59:45"
+    },
+    {
+      "id": "e9bccd3f5d077851",
+      "titulo": "NFS-e Digi: novo modelo muda emissão de notas em plataformas digitais",
+      "resumo": "Nota Técnica nº 011/2026 apresenta o primeiro layout da NFS-e voltada a serviços digitais, com transmissão de grandes volumes",
+      "link": "https://jornalcontabil.com.br/noticia/nfs-e-digi-novo-modelo-muda-emissao-de-notas-em-plataformas-digitais/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 21 Dec 2026 19:22:24 +0000",
+      "impacto": "médio",
+      "tags": [
+        "NFSe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:45",
+      "primeira_vez_em": "2026-12-21T19:59:45"
+    },
+    {
+      "id": "5d165763d8a1d528",
+      "titulo": "13º salário: por que a média de comissões é dividida por 11?",
+      "resumo": "O divisor considera os valores de janeiro a novembro, mas a conta ainda passa por um ajuste em janeiro",
+      "link": "https://jornalcontabil.com.br/noticia/13o-salario-por-que-a-media-de-comissoes-e-dividida-por-11/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 21 Dec 2026 18:30:30 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:45",
+      "primeira_vez_em": "2026-12-21T19:59:45"
+    },
+    {
+      "id": "cdac122e697951d3",
+      "titulo": "Saúde mental: STF adia multas até março de 2027",
+      "resumo": "Empresas terão mais 90 dias sem penalidades relacionadas a cinco dispositivos sobre riscos psicossociais",
+      "link": "https://jornalcontabil.com.br/noticia/saude-mental-stf-adia-multas-ate-marco-de-2027/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 21 Dec 2026 17:30:23 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Multa/Penalidade"
+      ],
+      "coletado_em": "2026-12-21T19:59:45",
+      "primeira_vez_em": "2026-12-21T19:59:45"
+    },
+    {
+      "id": "5497bcce828bcdd6",
+      "titulo": "Reforma tributária: STF disse não, mas governo ainda pode adiar. Entenda a reviravolta",
+      "resumo": "O Supremo manteve o início da reforma em janeiro por 7 votos a 3. Um dia depois, porém, governo e empresas propuseram um acordo que pode levar a cobrança para março.",
+      "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-no-stf-reviravolta-adiamento/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 21 Dec 2026 17:22:06 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária"
+      ],
+      "coletado_em": "2026-12-21T19:59:45",
+      "primeira_vez_em": "2026-12-21T19:59:45"
+    },
+    {
+      "id": "bcb7c0699a311a02",
+      "titulo": "Contratos de fornecimento precisam prever repasse de IBS e CBS?",
+      "resumo": "Sem cláusulas específicas, fornecedores e clientes podem enfrentar disputas sobre o repasse dos tributos",
+      "link": "https://jornalcontabil.com.br/noticia/contratos-de-fornecimento-precisam-prever-repasse-de-ibs-e-cbs/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Mon, 21 Dec 2026 15:06:07 +0000",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-21T19:59:45",
+      "primeira_vez_em": "2026-12-21T19:59:45"
+    },
+    {
+      "id": "f3fce5f00b2dda14",
+      "titulo": "Nota Técnica 2026.001 v.1.00 - Publicada em 04/02/2026",
+      "resumo": "Divulga especificação técnica para vinculação entre DF-e e transação financeira sujeita ao split payment",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=uMPDzXnMsk4=",
+      "fonte": "NFGas - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "04/02/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:39",
+      "primeira_vez_em": "2026-09-17T15:43:13"
+    },
+    {
+      "id": "1c95e3cfa05a4c5c",
+      "titulo": "Nota Técnica 2026.002 v.1.01a - Publicada em 14/08/2026",
+      "resumo": "Nota Técnica 2026.002 v.1.01a - Publicada em 14/08/2026",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=yoV266/AUt0=",
+      "fonte": "NFCom - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "14/08/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:37",
+      "primeira_vez_em": "2026-09-17T15:43:13"
+    },
+    {
+      "id": "e6ac9f42c3114246",
+      "titulo": "Nota Técnica 2026.005 v1.00 - Publicada em 30/10/2026",
+      "resumo": "Atualizações para o Simples Nacional na NFCom.",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=MN1OY 44xXY=",
+      "fonte": "NFCom - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "30/10/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)",
+        "Simples Nacional"
+      ],
+      "coletado_em": "2026-12-21T19:59:37",
+      "primeira_vez_em": "2026-12-03T13:00:45"
+    },
+    {
+      "id": "77284a5831435b93",
+      "titulo": "Nota Técnica 2026.002 v.1.01 - Publicada em 01/08/2026",
+      "resumo": "Nota Técnica 2026.002 v.1.01 - Publicada em 01/08/2026",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=JXMz63INn4E=",
+      "fonte": "NF3e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "01/08/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:35",
+      "primeira_vez_em": "2026-09-17T15:43:12"
+    },
+    {
+      "id": "8edf3d8590ef2ea3",
+      "titulo": "Nota Técnica 2025.001 v.1.14a - Publicada em 12/03/2026",
+      "resumo": "Nota Técnica 2025.001 v.1.14a - Publicada em 12/03/2026",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=2zh6tdrFcGg=",
+      "fonte": "NF3e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "12/03/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:35",
+      "primeira_vez_em": "2026-09-17T15:43:12"
+    },
+    {
+      "id": "ddaabbaff7082b26",
+      "titulo": "Nota Técnica 2026.004 v.1.00 - Publicada em 01/10/2026",
+      "resumo": "Divulga alteração de leiaute e regras de validação",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=41v20jvOXhs=",
+      "fonte": "NF3e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "01/10/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:35",
+      "primeira_vez_em": "2026-10-30T16:52:36"
+    },
+    {
+      "id": "7d500fd98b3a838c",
+      "titulo": "Nota Técnica 2026.004 v1.01 - Publicada em 30/10/2026",
+      "resumo": "Valor Líquido do Produto na NF3e.",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=8THQ/UovR0U=",
+      "fonte": "NF3e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "30/10/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:35",
+      "primeira_vez_em": "2026-12-03T13:00:42"
+    },
+    {
+      "id": "a271f22fd8b60fbd",
+      "titulo": "Nota Técnica 2026.002 v.1.00 - Publicada em 10/06/2026",
+      "resumo": "Divulga alterações de leiaute e regras de validação",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=Wld322n6MEU=",
+      "fonte": "NFAg - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "10/06/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:34",
+      "primeira_vez_em": "2026-09-17T15:43:11"
+    },
+    {
+      "id": "c3ebc4e3910e68c9",
+      "titulo": "Nota Técnica 2026.001 v.1.01 - Publicada em 02/03/2026",
+      "resumo": "Divulga especificação técnica para vinculação entre DF-e e transação financeira sujeita ao split payment",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=MyOfjogTTIo=",
+      "fonte": "NFAg - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "02/03/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:34",
+      "primeira_vez_em": "2026-09-17T15:43:11"
+    },
+    {
+      "id": "cf3d354183a6412b",
+      "titulo": "Nota Técnica 2026.001 v.1.00 - Publicado em 04/02/2026",
+      "resumo": "Divulga especificação técnica para vinculação entre DF-e e transação financeira sujeita ao split payment",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=f9R6A 5SmSE=",
+      "fonte": "NFAg - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "04/02/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:34",
+      "primeira_vez_em": "2026-09-17T15:43:11"
+    },
+    {
+      "id": "c1366c3e91745dce",
+      "titulo": "Nota Técnica 2026.004 v.1.00 - Publicado em 01/10/2026",
+      "resumo": "Divulga alteração de leiaute e regras de validação",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=3GwSI9R8JIs=",
+      "fonte": "NFAg - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "01/10/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:34",
+      "primeira_vez_em": "2026-10-02T11:04:32"
+    },
+    {
+      "id": "e34bd541cdfcab47",
+      "titulo": "Nota Técnica 2026.004 v1.01 - Publicado em 30/10/2026",
+      "resumo": "Divulga alteração de leiaute e regras de validação",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=JfSmneST0Fc=",
+      "fonte": "NFAg - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "30/10/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:34",
+      "primeira_vez_em": "2026-10-30T16:52:35"
+    },
+    {
+      "id": "48a06d52fb5e99f9",
+      "titulo": "Nota Técnica 2026.004 v1.02 - Publicada em 02/12/2026",
+      "resumo": "Divulga alteração de leiaute e regras de validação",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=Oj1ZyxtN1ik=",
+      "fonte": "NFAg - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "02/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:34",
+      "primeira_vez_em": "2026-12-03T13:00:40"
+    },
+    {
+      "id": "12c3af8f5ccd9f28",
+      "titulo": "Nota Técnica 2026.002 v.1.11 - Publicada em 01/10/2026",
+      "resumo": "Operações de vendas presenciais e não presenciais com impressão do DANFE Simplificado Tipo 2",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=m8aACnFLK/Y=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "01/10/2026",
+      "impacto": "médio",
+      "tags": [
+        "NFe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:32",
+      "primeira_vez_em": "2026-10-02T11:04:31"
+    },
+    {
+      "id": "c9d1b0b003f0572b",
+      "titulo": "Nota Técnica NT2023.002_v1.02 - Publicada em 27/10/2026",
+      "resumo": "Eliminação da autorização assíncrona e dos serviços de inutilização.",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=DCFRgnlk4g8=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "27/10/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:32",
+      "primeira_vez_em": "2026-10-27T16:06:13"
+    },
+    {
+      "id": "f613b9d7c5d7894f",
+      "titulo": "Nota Técnica 2026.007 v1.11 - Publicada em 30/10/2026",
+      "resumo": "Regras de validação e atualiza regras existentes da NF-e/NFC-e para verificação dos cadastros na Lista Centralizada de Contribuintes da RFB (LCC-RFB) e no Cadastro Centralizado de Contribuintes (CCC).",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=HXzgTeht 5Q=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "30/10/2026",
+      "impacto": "médio",
+      "tags": [
+        "NFe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:32",
+      "primeira_vez_em": "2026-10-30T16:52:33"
+    },
+    {
+      "id": "391809188b7047d1",
+      "titulo": "Nota Técnica 2026.008 v1.02 - Publicada em 02/12/2026",
+      "resumo": "Divulga a criação de campos para o valor líquido do produto",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=rOcNQUi7Alw=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "02/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:32",
+      "primeira_vez_em": "2026-12-03T13:00:37"
+    },
+    {
+      "id": "8bcce2d42fae7330",
+      "titulo": "Nota Técnica 2026.006 v1.02 - Publicada em 02/12/2026",
+      "resumo": "Divulga especificação técnica para vinculação entre NF-e e transação financeira sujeita ao split payment",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=G/xTZsy3NEA=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "02/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NFe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:32",
+      "primeira_vez_em": "2026-12-03T13:00:37"
+    },
+    {
+      "id": "d022dbd4a680d79a",
+      "titulo": "Nota Técnica 2026.005 v1.01 - Publicada em 02/12/2026",
+      "resumo": "Atualizações para o Simples Nacional na NF-e e NFC-e.",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=zSgnErINMF8=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "02/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NFe",
+        "NT (Nota Técnica)",
+        "Simples Nacional"
+      ],
+      "coletado_em": "2026-12-21T19:59:32",
+      "primeira_vez_em": "2026-12-03T13:00:37"
+    },
+    {
+      "id": "b263c81c5b638fee",
+      "titulo": "Nota Técnica 2026.010 v.1.10 - Publicada em 07/12/2026",
+      "resumo": "Divulga modelo do Danfe(modelo 55) pra RTC",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=bKlqICSxX2g=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "07/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:32",
+      "primeira_vez_em": "2026-12-08T00:10:34"
+    },
+    {
+      "id": "64007d4dcc991ffe",
+      "titulo": "Nota Técnica 2026.011 v.1.00 - Publicada em 07/12/2026",
+      "resumo": "Divulga os eventos da Reforma Tributária do Consumo para NF-e/NFC-e",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=lCYgbVn2A/A=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "07/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "NFe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:32",
+      "primeira_vez_em": "2026-12-08T00:10:34"
+    },
+    {
+      "id": "382b8cf74a4966b2",
+      "titulo": "Nota Técnica 2025.002 v.1.61 - Publicada em 09/12/2026",
+      "resumo": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=YtdheW9Fohk=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "09/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "NFe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:32",
+      "primeira_vez_em": "2026-12-10T01:11:57"
+    },
+    {
+      "id": "13fb12fb09217327",
+      "titulo": "Nota Técnica 2026.013 v.1.00 - Publicada em 18/12/2026",
+      "resumo": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes ao Imposto Seletivo",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=BEIigWk JUg=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "18/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Imposto Seletivo",
+        "NFe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-21T19:59:32",
+      "primeira_vez_em": "2026-12-19T15:39:21"
+    },
+    {
+      "id": "777fa12f58e4e0b8",
+      "titulo": "Novo Enamed testa os limites da formação de médicos",
+      "resumo": "Novo Enamed testa os limites da formação de médicos",
+      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/novo-enamed-testa-os-limites-da-formacao-de-medicos",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-18T21:39:45Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:30",
+      "primeira_vez_em": "2026-12-19T15:39:18"
+    },
+    {
+      "id": "62223220585b6fec",
+      "titulo": "Jorge Seif destaca projetos nas áreas de saúde e segurança pública",
+      "resumo": "O senador Jorge Seif (PL-SC) apresentou nesta segunda-feira (21) um balanço da primeira metade de seu mandato no Senado. Em pronunciamento no Plenário, ele citou propostas nas áreas de saúde, segurança pública, proteção às famílias, pesca, aquicultura e turismo, além de cobrar investimentos federais nas rodovias de Santa Catarina. Na saúde, Seif lembrou o projeto de lei (PL) 3.539/2024, de sua autoria, que prevê validade de até 180 dias para pedidos de exames apresentados aos planos de saúde. Ele também destacou ter promovido, na Comissão de Direitos Humanos (CDH) do Senado, audiência pública sobre as restrições da Agência Nacional de Vigilância Sanitária (Anvisa) à importação de insumos usados na produção de medicamentos injetáveis para emagrecimento. De acordo com Seif, o objetivo foi cobrar critérios técnicos para as decisões da agência. Na segurança, o senador citou o PL 2.006/2026, de sua autoria, que busca combater o uso de contas bancárias em fraudes, e o PL 4.752/2025, do qual é coautor, que institui o marco legal da cibersegurança. Segundo ele, a proposta pretende proteger dados e recursos de pessoas, empresas e órgãos públicos, além de estruturas consideradas críticas, como os setores de energia e abastecimento de água. Seif agradeceu aos catarinenses pela confiança. — Tenho muitas coisas a me orgulhar na minha vida, mas, sem dúvida nenhuma, representar o estado de Santa Catarina neste Senado da República é, com certeza, a que mais me honra — afirmou.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/jorge-seif-destaca-projetos-nas-areas-de-saude-e-seguranca-publica",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-21T19:49:26Z",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:30",
+      "primeira_vez_em": "2026-12-21T19:59:30"
+    },
+    {
+      "id": "dbe430f8c36f4804",
+      "titulo": "Mourão alerta para cenário difícil em 2027",
+      "resumo": "O senador Hamilton Mourão (Republicanos-RS) alertou para um cenário difícil para o Brasil em 2027, com riscos relacionados à conjuntura internacional, à situação fiscal, à inflação e à segurança pública. Mourão fez o alerta nesta segunda-feira (21), durante pronunciamento em Plenário. Ao abordar o cenário internacional, Mourão mencionou a disputa entre Estados Unidos e China, a guerra entre Rússia e Ucrânia e os conflitos no Oriente Médio. Para ele, as tensões podem afetar o comércio, os preços do petróleo e os custos de transporte. O senador disse que que o Brasil deve adotar uma posição pragmática nas relações internacionais, sem alinhamento automático a nenhuma das potências. — O mundo é um campo de batalha hoje, e o Brasil tem de compreender que nós somos cardápio nesse campo de batalha — declarou. Na avaliação do senador, a situação fiscal também deve pressionar a economia no próximo ano. Ele ressaltou que a dívida pública do país supera R$ 11 trilhões, o equivalente, segundo seus cálculos, a R$ 51 mil a R$ 52 mil por brasileiro. Mourão criticou os gastos do governo e ressaltou que fatores como o preço do petróleo, o El Niño, mudanças na jornada de trabalho e o aumento das despesas públicas podem elevar a inflação e reduzir o crescimento econômico em 2027. Na área da segurança pública, ele cobrou medidas contra a atuação de facções criminosas e seu domínio de territórios. Mourão também criticou a atuação do Supremo Tribunal Federal (STF), questionando a aplicação das regras de dosimetria de penas nos processos ligados aos ataques aos Três Poderes que aconteceu em 8 de janeiro de 2023.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/mourao-alerta-para-cenario-dificil-em-2027",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-21T19:16:59Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:30",
+      "primeira_vez_em": "2026-12-21T19:59:30"
+    },
+    {
+      "id": "666ae1ab1383c56e",
+      "titulo": "Zenaide alerta para riscos dos agrotóxicos e cobra mais fiscalização",
+      "resumo": "A senadora Zenaide Maia (PSD-RN), em pronunciamento no Plenário nesta segunda-feira (21), alertou para os riscos dos agrotóxicos à saúde da população e defendeu o reforço da fiscalização sobre o uso desses produtos. A parlamentar citou dados do Ministério da Saúde que apontam 142,8 mil notificações de intoxicação por agrotóxicos entre 2015 e 2024, das quais 87,6 mil foram confirmadas. — Na medicina, a prevenção vale muito mais do que o remédio, e a saúde começa muito antes da porta do hospital: começa na água que se bebe, no ar que se respira, na comida que chega à mesa e nas condições de trabalho de quem produz — afirmou. Zenaide também criticou os benefícios fiscais concedidos ao setor de agrotóxicos e questionou o impacto dos incentivos sobre as contas públicas, diante dos gastos do Sistema Único de Saúde (SUS) com o tratamento de doenças relacionadas à exposição a essas substâncias. A senadora defendeu investimentos em pesquisa, assistência técnica e crédito rural para apoiar os produtores na adoção de práticas agrícolas que reduzam o uso de agrotóxicos. — Não basta apontar o dedo para o agricultor; o Estado precisa dar alternativa viável. Isso se constrói também com órgãos de fiscalização estruturados, monitoramento contínuo da água e dos alimentos nos estados e municípios, equipamentos de proteção adequada para quem lida com o produto e transparência total na rotulagem, porque informações claras também salvam vidas — declarou. A parlamentar lembrou a celebração, em 3 de dezembro, Dia Internacional da Luta contra os Agrotóxicos. A data foi instituída em memória ao desastre de Bhopal, na Índia, em 1984, quando o vazamento de uma fábrica de pesticida matou milhares de pessoas de imediato e deixou dezenas de milhares incapacitadas para o resto da vida.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/zenaide-alerta-para-riscos-dos-agrotoxicos-e-cobra-mais-fiscalizacao",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-21T19:02:41Z",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:30",
+      "primeira_vez_em": "2026-12-21T19:59:30"
+    },
+    {
+      "id": "5a3fcb9fe2c2ca8d",
+      "titulo": "Confira os destaques do Senado na área da saúde em 2026",
+      "resumo": "Um dos destaques da atuação do Senado na área da saúde, neste ano, foi a aprovação da aposentadoria diferenciada para agentes comunitários de saúde e agentes de combate às endemias. A Casa também aprovou propostas sobre tratamento contra o câncer, saúde da mulher, vacinação, urgências cardiovasculares, farmácias e supermercados, formação dos médicos e direitos dos pacientes, entre outras. Veja a seguir: Agentes de saúde A Proposta de Emenda à Constituição 14/2021 deu origem à Emenda Constitucional 140, que garante regras diferenciadas de aposentadoria para agentes comunitários de saúde e agentes de combate às endemias. A iniciativa recebeu parecer favorável do senador Irajá (PSD-TO). Promulgada em 16 de outubro deste ano, a emenda estabelece requisitos próprios de idade e tempo de contribuição. Também determina a regularização dos vínculos funcionais desses profissionais. Essas regras também valem para agentes indígenas de saúde e de saneamento. Câncer A Lei 15.379, sancionada em 6 de abril de 2026, incluiu a imunoterapia nos protocolos clínicos e nas diretrizes terapêuticas do câncer do Sistema Único de Saúde (SUS) quando esse tratamento se mostrar superior ou mais seguro que as opções tradicionais. Essa norma teve origem no Projeto de Lei (PL) 2.371/2021, que contou com parecer favorável da senadora Dra. Eudócia (PSDB-AL). Eudócia, por sua vez, é a autora do PL 2.718/2025, projeto de lei que prevê passe livre no transporte coletivo interestadual para pacientes em tratamento contra o câncer (quando o atendimento necessário não estiver disponível no estado de origem). O projeto de Eudócia está em análise na Comissão de Constituição e Justiça do Senado (CCJ), onde está sob a relatoria do senador Esperidião Amin (PP-SC). Saúde da mulher A Lei 15.493, de 2026, sancionada em 2 de setembro, prevê avaliações médicas completas e periódicas da saúde da mulher pelo SUS, além de ações de conscientização e prevenção. A norma entra em vigor em março do próximo ano. Essa norma é resultado do PL 1.799/2023, projeto de lei que recebeu parecer favorável da senadora Mara Gabrilli (PSD-SP). HPV e vacinas O Senado aprovou em maio o PL 3.907/2025, outro projeto de lei da senadora Dra. Eudócia, que inclui a vacina nonavalente para o HPV no calendário nacional de imunização (essa vacina protege contra nove tipos de vírus do HPV). A matéria — que contou com o parecer favorável da senadora Ana Paula Lobato (PSB-MA) — foi enviada à Câmara dos Deputados, onde ainda está em análise. Em setembro, o Senado instalou a Subcomissão Permanente de Acompanhamento do Desenvolvimento Científico e Tecnológico de Vacinas de Interesse Nacional. O grupo é presidido pelo senador Astronauta Marcos Pontes (PL-SP). Urgências cardiovasculares O atendimento de urgências cardiovasculares é o objeto da Lei 15.494, de 2026, sancionada em 2 de setembro passado. A norma, que entra em vigor em março do próximo ano, prevê protocolos de atendimento no SUS, inclusive com medidas para dissolver coágulos sanguíneos em unidades de pronto atendimento (UPAs). Essa lei teve origem no PL 5.972/2023, projeto que contou com o parecer favorável da senadora Mara Gabrilli. Farmácias em supermercados A Lei 15.357, de 2026, sancionada em 20 de março, autorizou a instalação de farmácias e drogarias dentro de supermercados. Elas devem funcionar em espaços exclusivos, cumprir as exigências sanitárias e manter um farmacêutico durante todo o expediente. A norma é resultado do PL 2.158/2023, projeto de lei do senador Efraim Filho (PL-PB) que recebeu parecer favorável do senador Humberto Costa (PT-PE). Direitos do paciente No dia 6 de abril foi sancionada a Lei 15.378, de 2026, que instituiu o Estatuto dos Direitos do Paciente. A norma teve origem no PL 2.242/2022, projeto de lei que recebeu parecer favorável de Humberto Costa. Essa lei assegura o respeito à autonomia, o acesso a informações sobre diagnóstico e tratamento, a proteção da privacidade e o consentimento informado, entre outros direitos. O estatuto define consentimento informado como a \"manifestação de vontade do paciente, livre de coerção externa ou de influência subjugante, sobre os cuidados à sua saúde, após ter sido informado, de forma clara, acessível e detalhada, sobre todos os aspectos relevantes acerca de seu diagnóstico, prognóstico, tratamento e cuidados em saúde\". Avaliação e fiscalização A Lei 15.527, de 2026, sancionada no início do mês passado, instituiu o Exame Nacional de Avaliação da Formação Médica (Enamed). A aprovação nessa prova será exigida para o exercício da profissão. A norma, que teve origem na Medida Provisória (MP) 1.370/2026, prevê a avaliação dos estudantes de medicina e dos respectivos cursos de graduação. Já a Lei 15.524, sancionada em 28 de setembro, instituiu a Estratégia Nacional de Controle e Avaliação da Qualidade da Assistência à Saúde prestada pela iniciativa privada. A norma estabelece mecanismos de avaliação e fiscalização periódicas dos serviços privados de saúde. Essa lei é resultado do PL 287/2024, projeto de lei do então senador Flávio Dino (hoje ministro do Supremo Tribunal Federal). O projeto recebeu parecer favorável do senador Veneziano Vital do Rêgo (MDB-PB). Política industrial Em 20 de julho foi sancionada a Lei 15.471, de 2026, que criou a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde (Ensceis). A norma teve origem no PL 2.583/2020, projeto de lei que contou com o parecer favorável do senador Rogério Carvalho (PT-SE). Em seu parecer, Rogério Carvalho destaca que essa iniciativa busca fortalecer a produção brasileira de medicamentos, vacinas, equipamentos e tecnologias para o setor de saúde, além de estimular a inovação e reduzir a dependência de produtos importados. Essa lei, destacou ele, \"serve como a base jurídica de uma política industrial que proporciona a sustentabilidade fiscal do SUS a longo prazo\". Denúncias em São Luís A Comissão de Direitos Humanos do Senado (CDH) aprovou a criação da Subcomissão Temporária de Apuração de Denúncias contra o Hospital da Criança Odorico Amaral de Matos, em São Luís (MA). A criação da subcomissão foi solicitada pelo senador Weverton (PDT-MA) por meio de um requerimento (REQ 109/2026 - CDH). O objetivo é apurar denúncias de negligência, superlotação e aumento de óbitos na unidade. A subcomissão aguarda instalação para o início de suas atividades.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/confira-os-destaques-do-senado-na-area-da-saude-em-2026",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-21T18:17:49Z",
+      "impacto": "alto",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-21T19:59:30",
+      "primeira_vez_em": "2026-12-21T19:59:30"
+    },
+    {
+      "id": "c6fae1e12256c0b2",
+      "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
+      "resumo": "Os incentivos fiscais à cultura, ao audiovisual e ao esporte ficarão fora da redução de benefícios tributários prevista na Lei Complementar 224, de 2025. A partir de 1º de janeiro de 2027, recursos destinados ao financiamento de projetos culturais também ficarão livres da cobrança do Imposto de Renda e da Contribuição Social sobre o Lucro Líquido (CSLL). As mudanças estão previstas na Lei Complementar 242, de 2026, sancionada pelo presidente da República, Luiz Inácio Lula da Silva, e publicada em edição extra do Diário Oficial da União (DOU) na sexta-feira (18). A norma também exclui esses recursos do cálculo da receita bruta para fins do Simples Nacional. O benefício se estende aos rendimentos de aplicações financeiras integralmente destinados à execução dos projetos. A remuneração dos responsáveis pelas atividades, no entanto, continua sujeita à tributação. Transporte aéreo No transporte aéreo regular de passageiros, as alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) serão as vigentes na data de confirmação da emissão da passagem. Em caso de remarcação, o valor original manterá a tributação. Já eventuais cobranças adicionais seguirão as alíquotas em vigor na data da cobrança. Outras medidas A lei também permite que empresas deduzam do Imposto de Renda e da CSLL receitas não operacionais decorrentes de investimentos de parceiros privados em projetos de transferência de tecnologia para o Sistema Único de Saúde (SUS). Na área da reciclagem, a norma adia o recolhimento do IBS e da CBS em determinadas operações de venda de resíduos sólidos e prestação de serviços por coletores beneficiados pela legislação. O texto também prevê que a União indenize as entidades beneficiárias da Copa do Mundo Feminina de 2027 pelos valores de CBS pagos em atividades diretamente ligadas à organização e à realização dos eventos oficiais.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-21T15:16:47Z",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "Simples Nacional"
+      ],
+      "coletado_em": "2026-12-21T19:59:30",
+      "primeira_vez_em": "2026-12-21T19:59:30"
+    },
+    {
+      "id": "7ce328cdee71e6d4",
+      "titulo": "Girão defende retomada da PEC do fim da reeleição",
+      "resumo": "Em pronunciamento no Plenário na sexta-feira (18), o senador Eduardo Girão (Novo-CE) defendeu a retomada da análise da Proposta de Emenda à Constituição (PEC 12/2022), que acaba com a reeleição para cargos do Executivo e estabelece mandatos de cinco anos, em vez dos atuais quatro. O parlamentar pediu a manutenção do texto aprovado pela Comissão de Constituição, Justiça e Cidadania (CCJ), que prevê mandatos de cinco anos também para deputados e senadores. Para Girão, a unificação das eleições permitiria reduzir os custos das campanhas e evitar a interrupção das atividades administrativas a cada dois anos. Ele também elogiou a retirada de pauta da proposta que poderia ampliar para dez anos o mandato dos senadores, medida que, em sua avaliação, representaria um privilégio. — Nós vamos ter um calendário único de eleições, acabar com esse negócio de parar o Brasil de dois em dois anos para fazer gastos de bilhões. São pelo menos R$ 6 bilhões que se gastam em cada eleição, fora a falta de planejamento, de previsibilidade daqueles gestores que estão se planejando. O Brasil vai ganhar com isso. Estavam querendo botar dez, a gente reduziu para cinco, e foi aprovado por unanimidade — declarou. Girão também criticou o aumento dos recursos destinados às emendas parlamentares no Orçamento de 2027, aprovado pelo Congresso Nacional na quinta-feira (17). A previsão é de R$ 68,7 bilhões para essas emendas. O senador afirmou que a distribuição dessas verbas pode servir como instrumento de negociação política e favorecer a permanência de parlamentares no poder, além de comprometer a independência do Legislativo na fiscalização do Executivo. — Moeda de troca, muitas vezes, compra de apoio político para nunca saírem do poder. Isso desequilibra o processo eleitoral! O Congresso não era para fazer isso, inclusive, eu também deixei sementes aqui que vão frutificar no tempo certo — afirmou.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/girao-defende-retomada-da-pec-do-fim-da-reeleicao",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-21T11:24:49Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:30",
+      "primeira_vez_em": "2026-12-21T19:59:30"
+    },
+    {
+      "id": "d45b5c4e097973f0",
+      "titulo": "Tesouro Nacional estima necessidade de R$ 2,17 trilhões para financiar o Governo Federal em 2027",
+      "resumo": "Plano Anual de Financiamento para o ano que vem foi divulgado nesta sexta-feira (18/12)",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-estima-necessidade-de-r-2-17-trilhoes-para-financiar-o-governo-federal-em-2027",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "18/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:26",
+      "primeira_vez_em": "2026-12-19T15:39:13"
+    },
+    {
+      "id": "5ebbe21628a5bd87",
+      "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
+      "resumo": "Em oito páginas de perguntas e respostas, o material explica o novo tributo federal, vigente a partir de 1º de janeiro de 2027, e leva o leitor direto ao artigo da lei que sustenta cada resposta",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "18/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-21T19:59:26",
+      "primeira_vez_em": "2026-12-19T15:39:13"
+    },
+    {
+      "id": "9f11042e96eaae7c",
+      "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 na terça-feira, 22/12",
+      "resumo": "Lote contempla 141 mil restituições, que somam R$ 498,5 milhões. O pagamento está previsto para o dia 30/12",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-na-terca-feira-22-12",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "18/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:26",
+      "primeira_vez_em": "2026-12-19T15:39:13"
+    },
+    {
+      "id": "0c8b2b59149f8615",
+      "titulo": "Receita Federal publica edital de concurso para a Carreira Tributária e Aduaneira",
+      "resumo": "O concurso público disponibiliza 146 vagas, sendo 30 para Auditor-Fiscal e 116 para Analista-Tributário",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "18/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:26",
+      "primeira_vez_em": "2026-12-19T15:39:13"
+    },
+    {
+      "id": "919789a33b4dd457",
+      "titulo": "Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público",
+      "resumo": "Nova edição do MCASP incorpora atualizações das normas contábeis nacionais e internacionais e será aplicada a partir de 2027, exceto benefícios a empregados, que entram em vigor em 2028",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "18/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:26",
+      "primeira_vez_em": "2026-12-19T15:39:13"
+    },
+    {
+      "id": "363a0c4b17a903a6",
+      "titulo": "Fazenda aprova novo regimento interno da Receita Federal",
+      "resumo": "Novo regimento interno começará a valer a partir de 30 de dezembro deste ano",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-aprova-novo-regimento-interno-da-receita-federal",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "18/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:26",
+      "primeira_vez_em": "2026-12-19T15:39:13"
+    },
+    {
+      "id": "3bc41815cfaf0cf0",
+      "titulo": "Receita Federal amplia lista de benefícios tributários da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi)",
+      "resumo": "Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria-dirbi-1",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "18/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "CBS"
+      ],
+      "coletado_em": "2026-12-21T19:59:26",
+      "primeira_vez_em": "2026-12-19T15:39:13"
+    },
+    {
+      "id": "375616e180901808",
+      "titulo": "Tesouro Nacional publica o calendário de divulgações para o ano que vem",
+      "resumo": "Confira as datas previstas para divulgação dos relatórios, boletins e decretos de responsabilidade do órgão em 2027",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-publica-o-calendario-de-divulgacoes-para-o-ano-que-vem",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "21/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:26",
+      "primeira_vez_em": "2026-12-21T19:59:26"
+    },
+    {
+      "id": "9ec0e58657cbea1c",
+      "titulo": "PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual",
+      "resumo": "Medida definida pela Portaria PGFN/MF nº 3.546/2026 agiliza o fim de processos sem perspectiva de recuperação",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "04/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:25",
+      "primeira_vez_em": "2026-12-04T19:30:37"
+    },
+    {
+      "id": "cfa0e5e6f38a03e1",
+      "titulo": "PGFN celebra acordo de R$ 271 milhões com Atlético Mineiro",
+      "resumo": "Negociação engloba pagamento de débitos inscritos em dívida ativa, garantia com bens reais e estende responsabilidade solidária da SAF a passivo de R$ 460 milhões",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-celebra-acordo-de-r-271-milhoes-com-atletico-mineiro",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "11/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:25",
+      "primeira_vez_em": "2026-12-12T03:51:29"
+    },
+    {
+      "id": "3d39309dfda783be",
+      "titulo": "Fazenda confirma permanência de Anelize Almeida à frente da PGFN",
+      "resumo": "Anúncio foi feito pelo futuro ministro Luiz Carlos Trabuco",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/fazenda-confirma-permanencia-de-anelize-almeida-a-frente-da-pgfn",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "11/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:25",
+      "primeira_vez_em": "2026-12-12T03:51:29"
+    },
+    {
+      "id": "55653e9ca5148c98",
+      "titulo": "Investigação da PGFN e órgãos estaduais leva à falência de empresa por fraude fiscal de R$ 150 milhões",
+      "resumo": "Atuação integrada comprovou esvaziamento patrimonial durante recuperação judicial",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/investigacao-da-pgfn-e-orgaos-estaduais-leva-a-falencia-de-empresa-por-fraude-fiscal-de-r-150-milhoes",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "15/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:25",
+      "primeira_vez_em": "2026-12-16T04:53:43"
+    },
+    {
+      "id": "ee52dbcde57130cf",
+      "titulo": "PGFN atualiza identidade visual do Regularize",
+      "resumo": "Comprei e Dívida Aberta já passaram pela atualização; Inscreve Fácil será o próximo",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-atualiza-identidade-visual-do-regularize",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "16/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:25",
+      "primeira_vez_em": "2026-12-17T16:59:51"
+    },
+    {
+      "id": "60f4958783d5e1d8",
+      "titulo": "Vitória da Fazenda Nacional contra fraudes na \"pejotização esportiva\" envolvendo ex-jogador Diego Ribas",
+      "resumo": "Atuação da PGFN reverte sentença ao comprovar salário disfarçado em contrato de imagem e intermediação sem prestação de serviço",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/vitoria-da-fazenda-nacional-contra-fraudes-na-pejotizacao-esportiva-envolvendo-ex-jogador-diego-ribas",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "17/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:25",
+      "primeira_vez_em": "2026-12-18T16:33:07"
+    },
+    {
+      "id": "54fc5b048e13d296",
+      "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "resumo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-21T19:59:21",
+      "primeira_vez_em": "2026-12-04T19:30:33"
+    },
+    {
+      "id": "adaabc48ea021ed2",
+      "titulo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
+      "resumo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
+      "link": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:21",
+      "primeira_vez_em": "2026-12-04T19:30:33"
+    },
+    {
+      "id": "87c2023c23028856",
+      "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+      "resumo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+      "link": "https://www.cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-21T19:59:21",
+      "primeira_vez_em": "2026-12-04T19:30:33"
+    },
+    {
+      "id": "7c65c63b8f0ac615",
+      "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+      "resumo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+      "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-21T19:59:21",
+      "primeira_vez_em": "2026-12-10T01:11:43"
+    },
+    {
+      "id": "d5fab31f65ca332f",
+      "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
+      "resumo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
+      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-21T19:59:21",
+      "primeira_vez_em": "2026-12-11T03:59:21"
+    },
+    {
+      "id": "f7ef59812be1bdc0",
+      "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+      "resumo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-21T19:59:21",
+      "primeira_vez_em": "2026-12-15T08:06:55"
+    },
+    {
+      "id": "713f0077a05e8d70",
+      "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+      "resumo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:21",
+      "primeira_vez_em": "2026-12-16T04:53:40"
+    },
+    {
+      "id": "f439f3c6dfebca40",
+      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "resumo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-21T19:59:21",
+      "primeira_vez_em": "2026-12-16T20:05:37"
+    },
+    {
+      "id": "3b95aa4ab1ecaac7",
+      "titulo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+      "resumo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+      "link": "https://www.cgibs.gov.br/mni",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS"
+      ],
+      "coletado_em": "2026-12-21T19:59:21",
+      "primeira_vez_em": "2026-12-20T15:54:10"
+    },
+    {
+      "id": "08398f1e2c89c97b",
+      "titulo": "Receita Federal disponibilizará a versão web da DITR 2026",
+      "resumo": "Serviço permite preencher, transmitir, retificar e consultar a Declaração do Imposto sobre a Propriedade Territorial Rural de forma on-line.",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-disponibilizara-a-versao-web-da-ditr-2026",
+      "fonte": "Receita Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-07-22T16:51:56Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:18",
+      "primeira_vez_em": "2026-09-17T15:42:58"
+    },
+    {
+      "id": "246d24ac1d0cd774",
+      "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
+      "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
+      "fonte": "Receita Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-07-20T19:54:16Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:18",
+      "primeira_vez_em": "2026-09-17T15:42:58"
+    },
+    {
+      "id": "e9c94fe04028caf1",
+      "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
+      "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco (UFPE), por meio do projeto Receita Cidadã e do programa Novos Passos.",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
+      "fonte": "Receita Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-10T19:10:40Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:18",
+      "primeira_vez_em": "2026-12-12T03:51:23"
+    },
+    {
+      "id": "607173e000fc3989",
+      "titulo": "Novidade: Link para o MOC Online",
+      "resumo": "Publicado por Coordenação Técnica do ENCAT",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3007",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "10/09/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:17",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "a9b85ebff2d35b2f",
+      "titulo": "Implantadas NTs 2026.002 em PRODUÇÃO na SVRS",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3005",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "31/08/2026",
+      "impacto": "médio",
+      "tags": [
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-21T19:59:17",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "74129502b829908e",
+      "titulo": "Implantada a regra de validação de exigencia de IBS e CBS no ambiente de homologação",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/2981",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "06/07/2026",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-21T19:59:17",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "e5fc5ae97dc8d1c2",
+      "titulo": "Lei Complementar 227 de 13 de Janeiro de 2026",
+      "resumo": "Publicado por Ajustes SINIEF",
+      "link": "http://www.in.gov.br/web/dou/-/lei-complementar-n-227-de-13-de-janeiro-de-2026-681157850",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "14/01/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-21T19:59:17",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "ea66422fa837639b",
+      "titulo": "Validações do Ambiente de Homologação da NT 2026.004",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3021",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "09/11/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)",
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-21T19:59:17",
+      "primeira_vez_em": "2026-11-09T21:11:37"
+    },
+    {
+      "id": "f98dbe728a9e01c3",
+      "titulo": "AVISO: Alteração em datas de implantação de Notas Técnicas",
+      "resumo": "Publicado por Comitê Gestor do IBS e Receita Federal do Brasil",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3022",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "12/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-21T19:59:17",
+      "primeira_vez_em": "2026-11-13T18:17:23"
+    },
+    {
+      "id": "93068d29698356a9",
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3023",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "04/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)",
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-21T19:59:17",
+      "primeira_vez_em": "2026-12-05T18:59:50"
     },
     {
       "id": "ce367a21f5e82a36",
@@ -456,62 +1606,6 @@ const RADAR_DADOS = {
       "tags": [],
       "coletado_em": "2026-12-20T15:56:18",
       "primeira_vez_em": "2026-12-17T17:01:32"
-    },
-    {
-      "id": "c837d526b1fd1598",
-      "titulo": "Nota Premiada Capixaba: confira os ganhadores do último sorteio de 2026",
-      "resumo": "Nota Premiada Capixaba: confira os ganhadores do último sorteio de 2026",
-      "link": "https://sefaz.es.gov.br/nota-premiada-capixaba-confira-os-ganhadores-do-ultimo-sorteio-de-2026",
-      "fonte": "SEFAZ ES",
-      "esfera": "estadual",
-      "uf": "ES",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:56:18",
-      "primeira_vez_em": "2026-12-18T16:34:47"
-    },
-    {
-      "id": "6cff987543c8c065",
-      "titulo": "DAE para pagamento de IPVA - boleto/pix",
-      "resumo": "DAE para pagamento de IPVA - boleto/pix",
-      "link": "https://servicos.ce.gov.br/catalogo-de-servicos/2426",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:55:59",
-      "primeira_vez_em": "2026-09-17T15:43:33"
-    },
-    {
-      "id": "4d16eb417e6f99c9",
-      "titulo": "Notícias IPVA 2027 terá redução média de 4,4% no Ceará; descontos podem chegar a 10% 18/12/2026 – 15h12",
-      "resumo": "Notícias IPVA 2027 terá redução média de 4,4% no Ceará; descontos podem chegar a 10% 18/12/2026 – 15h12",
-      "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "18/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:55:59",
-      "primeira_vez_em": "2026-10-09T11:06:21"
-    },
-    {
-      "id": "1f588e686ac5fd39",
-      "titulo": "Ver mais matérias especiais arrow_forward",
-      "resumo": "Ver mais matérias especiais arrow_forward",
-      "link": "https://www.ce.gov.br/sefaz/todas-noticias/?categoria=materias-especiais",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:55:59",
-      "primeira_vez_em": "2026-10-09T11:06:21"
     },
     {
       "id": "ad5b117b0c6ad2a7",
@@ -604,386 +1698,6 @@ const RADAR_DADOS = {
       "primeira_vez_em": "2026-12-20T15:54:38"
     },
     {
-      "id": "f3fce5f00b2dda14",
-      "titulo": "Nota Técnica 2026.001 v.1.00 - Publicada em 04/02/2026",
-      "resumo": "Divulga especificação técnica para vinculação entre DF-e e transação financeira sujeita ao split payment",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=uMPDzXnMsk4=",
-      "fonte": "NFGas - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "04/02/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:32",
-      "primeira_vez_em": "2026-09-17T15:43:13"
-    },
-    {
-      "id": "1c95e3cfa05a4c5c",
-      "titulo": "Nota Técnica 2026.002 v.1.01a - Publicada em 14/08/2026",
-      "resumo": "Nota Técnica 2026.002 v.1.01a - Publicada em 14/08/2026",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=yoV266/AUt0=",
-      "fonte": "NFCom - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "14/08/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:30",
-      "primeira_vez_em": "2026-09-17T15:43:13"
-    },
-    {
-      "id": "e6ac9f42c3114246",
-      "titulo": "Nota Técnica 2026.005 v1.00 - Publicada em 30/10/2026",
-      "resumo": "Atualizações para o Simples Nacional na NFCom.",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=MN1OY 44xXY=",
-      "fonte": "NFCom - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "30/10/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)",
-        "Simples Nacional"
-      ],
-      "coletado_em": "2026-12-20T15:54:30",
-      "primeira_vez_em": "2026-12-03T13:00:45"
-    },
-    {
-      "id": "77284a5831435b93",
-      "titulo": "Nota Técnica 2026.002 v.1.01 - Publicada em 01/08/2026",
-      "resumo": "Nota Técnica 2026.002 v.1.01 - Publicada em 01/08/2026",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=JXMz63INn4E=",
-      "fonte": "NF3e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "01/08/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:28",
-      "primeira_vez_em": "2026-09-17T15:43:12"
-    },
-    {
-      "id": "8edf3d8590ef2ea3",
-      "titulo": "Nota Técnica 2025.001 v.1.14a - Publicada em 12/03/2026",
-      "resumo": "Nota Técnica 2025.001 v.1.14a - Publicada em 12/03/2026",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=2zh6tdrFcGg=",
-      "fonte": "NF3e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "12/03/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:28",
-      "primeira_vez_em": "2026-09-17T15:43:12"
-    },
-    {
-      "id": "ddaabbaff7082b26",
-      "titulo": "Nota Técnica 2026.004 v.1.00 - Publicada em 01/10/2026",
-      "resumo": "Divulga alteração de leiaute e regras de validação",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=41v20jvOXhs=",
-      "fonte": "NF3e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "01/10/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:28",
-      "primeira_vez_em": "2026-10-30T16:52:36"
-    },
-    {
-      "id": "7d500fd98b3a838c",
-      "titulo": "Nota Técnica 2026.004 v1.01 - Publicada em 30/10/2026",
-      "resumo": "Valor Líquido do Produto na NF3e.",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=8THQ/UovR0U=",
-      "fonte": "NF3e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "30/10/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:28",
-      "primeira_vez_em": "2026-12-03T13:00:42"
-    },
-    {
-      "id": "a271f22fd8b60fbd",
-      "titulo": "Nota Técnica 2026.002 v.1.00 - Publicada em 10/06/2026",
-      "resumo": "Divulga alterações de leiaute e regras de validação",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=Wld322n6MEU=",
-      "fonte": "NFAg - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "10/06/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:25",
-      "primeira_vez_em": "2026-09-17T15:43:11"
-    },
-    {
-      "id": "c3ebc4e3910e68c9",
-      "titulo": "Nota Técnica 2026.001 v.1.01 - Publicada em 02/03/2026",
-      "resumo": "Divulga especificação técnica para vinculação entre DF-e e transação financeira sujeita ao split payment",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=MyOfjogTTIo=",
-      "fonte": "NFAg - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "02/03/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:25",
-      "primeira_vez_em": "2026-09-17T15:43:11"
-    },
-    {
-      "id": "cf3d354183a6412b",
-      "titulo": "Nota Técnica 2026.001 v.1.00 - Publicado em 04/02/2026",
-      "resumo": "Divulga especificação técnica para vinculação entre DF-e e transação financeira sujeita ao split payment",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=f9R6A 5SmSE=",
-      "fonte": "NFAg - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "04/02/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:25",
-      "primeira_vez_em": "2026-09-17T15:43:11"
-    },
-    {
-      "id": "c1366c3e91745dce",
-      "titulo": "Nota Técnica 2026.004 v.1.00 - Publicado em 01/10/2026",
-      "resumo": "Divulga alteração de leiaute e regras de validação",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=3GwSI9R8JIs=",
-      "fonte": "NFAg - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "01/10/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:25",
-      "primeira_vez_em": "2026-10-02T11:04:32"
-    },
-    {
-      "id": "e34bd541cdfcab47",
-      "titulo": "Nota Técnica 2026.004 v1.01 - Publicado em 30/10/2026",
-      "resumo": "Divulga alteração de leiaute e regras de validação",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=JfSmneST0Fc=",
-      "fonte": "NFAg - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "30/10/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:25",
-      "primeira_vez_em": "2026-10-30T16:52:35"
-    },
-    {
-      "id": "48a06d52fb5e99f9",
-      "titulo": "Nota Técnica 2026.004 v1.02 - Publicada em 02/12/2026",
-      "resumo": "Divulga alteração de leiaute e regras de validação",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=Oj1ZyxtN1ik=",
-      "fonte": "NFAg - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "02/12/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:25",
-      "primeira_vez_em": "2026-12-03T13:00:40"
-    },
-    {
-      "id": "12c3af8f5ccd9f28",
-      "titulo": "Nota Técnica 2026.002 v.1.11 - Publicada em 01/10/2026",
-      "resumo": "Operações de vendas presenciais e não presenciais com impressão do DANFE Simplificado Tipo 2",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=m8aACnFLK/Y=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "01/10/2026",
-      "impacto": "médio",
-      "tags": [
-        "NFe",
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:22",
-      "primeira_vez_em": "2026-10-02T11:04:31"
-    },
-    {
-      "id": "c9d1b0b003f0572b",
-      "titulo": "Nota Técnica NT2023.002_v1.02 - Publicada em 27/10/2026",
-      "resumo": "Eliminação da autorização assíncrona e dos serviços de inutilização.",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=DCFRgnlk4g8=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "27/10/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:22",
-      "primeira_vez_em": "2026-10-27T16:06:13"
-    },
-    {
-      "id": "f613b9d7c5d7894f",
-      "titulo": "Nota Técnica 2026.007 v1.11 - Publicada em 30/10/2026",
-      "resumo": "Regras de validação e atualiza regras existentes da NF-e/NFC-e para verificação dos cadastros na Lista Centralizada de Contribuintes da RFB (LCC-RFB) e no Cadastro Centralizado de Contribuintes (CCC).",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=HXzgTeht 5Q=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "30/10/2026",
-      "impacto": "médio",
-      "tags": [
-        "NFe",
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:22",
-      "primeira_vez_em": "2026-10-30T16:52:33"
-    },
-    {
-      "id": "391809188b7047d1",
-      "titulo": "Nota Técnica 2026.008 v1.02 - Publicada em 02/12/2026",
-      "resumo": "Divulga a criação de campos para o valor líquido do produto",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=rOcNQUi7Alw=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "02/12/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:22",
-      "primeira_vez_em": "2026-12-03T13:00:37"
-    },
-    {
-      "id": "8bcce2d42fae7330",
-      "titulo": "Nota Técnica 2026.006 v1.02 - Publicada em 02/12/2026",
-      "resumo": "Divulga especificação técnica para vinculação entre NF-e e transação financeira sujeita ao split payment",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=G/xTZsy3NEA=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "02/12/2026",
-      "impacto": "médio",
-      "tags": [
-        "NFe",
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:22",
-      "primeira_vez_em": "2026-12-03T13:00:37"
-    },
-    {
-      "id": "d022dbd4a680d79a",
-      "titulo": "Nota Técnica 2026.005 v1.01 - Publicada em 02/12/2026",
-      "resumo": "Atualizações para o Simples Nacional na NF-e e NFC-e.",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=zSgnErINMF8=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "02/12/2026",
-      "impacto": "médio",
-      "tags": [
-        "NFe",
-        "NT (Nota Técnica)",
-        "Simples Nacional"
-      ],
-      "coletado_em": "2026-12-20T15:54:22",
-      "primeira_vez_em": "2026-12-03T13:00:37"
-    },
-    {
-      "id": "b263c81c5b638fee",
-      "titulo": "Nota Técnica 2026.010 v.1.10 - Publicada em 07/12/2026",
-      "resumo": "Divulga modelo do Danfe(modelo 55) pra RTC",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=bKlqICSxX2g=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "07/12/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:22",
-      "primeira_vez_em": "2026-12-08T00:10:34"
-    },
-    {
-      "id": "64007d4dcc991ffe",
-      "titulo": "Nota Técnica 2026.011 v.1.00 - Publicada em 07/12/2026",
-      "resumo": "Divulga os eventos da Reforma Tributária do Consumo para NF-e/NFC-e",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=lCYgbVn2A/A=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "07/12/2026",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "NFe",
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:22",
-      "primeira_vez_em": "2026-12-08T00:10:34"
-    },
-    {
-      "id": "382b8cf74a4966b2",
-      "titulo": "Nota Técnica 2025.002 v.1.61 - Publicada em 09/12/2026",
-      "resumo": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=YtdheW9Fohk=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "09/12/2026",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "NFe",
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:22",
-      "primeira_vez_em": "2026-12-10T01:11:57"
-    },
-    {
-      "id": "13fb12fb09217327",
-      "titulo": "Nota Técnica 2026.013 v.1.00 - Publicada em 18/12/2026",
-      "resumo": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes ao Imposto Seletivo",
-      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=BEIigWk JUg=",
-      "fonte": "NF-e - Notas Técnicas",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "18/12/2026",
-      "impacto": "alto",
-      "tags": [
-        "Imposto Seletivo",
-        "NFe",
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-12-20T15:54:22",
-      "primeira_vez_em": "2026-12-19T15:39:21"
-    },
-    {
       "id": "0e61a45254432af9",
       "titulo": "Uso de carros voadores no transporte urbano avança no Senado",
       "resumo": "A Comissão de Infraestrutura (CI) aprovou na quarta-feira (16) substitutivo (texto alternativo) à proposta que estabelece normas para o uso de aeronaves elétricas de decolagem e pouso vertical no transporte urbano. O objetivo é ampliar as alternativas de deslocamento da população, especialmente nos grandes centros urbanos e regiões metropolitanas. O PL 743/2025 incorpora à legislação o conceito de mobilidade aérea avançada, definido como o deslocamento frequente de pessoas e cargas por via aérea, de forma integrada aos demais meios de transporte urbano. Do senador Esperidião Amin (PP-SC), o projeto foi aprovado em caráter terminativo com substitutivo apresentado pelo relator, senador Jaime Bagattoli (PL-RO). Caso não seja apresentado recurso para análise em Plenário, a matéria seguirá para votação na Câmara dos Deputados. Já aprovado pela Comissão de Constituição e Justiça (CCJ), a matéria altera quatro leis para para criar as bases legais para a regulamentação e a operação segura dessas aeronaves, as chamadas eVTOLs: Código Brasileiro de Aeronáutica (Lei 7.565, de 1986); Estatuto da Cidade (Lei 10.257, de 2001); a Política Nacional de Mobilidade Urbana (Lei 12.587, de 2012); Lei 10.636, de 2002, que regulamenta a aplicação dos recursos arrecadados com Contribuição de Intervenção no Domínio Econômico sobre combustíveis (Cide-Combustíveis) para criar as bases legais para a regulamentação e a operação segura dessas aeronaves, as chamadas eVTOLs. Para o relator, a mobilidade aérea avançada tende a incorporar ao transporte urbano novas aeronaves, infraestruturas e formas de operação. Sua introdução exige regras claras sobre segurança operacional, uso da infraestrutura aeronáutica, tráfego aéreo, responsabilidade dos exploradores e integração com o planejamento urbano e os demais modos de transporte. Ele argumentou que o texto supre as lacunas remanescentes sobre esse setor e remete o detalhamento técnico à regulamentação das autoridades competentes. — A existência de um marco jurídico previsível favorece o desenvolvimento, a certificação e a futura operação comercial dos produtos concebidos pela Embraer, pela Eve [empresa da Embraer que desenvolve os chamados carros voadores] e pelos demais integrantes da indústria aeronáutica nacional. O avanço tempestivo da regulamentação pode permitir que o Brasil converta sua experiência no setor em vantagem competitiva — complementou. Esperidião Amin declarou que a iniciativa não é uma decisão definitiva, mas se torna relevante por ser um “passo para o futuro”. Na avaliação dele, o projeto irá complementar a política de mobilidade sustentável no país. — É uma visão de futuro que acontece em muitos países já, inclusive na China. Operação sem piloto a bordo Uma das principais mudanças promovidas pelo substitutivo retira do Código Brasileiro de Aeronáutica a exigência de que o comandante esteja a bordo da aeronave. A medida abre caminho para operações autônomas ou remotamente pilotadas, que dependerão de regulamentação e do cumprimento das condições de segurança estabelecidas pelas autoridades aeronáuticas. A mudança não significa autorização imediata para o transporte de passageiros sem piloto a bordo. Caberá à Agência Nacional de Aviação Civil (Anac) definir as regras para esse tipo de operação, inclusive as condições para a transferência do comando entre profissionais durante o voo e para que um mesmo comandante opere mais de uma aeronave simultaneamente. O proprietário ou explorador continuará obrigado a designar um comandante. Os nomes do responsável pelo comando e dos eventuais tripulantes deverão constar do diário de bordo. O explorador também responderá por danos causados por aeronaves autônomas, inclusive quando terceiros assumirem seu controle. Vertiportos A proposta inclui no Código Brasileiro de Aeronáutica o conceito de vertiporto, definido como heliporto integrado ao sistema de mobilidade urbana. A União continuará responsável pela regulamentação da aviação civil e do tráfego aéreo, enquanto os municípios manterão as atribuições relacionadas à organização do espaço urbano e ao planejamento da mobilidade. Os estudos de impacto de vizinhança para a instalação de vertiportos deverão observar as diretrizes da regulamentação aeronáutica. A infraestrutura destinada à mobilidade aérea avançada e sua integração com outros meios de transporte também deverão ser consideradas nos planos municipais de mobilidade urbana. O texto estabelece prioridade para soluções de mobilidade aérea avançada que reduzam os impactos sociais e ambientais de sua operação nos centros urbanos. Exploração comercial O substitutivo retirou do projeto original o enquadramento dos serviços de mobilidade aérea avançada como transporte público coletivo. Com isso, os serviços aéreos continuarão classificados pelo Código Brasileiro de Aeronáutica como atividades econômicas de interesse público. Segundo Jaime Bagattoli, a classificação permite maior dinamismo à futura exploração comercial dos eVTOL. O relator observou que o marco legal do transporte público coletivo urbano considera esse serviço essencial, com itinerários e política tarifária fixados pelo poder público e prestação por empresas privadas condicionada a contrato precedido de licitação. Esse modelo seria incompatível com a proposta original, que previa autorização e liberdade de itinerários e preços. Bagattoli também destacou no parecer que um marco jurídico previsível pode favorecer o desenvolvimento, a certificação e a futura operação comercial de aeronaves produzidas pela Embraer, pela Eve e por outras empresas da indústria aeronáutica brasileira. Para o relator, a regulamentação poderá contribuir para que o país preserve sua competitividade em um mercado tecnológico ainda em formação. Recursos da Cide O texto inclui a redução do consumo de combustíveis aeronáuticos entre os objetivos dos programas de infraestrutura financiados com recursos da Cide-Combustíveis. As subemendas apresentadas por Jaime Bagattoli ajustam a proposta ao marco legal do transporte público coletivo urbano, aprovado em 2026. O objetivo, segundo ele, foi incluir a referência aos combustíveis aeronáuticos sem retirar da legislação a possibilidade de aplicação dos recursos da Cide no pagamento de subsídios às tarifas e na promoção da modicidade tarifária do transporte coletivo.",
@@ -998,20 +1712,6 @@ const RADAR_DADOS = {
       ],
       "coletado_em": "2026-12-20T15:54:20",
       "primeira_vez_em": "2026-12-18T16:33:12"
-    },
-    {
-      "id": "777fa12f58e4e0b8",
-      "titulo": "Novo Enamed testa os limites da formação de médicos",
-      "resumo": "Novo Enamed testa os limites da formação de médicos",
-      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/novo-enamed-testa-os-limites-da-formacao-de-medicos",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-12-18T21:39:45Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:20",
-      "primeira_vez_em": "2026-12-19T15:39:18"
     },
     {
       "id": "8626ffa52b265a97",
@@ -1077,109 +1777,6 @@ const RADAR_DADOS = {
       "primeira_vez_em": "2026-12-19T15:39:18"
     },
     {
-      "id": "d45b5c4e097973f0",
-      "titulo": "Tesouro Nacional estima necessidade de R$ 2,17 trilhões para financiar o Governo Federal em 2027",
-      "resumo": "Plano Anual de Financiamento para o ano que vem foi divulgado nesta sexta-feira (18/12)",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-estima-necessidade-de-r-2-17-trilhoes-para-financiar-o-governo-federal-em-2027",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "18/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:15",
-      "primeira_vez_em": "2026-12-19T15:39:13"
-    },
-    {
-      "id": "5ebbe21628a5bd87",
-      "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
-      "resumo": "Em oito páginas de perguntas e respostas, o material explica o novo tributo federal, vigente a partir de 1º de janeiro de 2027, e leva o leitor direto ao artigo da lei que sustenta cada resposta",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "18/12/2026",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "CBS"
-      ],
-      "coletado_em": "2026-12-20T15:54:15",
-      "primeira_vez_em": "2026-12-19T15:39:13"
-    },
-    {
-      "id": "9f11042e96eaae7c",
-      "titulo": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 na terça-feira, 22/12",
-      "resumo": "Lote contempla 141 mil restituições, que somam R$ 498,5 milhões. O pagamento está previsto para o dia 30/12",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-irpf-2026-na-terca-feira-22-12",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "18/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:15",
-      "primeira_vez_em": "2026-12-19T15:39:13"
-    },
-    {
-      "id": "0c8b2b59149f8615",
-      "titulo": "Receita Federal publica edital de concurso para a Carreira Tributária e Aduaneira",
-      "resumo": "O concurso público disponibiliza 146 vagas, sendo 30 para Auditor-Fiscal e 116 para Analista-Tributário",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "18/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:15",
-      "primeira_vez_em": "2026-12-19T15:39:13"
-    },
-    {
-      "id": "919789a33b4dd457",
-      "titulo": "Tesouro Nacional publica a 12ª edição do Manual de Contabilidade Aplicada ao Setor Público",
-      "resumo": "Nova edição do MCASP incorpora atualizações das normas contábeis nacionais e internacionais e será aplicada a partir de 2027, exceto benefícios a empregados, que entram em vigor em 2028",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "18/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:15",
-      "primeira_vez_em": "2026-12-19T15:39:13"
-    },
-    {
-      "id": "363a0c4b17a903a6",
-      "titulo": "Fazenda aprova novo regimento interno da Receita Federal",
-      "resumo": "Novo regimento interno começará a valer a partir de 30 de dezembro deste ano",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/fazenda-aprova-novo-regimento-interno-da-receita-federal",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "18/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:15",
-      "primeira_vez_em": "2026-12-19T15:39:13"
-    },
-    {
-      "id": "3bc41815cfaf0cf0",
-      "titulo": "Receita Federal amplia lista de benefícios tributários da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi)",
-      "resumo": "Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria-dirbi-1",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "18/12/2026",
-      "impacto": "alto",
-      "tags": [
-        "CBS"
-      ],
-      "coletado_em": "2026-12-20T15:54:15",
-      "primeira_vez_em": "2026-12-19T15:39:13"
-    },
-    {
       "id": "5caf12908744893d",
       "titulo": "Congresso Nacional aprova projeto de lei que fortalece a concorrência nos mercados digitais",
       "resumo": "Proposta elaborada pela equipe técnica do Ministério da Fazenda e com participação de diversas áreas do Governo amplia os instrumentos de defesa da concorrência",
@@ -1192,391 +1789,6 @@ const RADAR_DADOS = {
       "tags": [],
       "coletado_em": "2026-12-20T15:54:15",
       "primeira_vez_em": "2026-12-19T15:39:13"
-    },
-    {
-      "id": "9ec0e58657cbea1c",
-      "titulo": "PGFN encerra 145 mil ações de cobrança de dívidas da União na Justiça Estadual",
-      "resumo": "Medida definida pela Portaria PGFN/MF nº 3.546/2026 agiliza o fim de processos sem perspectiva de recuperação",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual",
-      "fonte": "PGFN",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "04/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:14",
-      "primeira_vez_em": "2026-12-04T19:30:37"
-    },
-    {
-      "id": "cfa0e5e6f38a03e1",
-      "titulo": "PGFN celebra acordo de R$ 271 milhões com Atlético Mineiro",
-      "resumo": "Negociação engloba pagamento de débitos inscritos em dívida ativa, garantia com bens reais e estende responsabilidade solidária da SAF a passivo de R$ 460 milhões",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-celebra-acordo-de-r-271-milhoes-com-atletico-mineiro",
-      "fonte": "PGFN",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "11/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:14",
-      "primeira_vez_em": "2026-12-12T03:51:29"
-    },
-    {
-      "id": "3d39309dfda783be",
-      "titulo": "Fazenda confirma permanência de Anelize Almeida à frente da PGFN",
-      "resumo": "Anúncio foi feito pelo futuro ministro Luiz Carlos Trabuco",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/fazenda-confirma-permanencia-de-anelize-almeida-a-frente-da-pgfn",
-      "fonte": "PGFN",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "11/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:14",
-      "primeira_vez_em": "2026-12-12T03:51:29"
-    },
-    {
-      "id": "55653e9ca5148c98",
-      "titulo": "Investigação da PGFN e órgãos estaduais leva à falência de empresa por fraude fiscal de R$ 150 milhões",
-      "resumo": "Atuação integrada comprovou esvaziamento patrimonial durante recuperação judicial",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/investigacao-da-pgfn-e-orgaos-estaduais-leva-a-falencia-de-empresa-por-fraude-fiscal-de-r-150-milhoes",
-      "fonte": "PGFN",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "15/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:14",
-      "primeira_vez_em": "2026-12-16T04:53:43"
-    },
-    {
-      "id": "ee52dbcde57130cf",
-      "titulo": "PGFN atualiza identidade visual do Regularize",
-      "resumo": "Comprei e Dívida Aberta já passaram pela atualização; Inscreve Fácil será o próximo",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-atualiza-identidade-visual-do-regularize",
-      "fonte": "PGFN",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "16/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:14",
-      "primeira_vez_em": "2026-12-17T16:59:51"
-    },
-    {
-      "id": "60f4958783d5e1d8",
-      "titulo": "Vitória da Fazenda Nacional contra fraudes na \"pejotização esportiva\" envolvendo ex-jogador Diego Ribas",
-      "resumo": "Atuação da PGFN reverte sentença ao comprovar salário disfarçado em contrato de imagem e intermediação sem prestação de serviço",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/vitoria-da-fazenda-nacional-contra-fraudes-na-pejotizacao-esportiva-envolvendo-ex-jogador-diego-ribas",
-      "fonte": "PGFN",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "17/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:14",
-      "primeira_vez_em": "2026-12-18T16:33:07"
-    },
-    {
-      "id": "54fc5b048e13d296",
-      "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-      "resumo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-      "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS",
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-12-20T15:54:10",
-      "primeira_vez_em": "2026-12-04T19:30:33"
-    },
-    {
-      "id": "adaabc48ea021ed2",
-      "titulo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
-      "resumo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
-      "link": "https://www.cgibs.gov.br/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:10",
-      "primeira_vez_em": "2026-12-04T19:30:33"
-    },
-    {
-      "id": "87c2023c23028856",
-      "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
-      "resumo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
-      "link": "https://www.cgibs.gov.br/plano-nacional-de-conformidade-tributaria-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-20T15:54:10",
-      "primeira_vez_em": "2026-12-04T19:30:33"
-    },
-    {
-      "id": "7c65c63b8f0ac615",
-      "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
-      "resumo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
-      "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS",
-        "CBS"
-      ],
-      "coletado_em": "2026-12-20T15:54:10",
-      "primeira_vez_em": "2026-12-10T01:11:43"
-    },
-    {
-      "id": "d5fab31f65ca332f",
-      "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
-      "resumo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
-      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-20T15:54:10",
-      "primeira_vez_em": "2026-12-11T03:59:21"
-    },
-    {
-      "id": "f7ef59812be1bdc0",
-      "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
-      "resumo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
-      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-20T15:54:10",
-      "primeira_vez_em": "2026-12-15T08:06:55"
-    },
-    {
-      "id": "713f0077a05e8d70",
-      "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-      "resumo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:10",
-      "primeira_vez_em": "2026-12-16T04:53:40"
-    },
-    {
-      "id": "f439f3c6dfebca40",
-      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-      "resumo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS",
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-12-20T15:54:10",
-      "primeira_vez_em": "2026-12-16T20:05:37"
-    },
-    {
-      "id": "3b95aa4ab1ecaac7",
-      "titulo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
-      "resumo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
-      "link": "https://www.cgibs.gov.br/mni",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS"
-      ],
-      "coletado_em": "2026-12-20T15:54:10",
-      "primeira_vez_em": "2026-12-20T15:54:10"
-    },
-    {
-      "id": "08398f1e2c89c97b",
-      "titulo": "Receita Federal disponibilizará a versão web da DITR 2026",
-      "resumo": "Serviço permite preencher, transmitir, retificar e consultar a Declaração do Imposto sobre a Propriedade Territorial Rural de forma on-line.",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-disponibilizara-a-versao-web-da-ditr-2026",
-      "fonte": "Receita Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-07-22T16:51:56Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:07",
-      "primeira_vez_em": "2026-09-17T15:42:58"
-    },
-    {
-      "id": "246d24ac1d0cd774",
-      "titulo": "Receita Federal informa parada programada do Sistema de Leilão Eletrônico",
-      "resumo": "Serviço ficará indisponível no dia 23 de julho de 2026, das 6h às 16h, para implantação do CNPJ Alfanumérico",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-informa-parada-programada-do-sistema-de-leilao-eletronico",
-      "fonte": "Receita Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-07-20T19:54:16Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:07",
-      "primeira_vez_em": "2026-09-17T15:42:58"
-    },
-    {
-      "id": "e9c94fe04028caf1",
-      "titulo": "Receita Federal viabiliza destinação de mais de 7 mil itens para ações sociais da UFPE em parceria com a Seap",
-      "resumo": "A Receita Federal e a Secretaria de Administração Penitenciária e Ressocialização de Pernambuco (Seap/PE) realizaram ontem (9) a destinação de mais de 7 mil itens à Universidade Federal de Pernambuco (UFPE), por meio do projeto Receita Cidadã e do programa Novos Passos.",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-viabiliza-destinacao-de-mais-de-7-mil-itens-para-acoes-sociais-da-ufpe-em-parceria-com-a-seap",
-      "fonte": "Receita Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-12-10T19:10:40Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:07",
-      "primeira_vez_em": "2026-12-12T03:51:23"
-    },
-    {
-      "id": "607173e000fc3989",
-      "titulo": "Novidade: Link para o MOC Online",
-      "resumo": "Publicado por Coordenação Técnica do ENCAT",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3007",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "10/09/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:06",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "a9b85ebff2d35b2f",
-      "titulo": "Implantadas NTs 2026.002 em PRODUÇÃO na SVRS",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3005",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "31/08/2026",
-      "impacto": "médio",
-      "tags": [
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-20T15:54:06",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "74129502b829908e",
-      "titulo": "Implantada a regra de validação de exigencia de IBS e CBS no ambiente de homologação",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/2981",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "06/07/2026",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS",
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-20T15:54:06",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "e5fc5ae97dc8d1c2",
-      "titulo": "Lei Complementar 227 de 13 de Janeiro de 2026",
-      "resumo": "Publicado por Ajustes SINIEF",
-      "link": "http://www.in.gov.br/web/dou/-/lei-complementar-n-227-de-13-de-janeiro-de-2026-681157850",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "14/01/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-20T15:54:06",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "ea66422fa837639b",
-      "titulo": "Validações do Ambiente de Homologação da NT 2026.004",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3021",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "09/11/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)",
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-20T15:54:06",
-      "primeira_vez_em": "2026-11-09T21:11:37"
-    },
-    {
-      "id": "f98dbe728a9e01c3",
-      "titulo": "AVISO: Alteração em datas de implantação de Notas Técnicas",
-      "resumo": "Publicado por Comitê Gestor do IBS e Receita Federal do Brasil",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3022",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "12/11/2026",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-20T15:54:06",
-      "primeira_vez_em": "2026-11-13T18:17:23"
-    },
-    {
-      "id": "93068d29698356a9",
-      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3023",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "04/12/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)",
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-20T15:54:06",
-      "primeira_vez_em": "2026-12-05T18:59:50"
     },
     {
       "id": "679b392f3fccd52c",
@@ -8202,235 +8414,6 @@ const RADAR_DADOS = {
       "tags": [],
       "coletado_em": "2026-11-22T18:09:02",
       "primeira_vez_em": "2026-11-20T18:55:10"
-    },
-    {
-      "id": "3c4c53772c467a58",
-      "titulo": "Publicado há 4 semanas 21 de Outubro de 2026 09:15 Nota Paraná Nota Paraná alerta: 39 prêmios de R$ 1 mil vencem em novembro e dezembro Compartilhe:",
-      "resumo": "Publicado há 4 semanas 21 de Outubro de 2026 09:15 Nota Paraná Nota Paraná alerta: 39 prêmios de R$ 1 mil vencem em novembro e dezembro Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Nota-Parana-alerta-39-premios-de-R-1-mil-vencem-em-novembro-e-dezembro",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-21T17:53:25",
-      "primeira_vez_em": "2026-10-21T15:46:35"
-    },
-    {
-      "id": "54f0b0bbc15e4dba",
-      "titulo": "Receita Federal disponibiliza API para emissão do Recolhimento como Adquirente (RAD)",
-      "resumo": "A solução viabiliza a automação dos processos relacionados ao RAD, reduzindo etapas operacionais e ampliando a eficiência na apropriação de créditos tributários",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-disponibiliza-api-para-emissao-do-recolhimento-como-adquirente-rad",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "17/11/2026",
-      "impacto": "médio",
-      "tags": [
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-11-20T18:55:06",
-      "primeira_vez_em": "2026-11-17T19:29:20"
-    },
-    {
-      "id": "423ba0acc4a9089f",
-      "titulo": "Estudo reúne subsídios para o encerramento humanizado de lixões e a transição para a economia circular",
-      "resumo": "Nota técnica elaborada pelo PromEC analisa desafios da gestão de resíduos sólidos no Brasil, reúne experiências nacionais e internacionais e apresenta recomendações para apoiar políticas públicas e soluções sustentáveis nos territórios",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/estudo-reune-subsidios-para-o-encerramento-humanizado-de-lixoes-e-a-transicao-para-a-economia-circular",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "17/11/2026",
-      "impacto": "baixo",
-      "tags": [
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-11-20T18:55:06",
-      "primeira_vez_em": "2026-11-17T19:29:20"
-    },
-    {
-      "id": "ec358868bb1d111d",
-      "titulo": "Receita Federal, Ministério Público e Polícia Federal miram grupo que movimentou R$ 11 bilhões em 2025",
-      "resumo": "Estão sendo cumpridos nesta quarta-feira (18/11) 59 mandados de busca e apreensão contra uma organização criminosa do ramo de apostas",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-ministerio-publico-e-policia-federal-miram-grupo-que-movimentou-r-11-bilhoes-em-2025",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "18/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-20T18:55:06",
-      "primeira_vez_em": "2026-11-18T19:11:13"
-    },
-    {
-      "id": "d57fe27f1872d223",
-      "titulo": "Receita Federal, MPF e PF deflagram operação Cash Out",
-      "resumo": "Investigação aponta que grupo empresarial teria utilizado estruturas nacionais e estrangeiras para exploração de apostas online, realização de operações financeiras internacionais e possível ocultação de receitas.",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-mpf-e-pf-deflagram-operacao-cash-out",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "18/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-20T18:55:06",
-      "primeira_vez_em": "2026-11-18T19:11:13"
-    },
-    {
-      "id": "51e1cfec6f06df55",
-      "titulo": "Prisma Fiscal de novembro projeta déficit de R$ 53,369 bilhões do Governo Central em 2026",
-      "resumo": "Levantamento foi divulgado na segunda-feira (16/11) pela Secretaria de Política Econômica do Ministério da Fazenda",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/prisma-fiscal-de-novembro-projeta-deficit-de-r-53-369-bilhoes-do-governo-central-em-2026",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "17/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-20T18:55:06",
-      "primeira_vez_em": "2026-11-18T19:11:13"
-    },
-    {
-      "id": "0cef82ae198a8bab",
-      "titulo": "Receita Federal e Comitê Gestor do IBS alinham implementação da Reforma Tributária e reforçam compromisso com a conformidade",
-      "resumo": "Reunião reforçou a atuação conjunta, o programa de conformidade tributária e a oferta de canais de orientação e suporte aos contribuintes",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-comite-gestor-do-ibs-alinham-implementacao-da-reforma-tributaria-e-reforcam-compromisso-com-a-conformidade",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "19/11/2026",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS"
-      ],
-      "coletado_em": "2026-11-20T18:55:06",
-      "primeira_vez_em": "2026-11-19T19:15:54"
-    },
-    {
-      "id": "6769e0a09d40cc52",
-      "titulo": "Receita Federal divulga quantidade de solicitações de opções pelo Simples Nacional e pelo regime regular do IBS e da CBS",
-      "resumo": "Foram registradas pelo menos 657 mil solicitações pelo Simples Nacional e quase 1,1 milhão pelo regime regular do IBS e da CBS",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-divulga-quantidade-de-solicitacoes-de-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "18/11/2026",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS",
-        "Simples Nacional"
-      ],
-      "coletado_em": "2026-11-20T18:55:06",
-      "primeira_vez_em": "2026-11-19T19:15:54"
-    },
-    {
-      "id": "2de9707b1aadc402",
-      "titulo": "Receita, CGIBS e CFC vão orientar sobre destaque de CBS/IBS em documentos fiscais",
-      "resumo": "Ação engloba cerca de 25 mil profissionais de contabilidade, que cumprem papel relevante na promoção da conformidade tributária",
-      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-cgibs-e-cfc-vao-orientar-sobre-destaque-de-cbs-ibs-em-documentos-fiscais",
-      "fonte": "Ministério da Fazenda",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "19/11/2026",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS"
-      ],
-      "coletado_em": "2026-11-20T18:55:06",
-      "primeira_vez_em": "2026-11-20T18:55:06"
-    },
-    {
-      "id": "c97b75bb2fc6fa0d",
-      "titulo": "Tributo a Elas grava podcast em homenagem às mulheres",
-      "resumo": "Episódio tratou da importância de estabelecer metas e estratégias para influenciar instituições",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2023/tributo-a-elas-grava-podcast-em-homenagem-as-mulheres",
-      "fonte": "PGFN",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "26/10/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-20T18:55:04",
-      "primeira_vez_em": "2026-10-26T17:03:20"
-    },
-    {
-      "id": "1da53999c2769877",
-      "titulo": "Atraso no processamento do débito automático exige atenção de contribuintes",
-      "resumo": "Aviso vale para débitos com parcelas vencendo em 30/10; veja como manter a negociação em dia",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/atraso-no-processamento-do-debito-automatico-exige-atencao-de-contribuintes",
-      "fonte": "PGFN",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "27/10/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-20T18:55:04",
-      "primeira_vez_em": "2026-10-28T16:52:50"
-    },
-    {
-      "id": "a97d34ebec391e64",
-      "titulo": "PGFN não terá atendimento nesta sexta-feira",
-      "resumo": "Ponto facultativo, celebrado no dia 28 de outubro, será transferido para dia 30",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/pgfn-nao-tera-atendimento-nesta-sexta-feira",
-      "fonte": "PGFN",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "27/10/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-20T18:55:04",
-      "primeira_vez_em": "2026-10-28T16:52:50"
-    },
-    {
-      "id": "dae67137aa14b7f9",
-      "titulo": "PGFN a favor da ciência",
-      "resumo": "Parecer elaborado pela Procuradoria garante imunidade tributária para fomentar pesquisa em universidades",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-a-favor-da-ciencia",
-      "fonte": "PGFN",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "28/10/2026",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-20T18:55:04",
-      "primeira_vez_em": "2026-10-29T17:11:23"
-    },
-    {
-      "id": "7268b4a834ca5548",
-      "titulo": "Retomado atendimento na unidade da PGFN em Maringá",
-      "resumo": "Atendimento havia sido suspenso devido às chuvas na região",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/unidade-da-pgfn-em-maringa-sem-atendimento-presencial",
-      "fonte": "PGFN",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "03/11/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-20T18:55:04",
-      "primeira_vez_em": "2026-11-04T18:20:08"
-    },
-    {
-      "id": "51cb81327da52f5e",
-      "titulo": "Publicado o Ato Técnico Conjunto RFB/CGIBS nº 7 aprovando a versão 1.01 da Nota Técnica 009 NFS-e e a Nota Técnica 010 da NFS-e Via",
-      "resumo": "Os documentos técnicos trazem mudanças no leiaute da nota fiscal de serviço para o IBS e a CBS, regras específicas para comércio exterior, condomínios e eventos, e o Evento de Manifestação do Adquirente da NFS-e Via",
-      "link": "https://www.gov.br/nfse/pt-br/noticias/publicado-o-ato-tecnico-conjunto-rfb-cgibs-no-7-aprovando-a-versao-1-01-da-nota-tecnica-009-nfs-e-e-a-nota-tecnica-010-da-nfs-e-via",
-      "fonte": "NFS-e Nacional (CGNFS-e)",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "09/10/2026",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS",
-        "NFSe",
-        "NT (Nota Técnica)"
-      ],
-      "coletado_em": "2026-11-20T18:55:03",
-      "primeira_vez_em": "2026-10-10T11:03:27"
     }
   ],
   "reforma": {
