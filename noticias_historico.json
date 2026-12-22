@@ -11,7 +11,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:17",
+      "coletado_em": "2026-12-22T17:46:31",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "a9b85ebff2d35b2f": {
@@ -27,7 +27,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-21T19:59:17",
+      "coletado_em": "2026-12-22T17:46:31",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "74129502b829908e": {
@@ -45,7 +45,7 @@
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-21T19:59:17",
+      "coletado_em": "2026-12-22T17:46:31",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "e5fc5ae97dc8d1c2": {
@@ -59,7 +59,7 @@
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:17",
+      "coletado_em": "2026-12-22T17:46:31",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "08398f1e2c89c97b": {
@@ -73,7 +73,7 @@
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:18",
+      "coletado_em": "2026-12-22T17:46:33",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "246d24ac1d0cd774": {
@@ -87,7 +87,7 @@
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:18",
+      "coletado_em": "2026-12-22T17:46:33",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "0c1964e9f04584db": {
@@ -219,7 +219,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:34",
+      "coletado_em": "2026-12-22T17:46:57",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "c3ebc4e3910e68c9": {
@@ -235,7 +235,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:34",
+      "coletado_em": "2026-12-22T17:46:57",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "cf3d354183a6412b": {
@@ -251,7 +251,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:34",
+      "coletado_em": "2026-12-22T17:46:57",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "77284a5831435b93": {
@@ -267,7 +267,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:35",
+      "coletado_em": "2026-12-22T17:46:59",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "8edf3d8590ef2ea3": {
@@ -283,7 +283,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:35",
+      "coletado_em": "2026-12-22T17:46:59",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "1c95e3cfa05a4c5c": {
@@ -299,7 +299,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:37",
+      "coletado_em": "2026-12-22T17:47:01",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "f3fce5f00b2dda14": {
@@ -315,7 +315,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:39",
+      "coletado_em": "2026-12-22T17:47:02",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "6cff987543c8c065": {
@@ -329,7 +329,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:00:39",
+      "coletado_em": "2026-12-22T17:48:20",
       "primeira_vez_em": "2026-09-17T15:43:33"
     },
     "f94584d6e23d07ae": {
@@ -345,7 +345,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T20:03:41",
+      "coletado_em": "2026-12-22T17:51:10",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "c4bd59e18d311f35": {
@@ -361,7 +361,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-21T20:03:41",
+      "coletado_em": "2026-12-22T17:51:10",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "ce7ddd9753d793fb": {
@@ -377,7 +377,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-21T20:03:43",
+      "coletado_em": "2026-12-22T17:51:11",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "da3b5c5a1cc32cf3": {
@@ -393,7 +393,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-21T20:03:43",
+      "coletado_em": "2026-12-22T17:51:11",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "be8638660c3332cb": {
@@ -407,7 +407,7 @@
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:03:44",
+      "coletado_em": "2026-12-22T17:51:13",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "5794323834606a06": {
@@ -423,7 +423,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-21T20:03:44",
+      "coletado_em": "2026-12-22T17:51:13",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "bc7500769f467d84": {
@@ -439,7 +439,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-21T20:03:44",
+      "coletado_em": "2026-12-22T17:51:13",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "552f0735a0423c26": {
@@ -453,7 +453,7 @@
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:03:46",
+      "coletado_em": "2026-12-22T17:51:14",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     "58e10eba2750e488": {
@@ -469,7 +469,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-21T20:03:47",
+      "coletado_em": "2026-12-22T17:51:16",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     "a4607235adf1b80f": {
@@ -485,7 +485,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-21T20:03:49",
+      "coletado_em": "2026-12-22T17:51:17",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     "b676f2adf3c22d0a": {
@@ -501,7 +501,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-21T20:03:50",
+      "coletado_em": "2026-12-22T17:51:19",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     "5af4c5ee52d4ce9c": {
@@ -515,7 +515,7 @@
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:03:52",
+      "coletado_em": "2026-12-22T17:51:20",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "a454d4d897b3839f": {
@@ -529,7 +529,7 @@
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:03:52",
+      "coletado_em": "2026-12-22T17:51:20",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "23085cc0899edc3f": {
@@ -543,7 +543,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:03:52",
+      "coletado_em": "2026-12-22T17:51:20",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "fd3d7b1235ebc490": {
@@ -559,7 +559,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-21T20:03:52",
+      "coletado_em": "2026-12-22T17:51:20",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "98a8cf0b506f52a9": {
@@ -573,7 +573,7 @@
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:03:52",
+      "coletado_em": "2026-12-22T17:51:20",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "7ce12346e4b886ec": {
@@ -587,7 +587,7 @@
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:03:52",
+      "coletado_em": "2026-12-22T17:51:20",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "2d256ec029c6add1": {
@@ -603,7 +603,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-21T20:03:54",
+      "coletado_em": "2026-12-22T17:51:23",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     "e31b387cddf7fd5d": {
@@ -617,7 +617,7 @@
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:03:56",
+      "coletado_em": "2026-12-22T17:51:25",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "c067fe8403247755": {
@@ -633,7 +633,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-21T20:03:56",
+      "coletado_em": "2026-12-22T17:51:25",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "4cb90c79835b4cd1": {
@@ -649,7 +649,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-21T20:03:57",
+      "coletado_em": "2026-12-22T17:51:26",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "485fb61a2a751098": {
@@ -663,7 +663,7 @@
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:03:57",
+      "coletado_em": "2026-12-22T17:51:26",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "0b1cf5b29af11e57": {
@@ -679,7 +679,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-21T20:03:57",
+      "coletado_em": "2026-12-22T17:51:26",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "e0eaa5a24d485f65": {
@@ -797,7 +797,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:32",
+      "coletado_em": "2026-12-22T17:46:55",
       "primeira_vez_em": "2026-10-02T11:04:31"
     },
     "6afe4e6cc35198ae": {
@@ -830,7 +830,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:34",
+      "coletado_em": "2026-12-22T17:46:57",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     "a7086811f0b75d7a": {
@@ -894,7 +894,7 @@
       "data_publicacao": "21/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:00:39",
+      "coletado_em": "2026-12-22T17:48:20",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1f588e686ac5fd39": {
@@ -908,7 +908,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:00:39",
+      "coletado_em": "2026-12-22T17:48:20",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1bd01ac5c48ef90c": {
@@ -986,7 +986,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:32",
+      "coletado_em": "2026-12-22T17:46:55",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     "f1f55e6a5414bb73": {
@@ -1086,7 +1086,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:32",
+      "coletado_em": "2026-12-22T17:46:55",
       "primeira_vez_em": "2026-10-30T16:52:33"
     },
     "c331ed445295693a": {
@@ -1155,7 +1155,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:34",
+      "coletado_em": "2026-12-22T17:46:57",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     "ddaabbaff7082b26": {
@@ -1171,7 +1171,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:35",
+      "coletado_em": "2026-12-22T17:46:59",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     "6b9079cf79ed3957": {
@@ -1187,7 +1187,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-21T20:03:43",
+      "coletado_em": "2026-12-22T17:51:11",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     "d2e13a6d9d9cb7d7": {
@@ -1237,7 +1237,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-21T20:04:01",
+      "coletado_em": "2026-12-22T17:51:31",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     "31cc03ec2cb09e32": {
@@ -1282,7 +1282,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-21T19:59:17",
+      "coletado_em": "2026-12-22T17:46:31",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     "467ddb5152fb2f50": {
@@ -1328,7 +1328,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-21T19:59:17",
+      "coletado_em": "2026-12-22T17:46:31",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     "0d76d57b3e694039": {
@@ -3847,7 +3847,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:32",
+      "coletado_em": "2026-12-22T17:46:55",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "8bcce2d42fae7330": {
@@ -3864,7 +3864,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:32",
+      "coletado_em": "2026-12-22T17:46:55",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "d022dbd4a680d79a": {
@@ -3882,7 +3882,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-21T19:59:32",
+      "coletado_em": "2026-12-22T17:46:55",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "48a06d52fb5e99f9": {
@@ -3898,7 +3898,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:34",
+      "coletado_em": "2026-12-22T17:46:57",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     "7d500fd98b3a838c": {
@@ -3914,7 +3914,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:35",
+      "coletado_em": "2026-12-22T17:46:59",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     "e6ac9f42c3114246": {
@@ -3931,7 +3931,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-21T19:59:37",
+      "coletado_em": "2026-12-22T17:47:01",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     "28b77a5d1fe5fa6b": {
@@ -4084,7 +4084,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-21T19:59:21",
+      "coletado_em": "2026-12-22T17:46:37",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "adaabc48ea021ed2": {
@@ -4098,7 +4098,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:21",
+      "coletado_em": "2026-12-22T17:46:37",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "87c2023c23028856": {
@@ -4114,7 +4114,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-21T19:59:21",
+      "coletado_em": "2026-12-22T17:46:37",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "9b63525329651863": {
@@ -4456,7 +4456,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-21T19:59:17",
+      "coletado_em": "2026-12-22T17:46:31",
       "primeira_vez_em": "2026-12-05T18:59:50"
     },
     "71654377b08ad95c": {
@@ -4905,7 +4905,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:32",
+      "coletado_em": "2026-12-22T17:46:55",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "64007d4dcc991ffe": {
@@ -4923,7 +4923,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:32",
+      "coletado_em": "2026-12-22T17:46:55",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "952c68f33cda2c6b": {
@@ -5326,7 +5326,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-21T19:59:21",
+      "coletado_em": "2026-12-22T17:46:37",
       "primeira_vez_em": "2026-12-10T01:11:43"
     },
     "dab0c0e3015ea1ed": {
@@ -5528,7 +5528,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:32",
+      "coletado_em": "2026-12-22T17:46:55",
       "primeira_vez_em": "2026-12-10T01:11:57"
     },
     "0fca59e0ac8de12d": {
@@ -5658,7 +5658,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-21T19:59:21",
+      "coletado_em": "2026-12-22T17:46:37",
       "primeira_vez_em": "2026-12-11T03:59:21"
     },
     "73fa0443ced691ee": {
@@ -6004,7 +6004,7 @@
       "data_publicacao": "2026-12-10T19:10:40Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:18",
+      "coletado_em": "2026-12-22T17:46:33",
       "primeira_vez_em": "2026-12-12T03:51:23"
     },
     "ee4aeaadac7a2992": {
@@ -6035,7 +6035,7 @@
       "data_publicacao": "11/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:25",
+      "coletado_em": "2026-12-22T17:46:41",
       "primeira_vez_em": "2026-12-12T03:51:29"
     },
     "3d39309dfda783be": {
@@ -6341,7 +6341,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-21T19:59:21",
+      "coletado_em": "2026-12-22T17:46:37",
       "primeira_vez_em": "2026-12-15T08:06:55"
     },
     "81810d5352311fb4": {
@@ -6839,7 +6839,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:21",
+      "coletado_em": "2026-12-22T17:46:37",
       "primeira_vez_em": "2026-12-16T04:53:40"
     },
     "55653e9ca5148c98": {
@@ -6853,7 +6853,7 @@
       "data_publicacao": "15/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:25",
+      "coletado_em": "2026-12-22T17:46:41",
       "primeira_vez_em": "2026-12-16T04:53:43"
     },
     "e6c39e5e36aeff62": {
@@ -7127,7 +7127,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-21T19:59:21",
+      "coletado_em": "2026-12-22T17:46:37",
       "primeira_vez_em": "2026-12-16T20:05:37"
     },
     "a5e532eabdea461d": {
@@ -7321,7 +7321,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-21T20:03:57",
+      "coletado_em": "2026-12-22T17:51:26",
       "primeira_vez_em": "2026-12-16T20:09:59"
     },
     "a48dae159f5b48d2": {
@@ -7352,7 +7352,7 @@
       "data_publicacao": "16/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:25",
+      "coletado_em": "2026-12-22T17:46:41",
       "primeira_vez_em": "2026-12-17T16:59:51"
     },
     "139b766d04efac45": {
@@ -7633,7 +7633,7 @@
       "data_publicacao": "17/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:25",
+      "coletado_em": "2026-12-22T17:46:41",
       "primeira_vez_em": "2026-12-18T16:33:07"
     },
     "6520cd2c58461c6e": {
@@ -7868,7 +7868,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:00:57",
+      "coletado_em": "2026-12-22T17:48:39",
       "primeira_vez_em": "2026-12-18T16:34:47"
     },
     "02a7947658b245dd": {
@@ -7882,7 +7882,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:01:31",
+      "coletado_em": "2026-12-22T17:49:01",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     "73e23192a0e1aec3": {
@@ -7896,7 +7896,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:01:31",
+      "coletado_em": "2026-12-22T17:49:01",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     "d45b5c4e097973f0": {
@@ -7910,7 +7910,7 @@
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:26",
+      "coletado_em": "2026-12-22T17:46:42",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     "5ebbe21628a5bd87": {
@@ -7927,7 +7927,7 @@
         "Reforma Tributária",
         "CBS"
       ],
-      "coletado_em": "2026-12-21T19:59:26",
+      "coletado_em": "2026-12-22T17:46:42",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     "9f11042e96eaae7c": {
@@ -7941,7 +7941,7 @@
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:26",
+      "coletado_em": "2026-12-22T17:46:42",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     "0c8b2b59149f8615": {
@@ -7955,7 +7955,7 @@
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:26",
+      "coletado_em": "2026-12-22T17:46:42",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     "919789a33b4dd457": {
@@ -7969,7 +7969,7 @@
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:26",
+      "coletado_em": "2026-12-22T17:46:42",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     "363a0c4b17a903a6": {
@@ -7983,7 +7983,7 @@
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:26",
+      "coletado_em": "2026-12-22T17:46:42",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     "3bc41815cfaf0cf0": {
@@ -8108,7 +8108,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-21T19:59:32",
+      "coletado_em": "2026-12-22T17:46:55",
       "primeira_vez_em": "2026-12-19T15:39:21"
     },
     "eb4d61fadeb2d591": {
@@ -8183,7 +8183,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-21T19:59:21",
+      "coletado_em": "2026-12-22T17:46:37",
       "primeira_vez_em": "2026-12-20T15:54:10"
     },
     "944a6b451f3913a4": {
@@ -8213,7 +8213,7 @@
       "data_publicacao": "21/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T19:59:26",
+      "coletado_em": "2026-12-22T17:46:42",
       "primeira_vez_em": "2026-12-21T19:59:26"
     },
     "62223220585b6fec": {
@@ -8411,8 +8411,247 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-21T20:00:57",
+      "coletado_em": "2026-12-22T17:48:39",
       "primeira_vez_em": "2026-12-21T20:00:57"
+    },
+    "b418cf847639bce7": {
+      "id": "b418cf847639bce7",
+      "titulo": "Perdão de dívidas do MEI pela PGFN será automático",
+      "resumo": "Benefício vale para contribuições previdenciárias vencidas até 13 de outubro de 2026",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "22/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-22T17:46:41",
+      "primeira_vez_em": "2026-12-22T17:46:41"
+    },
+    "5da6e3ad6d2ba470": {
+      "id": "5da6e3ad6d2ba470",
+      "titulo": "Portaria da PGFN suspende prazos de manifestação administrativa relacionados à dívida ativa da União e do FGTS",
+      "resumo": "Suspensão ocorre entre 20 de dezembro e 20 de janeiro e não interrompe o atendimento nem os serviços da Procuradoria",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/portaria-da-pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "21/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-22T17:46:41",
+      "primeira_vez_em": "2026-12-22T17:46:41"
+    },
+    "29608280fb8aef9e": {
+      "id": "29608280fb8aef9e",
+      "titulo": "Arrecadação das receitas federais em novembro soma R$ 253,9 bilhões, mostra levantamento da RFB",
+      "resumo": "Resultado representa alta nominal de 11,98% e real de 6,84% na comparação com o mesmo mês de 2025",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arrecadacao-das-receitas-federais-em-novembro-soma-r-253-9-bilhoes-mostra-levantamento-da-rfb",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "21/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-22T17:46:42",
+      "primeira_vez_em": "2026-12-22T17:46:42"
+    },
+    "593d0195596eafc0": {
+      "id": "593d0195596eafc0",
+      "titulo": "Veneziano defende mais investigações sobre Daniel Vorcaro e a influência das bets",
+      "resumo": "Ao discursar em Plenário nesta terça-feira (22), o senador Veneziano Vital do Rêgo (MDB-PB) cobrou a continuidade das investigações sobre Daniel Vorcaro e as bets — forma de apostas on-line que neste momento estão proibidas no país. Nesse contexto, ele criticou a influência de interesses privados sobre o Congresso e ressaltou que os mandatos parlamentares devem ser exercidos em benefício da população. Veneziano destacou a dimensão do escândalo com Daniel Vorcaro e o Banco Master, lembrando que isso afetou inclusive o Banco de Brasília (BRB), e reiterou que é necessário responsabilizar os culpados. — Não é admissível, não é compreensível que (...) sejamos convencidos de que nada acontecerá — protestou. Quanto às bets, o senador afirmou que parte dos recursos acumulados pelas empresas do setor foram usados para influenciar decisões legislativas. Ele defendeu a continuidade das investigações sobre as bets e enfatizou que esse tipo de aposta causou grandes prejuízos a muitas famílias.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/veneziano-defende-mais-investigacoes-sobre-daniel-vorcaro-e-a-influencia-das-bets",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-22T16:18:32Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-22T17:46:52",
+      "primeira_vez_em": "2026-12-22T17:46:52"
+    },
+    "6a3521d2204e57db": {
+      "id": "6a3521d2204e57db",
+      "titulo": "Em pronunciamento, Zequinha Marinho se despede do Senado",
+      "resumo": "O senador Zequinha Marinho (Pode-PA) fez um pronunciamento de despedida do Senado nesta terça-feira (22). Ele apresentou um balanço de sua atuação legislativa e destacou iniciativas voltadas ao desenvolvimento da Amazônia, à regularização fundiária, à infraestrutura, à produção rural e à proteção das famílias mais vulneráveis. Entre as ações que citou estão a destinação, por meio de emendas parlamentares, de R$ 72 milhões ao Pará durante a pandemia de covid-19 e a ampliação da tarifa social de energia elétrica, que, segundo ele, passou a beneficiar cerca de 1,2 milhão de famílias paraenses em 2021. Também mencionou a entrega de mais de 50 mil títulos de terra, a defesa do Fundeb e a criação do Pronaf Marajó, além do apoio a projetos como a Ferrogrão e a exploração de petróleo na Margem Equatorial. O senador também destacou sua atuação na Comissão de Agricultura e Reforma Agrária e sua participação na aprovação de medidas de valorização dos professores e de proteção da produção nacional. Marinho afirmou que, apesar de ter ampliado sua votação para 1.889.653 votos, não foi reeleito. Disse receber o resultado com serenidade e gratidão. — Não encerro minha missão com o povo paraense. Sou eterno devedor. Por isso, continuarei servindo ao meu Pará. Continuarei trabalhando pelo desenvolvimento do nosso estado, pela geração de empregos, pela atração de investimentos e pela melhoria da qualidade de vida de nossa população — declarou.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/em-pronunciamento-zequinha-marinho-se-despede-do-senado",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-22T15:38:53Z",
+      "impacto": "médio",
+      "tags": [
+        "SPED"
+      ],
+      "coletado_em": "2026-12-22T17:46:52",
+      "primeira_vez_em": "2026-12-22T17:46:52"
+    },
+    "179a8fad0bf083fa": {
+      "id": "179a8fad0bf083fa",
+      "titulo": "Girão cobra apuração de conflitos de interesse no futebol brasileiro",
+      "resumo": "O senador Eduardo Girão (Novo-CE) cobrou a apuração de possíveis conflitos de interesse envolvendo a fiscalização financeira dos clubes de futebol e a atuação de fundos de investimento. Em pronunciamento no Plenário nesta terça-feira (22), o parlamentar questionou os vínculos de César Grafietti, diretor da agência responsável pelo controle financeiro das equipes, com um fundo que concede empréstimos a clubes e uma consultoria contratada pelo Fortaleza para buscar investidores interessados na aquisição de parte da sociedade anônima do futebol (SAF). Para Girão, a atuação de um mesmo dirigente na fiscalização financeira, na concessão de crédito e na negociação de clubes pode comprometer a independência dessas atividades. Ele também questionou decisões da agência relacionadas ao Fortaleza e uma proposta de regra que prevê a perda de pontos para clubes em recuperação judicial. — A mesma pessoa aparece em três papéis ao mesmo tempo: juiz, credor e vendedor. Sim: juiz, credor e vendedor. O torcedor tem direito de achar isso, no mínimo, estranho — disse. Girão informou que encaminhou pedidos de esclarecimento à Comissão de Valores Mobiliários (CVM), ao Banco Central, à Polícia Federal e à Confederação Brasileira de Futebol (CBF). Ele pediu que os órgãos apurem os possíveis conflitos de interesse e esclareçam a origem dos recursos do Banco Master que, segundo o senador, teriam chegado ao futebol brasileiro. Caso as suspeitas sejam confirmadas, defendeu a instalação de uma comissão parlamentar de inquérito (CPI) para investigar o setor. — Quando poucas pessoas passam a ocupar ao mesmo tempo a cadeira de quem empresta dinheiro, de quem vende, de quem julga, e quando o dinheiro, cuja origem ainda está sob investigação, chega aos direitos dos clubes, o torcedor tem o direito de perguntar: isso é coincidência ou isso é uma engrenagem? São só negócios ou são possíveis conluios financeiros? Eu não estou afirmando nada, mas é assim, em silêncio, longe dos olhos do torcedor, que as máfias costumam nascer, e o futebol brasileiro não pode deixar que uma máfia se forme em torno dos seus clubes — afirmou.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/girao-cobra-apuracao-de-conflitos-de-interesse-no-futebol-brasileiro",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-22T15:32:28Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-22T17:46:52",
+      "primeira_vez_em": "2026-12-22T17:46:52"
+    },
+    "e2ad0ca195af9fb0": {
+      "id": "e2ad0ca195af9fb0",
+      "titulo": "Izalci cobra transparência sobre medidas para recuperar BRB",
+      "resumo": "O senador Izalci Lucas (PL-DF) cobrou transparência sobre os custos e os riscos da operação para recuperar o Banco de Brasília (BRB). Em pronunciamento nesta terça-feira (22), ele criticou pontos da medida provisória (MP 1.408/2026), que viabiliza um acordo entre a União e o Distrito Federal, e alertou para possíveis impactos sobre os recursos públicos, o Fundo Constitucional do Distrito Federal (FCDF) e a prestação de serviços à população. Segundo o senador, a MP prevê a criação de uma empresa pública pelo governo do DF, que assumirá obrigações do BRB relacionadas principalmente a depósitos judiciais e administrativos, precatórios e requisições de pequeno valor. Em contrapartida, o GDF receberá ativos provenientes de operações do banco com instituições do conglomerado do Banco Master. Na avaliação do senador, a transferência de ativos não assegura o equilíbrio financeiro do BRB. Se os bens recebidos não forem suficientes para cobrir os compromissos, afirmou, o DF poderá ter de arcar com a diferença. O senador anunciou que pretende apresentar emendas à MP para estabelecer garantias de proteção aos recursos do FCDF e mecanismos de transparência sobre os valores recuperados, as obrigações pagas e os empréstimos contratados. Ele afirmou ser favorável à preservação do BRB e à proteção dos depositantes, mas ressaltou que a recuperação do banco não pode interromper a apuração de eventuais irregularidades. — Defender o BRB não significa aceitar que a população do Distrito Federal tenha de pagar uma conta sem sequer conhecer o seu verdadeiro tamanho [...]. Defender Brasília é defender o seu patrimônio, as suas instituições, os seus servidores e, principalmente, o futuro da sua população — declarou.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/izalci-cobra-transparencia-sobre-medidas-para-recuperar-brb",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-22T15:25:02Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-22T17:46:52",
+      "primeira_vez_em": "2026-12-22T17:46:52"
+    },
+    "21b0e2f1f2f33d20": {
+      "id": "21b0e2f1f2f33d20",
+      "titulo": "Senado amplia instrumentos de combate à violência contra a mulher em 2026",
+      "resumo": "A Pesquisa Nacional de Violência contra a Mulher de 2025, conduzida pelo DataSenado, aponta que 3,7 milhões de brasileiras sofreram violência doméstica ou familiar nos 12 meses anteriores ao levantamento. Em 71% dos casos, havia outras pessoas presentes durante as agressões. Entre as testemunhas, 70% eram crianças, em geral filhos das vítimas. Os dados evidenciam o alcance da violência doméstica para além das mulheres diretamente agredidas e reforçam a necessidade de medidas de prevenção e proteção que considerem crianças e adolescentes. Em 2026, o Senado aprovou propostas para monitorar agressores, proteger os dependentes das vítimas, melhorar o atendimento às mulheres e combater novas formas de violência, inclusive no ambiente digital. As iniciativas fazem parte de um esforço mais amplo de enfrentamento ao feminicídio. Em fevereiro, os Poderes Executivo, Legislativo e Judiciário firmaram o Pacto Nacional Brasil Contra o Feminicídio, com o compromisso de articular ações de prevenção, proteção às mulheres e responsabilização dos agressores. Na avaliação da consultora legislativa Maria da Conceição Lima Alves, as medidas aprovadas em 2026 aprofundam a abordagem da Lei Maria da Penha, que desde 2006 prevê ações de prevenção, assistência às mulheres e intervenção sobre a conduta dos agressores. Segundo ela, o desafio é criar mecanismos para efetivar essas diretrizes. A líder da Bancada Feminina, senadora Professora Dorinha Seabra (União-TO), afirma que o Senado avançou na legislação, mas ressalta que ainda é preciso garantir orçamento e estrutura para que as leis sejam cumpridas, especialmente nos pequenos municípios. Ela chama a atenção para a situação das crianças que perdem as mães em casos de feminicídio e para a disseminação de discursos de ódio entre os jovens. — Precisamos agir antes que a violência chegue ao feminicídio. A perseguição, as ameaças pelas redes sociais e o uso dos filhos como instrumento de chantagem já são formas de violência que exigem uma resposta do Estado — disse à Agência Senado. Entre as iniciativas estão leis já sancionadas e projetos aprovados pelo Senado que ainda dependem de análise da Câmara. Monitoramento e medidas protetivas Uma das mudanças foi a Lei 15.383, de 2026, que estabelece a monitoração eletrônica como medida protetiva autônoma nos casos de violência doméstica e familiar. A norma permite que a Justiça determine o uso de tornozeleira pelo agressor e prevê o fornecimento de dispositivo de alerta à vítima para avisá-la sobre a aproximação dele. A monitoração deve ser priorizada quando houver risco iminente à integridade física ou psicológica da mulher ou descumprimento de medida protetiva anterior. O levantamento do Observatório da Mulher contra a Violência (OMV), feito pelo Senado e divulgado em dezembro, evidencia a importância do acompanhamento das medidas protetivas. Em 18 unidades da Federação, os programas informaram não ter registrado casos de feminicídio entre as mulheres acompanhadas por pelo menos um mecanismo de proteção, como tornozeleiras eletrônicas, dispositivos de alerta ou patrulhas especializadas. Para a consultora Maria da Conceição, o acompanhamento é fundamental para que o Estado não se limite a determinar o afastamento do agressor, mas também fiscalize o cumprimento da decisão e possa agir para evitar novas agressões. — Não basta determinar que o agressor mantenha distância da mulher. É preciso fiscalizar o cumprimento dessa determinação e permitir uma intervenção que não dependa exclusivamente de uma nova denúncia da vítima — explicou à Agência Senado. A Lei 15.409, de 2026, criou o Cadastro Nacional de Pessoas Condenadas por Violência contra a Mulher, destinado a centralizar informações sobre condenações que antes ficavam dispersas entre órgãos de segurança pública. A norma prevê o compartilhamento de dados sobre pessoas condenadas definitivamente por crimes como feminicídio, estupro, lesão corporal, perseguição e violência psicológica. Vicaricídio A violência vicária passou a integrar as formas de violência doméstica e familiar previstas na Lei Maria da Penha. A Lei 15.384, de 2026, originada do PL 3.880/2024, aprovado no Senado em março, reconhece como violência doméstica e familiar a prática de agressões contra filhos, familiares ou pessoas próximas com o objetivo de causar sofrimento à mulher. A norma tipificou o vicaricídio, caracterizado pelo assassinato de descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da mulher, com a finalidade específica de causar a ela sofrimento, punição ou controle. O crime é considerado hediondo e tem pena de 20 a 40 anos de reclusão. Ouvida pela Agência Senado, a presidente da Comissão de Direitos Humanos (CDH), senadora Damares Alves (Republicanos-DF), cita a monitoração eletrônica e o reconhecimento da violência vicária como avanços na proteção das mulheres. Ela lembra que a violência não começa necessariamente com agressões físicas. Humilhações, ameaças, chantagens pela internet e o uso dos filhos para atingir a vítima precisam ser reconhecidos e enfrentados. Para a senadora, a proteção deve alcançar ainda as crianças que vivem em ambientes violentos e aquelas que ficam órfãs após o feminicídio. Mais proteção e prazo para as vítimas A Lei 15.438, de 2026, ampliou de seis para 12 meses o prazo para que a vítima apresente queixa ou representação contra o agressor nos casos de violência doméstica e familiar em que a legislação exige essa iniciativa. A contagem começa quando a mulher toma conhecimento de quem praticou o crime. Também entrou em vigor a Lei 15.380, de 2026, que estabelece que a audiência judicial para confirmar a retratação só poderá ser marcada se a vítima deixar expressa o desejo de se retratar, por escrito ou oralmente, antes do recebimento da denúncia. A medida busca evitar pressões para que a mulher desista de prosseguir com o processo. O atendimento às vítimas de violência sexual foi objeto de mudança. A Lei 15.516, de 2026, instituiu o Protocolo Intersetorial de Atendimento e Resposta Integrada em Situações de Violência, que orienta a atuação de profissionais de saúde e segurança pública nos casos de estupro e outras formas de violência física contra mulheres, crianças, adolescentes e pessoas em situação de vulnerabilidade. A norma estabelece o encaminhamento imediato da vítima a uma unidade de saúde quando o primeiro atendimento for feito por profissional de segurança pública, além de regras para atendimento médico, preservação de provas e realização de perícias. Prevê ainda capacitação dos profissionais para evitar a revitimização. A proteção dos filhos de mulheres vítimas de violência doméstica avançou. O PL 2.613/2024, aprovado pela CDH em julho, prevê medidas relacionadas à guarda de dependentes menores, à prestação de alimentos e a ações de família. O projeto recebeu um substitutivo (texto alternativo) e segue para análise da Comissão de Constituição e Justiça (CCJ). Em dezembro, a CDH aprovou o PL 1.985/2026, que estabelece um protocolo nacional obrigatório de atendimento humanizado às mulheres vítimas de violência doméstica e familiar. A proposta prevê acolhimento em ambiente seguro e reservado, respeito às decisões da mulher e capacitação dos profissionais da rede de proteção. O texto foi aprovado em decisão final e poderá seguir à Câmara dos Deputados, caso não haja recurso para votação no Plenário. Damares ressalta que a aprovação de leis precisa ser acompanhada de estrutura para garantir sua aplicação. Ela defende mais recursos, delegacias preparadas e uma rede de proteção capaz de atender mulheres em situação de risco. — Não adianta termos leis maravilhosas se elas não forem efetivamente aplicadas. Uma mulher ameaçada de morte não pode esperar pela burocracia do Estado — declarou à Agência Senado. Misoginia e violência digital A discriminação e os ataques contra mulheres no ambiente virtual estiveram em debate no Senado. Em março, o Plenário aprovou o PL 896/2023, que inclui a misoginia entre os crimes de preconceito ou discriminação, com pena de dois a cinco anos de prisão e multa. O texto define misoginia como conduta que exteriorize ódio ou aversão às mulheres. A proposta, da senadora Ana Paula Lobato (PSB-MA), foi aprovada na forma de substitutivo apresentado pela senadora Soraya Thronicke (Podemos-MS) e encaminhada à Câmara dos Deputados. Já o PL 1.033/2025, de autoria de Soraya, propõe aumentar as penas para crimes de violência digital contra mulheres, como cyberbullying, perseguição virtual, violência psicológica, invasão de dispositivos, assédio sexual e divulgação não autorizada de imagens íntimas. O texto prevê que a Justiça determine a retirada de conteúdos da internet em até 24 horas após a comunicação, sob pena de multa diária. Aprovado pela CDH em março, com emendas do relator, senador Styvenson Valentim (PSDB-RN), o projeto aguarda análise da CCJ. Soraya destaca que as redes sociais e a inteligência artificial ampliaram as possibilidades de constranger, perseguir e chantagear mulheres. Ferramentas de inteligência artificial permitem criar imagens íntimas falsas a partir de fotografias publicadas na internet, causando danos à reputação, à vida profissional e à saúde emocional das vítimas. Na avaliação da senadora, a legislação deve prever de penas mais rigorosas, compatíveis com o impacto desses crimes na vida das mulheres. — Há uma desproporção entre a gravidade de determinadas condutas e a punição prevista na legislação. Hoje, quem faz uma montagem para inserir uma pessoa em uma cena íntima de nudez ou de caráter sexual está sujeito a uma pena de seis meses a um ano de detenção e multa. É uma punição muito branda diante das consequências desse ato — disse à Agência Senado. A parlamentar alerta para a disseminação de discursos misóginos entre jovens. Para ela, influenciadores usam temas como autoestima, relacionamentos e sucesso para propagar ideias de inferioridade das mulheres, enquanto lucram com cursos e mentorias. A senadora defende que escolas e famílias abordem temas como consentimento, privacidade e responsabilidade, e que as plataformas respondam pela circulação desse tipo de conteúdo. Maria da Conceição observa que o enfrentamento da violência digital não deve se limitar à responsabilização dos indivíduos. Segundo ela, é necessário considerar também as estruturas tecnológicas e econômicas que favorecem a disseminação de conteúdos misóginos e permitem que pessoas lucrem com esse tipo de material.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/senado-amplia-instrumentos-de-combate-a-violencia-contra-a-mulher-em-2026",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-22T13:06:55Z",
+      "impacto": "alto",
+      "tags": [
+        "Prazo/Obrigação",
+        "Multa/Penalidade"
+      ],
+      "coletado_em": "2026-12-22T17:46:52",
+      "primeira_vez_em": "2026-12-22T17:46:52"
+    },
+    "2323e8b394f7818d": {
+      "id": "2323e8b394f7818d",
+      "titulo": "Magno Malta relembra CPI da Pedofilia e destaca mudanças na legislação",
+      "resumo": "Em pronunciamento no Plenário na segunda-feira (21), o senador Magno Malta (PL-ES) relembrou sua atuação como presidente da CPI da Pedofilia, instalada em 2008, e destacou mudanças na legislação para combater o abuso e a exploração sexual de crianças e adolescentes. O parlamentar citou a Lei 11.829, de 2008, que alterou o Estatuto da Criança e do Adolescente (ECA) e passou a criminalizar a aquisição, a posse e o armazenamento de material pornográfico infantil. Também mencionou a Lei Joanna Maranhão, que estabelece que o prazo de prescrição dos crimes sexuais contra crianças e adolescentes começa a ser contado quando a vítima completa 18 anos, salvo se a ação penal já tiver sido proposta. Malta também destacou a Lei 13.441, de 2017, que autorizou a infiltração de agentes policiais na internet para investigar crimes contra a dignidade sexual de crianças e adolescentes. Segundo o senador, a medida ampliou os instrumentos de investigação da Polícia Federal e das polícias estaduais. Durante a CPI, ele relatou investigações em diferentes estados e mencionou casos envolvendo autoridades, empresários e representantes religiosos. — Foi aqui que criamos a Lei da Infiltração. Se hoje a Polícia Federal e as polícias estaduais fazem operações contra crimes cibernéticos, é por causa dessas duas leis. Essas duas leis juntas possibilitam essas ações no Brasil, de crimes cibernéticos — disse.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/magno-malta-relembra-cpi-da-pedofilia-e-destaca-mudancas-na-legislacao",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-22T12:48:41Z",
+      "impacto": "médio",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-22T17:46:52",
+      "primeira_vez_em": "2026-12-22T17:46:52"
+    },
+    "96f15dd5f853fa48": {
+      "id": "96f15dd5f853fa48",
+      "titulo": "Pagamento em janeiro exige atenção às regras tributárias da virada do ano",
+      "resumo": "Empresas precisam distinguir operações realizadas em dezembro, pagamentos em janeiro e receitas recebidas nos meses seguintes",
+      "link": "https://jornalcontabil.com.br/noticia/pagamento-em-janeiro-exige-atencao-as-regras-tributarias-da-virada-do-ano/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 22 Dec 2026 17:08:04 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-22T17:47:08",
+      "primeira_vez_em": "2026-12-22T17:47:08"
+    },
+    "150238ae452f76c4": {
+      "id": "150238ae452f76c4",
+      "titulo": "Reforma Tributária: a nota fiscal não termina quando é autorizada",
+      "resumo": "Durante muito tempo, a emissão de uma nota fiscal representou, na prática, uma das últimas etapas de uma operação comercial. A venda acontecia, o documento era emitido, os tributos eram registrados e a informação seguia para escrituração e apuração. Já com a Reforma Tributária, essa dinâmica começa a ganhar outra dimensão. A nota fiscal continua […]",
+      "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-a-nota-fiscal-nao-termina-quando-e-autorizada/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 22 Dec 2026 15:57:43 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária"
+      ],
+      "coletado_em": "2026-12-22T17:47:08",
+      "primeira_vez_em": "2026-12-22T17:47:08"
+    },
+    "a364b9ef4cba36fa": {
+      "id": "a364b9ef4cba36fa",
+      "titulo": "Competência fechada tem que ficar fechada (agora o fisco vê a reabertura)",
+      "resumo": "Com a DeRE, reabrir um mês deixa de ser um ajuste interno. A declaração tem evento próprio para reabertura, e cada correção feita depois do fechamento passa a ter efeito em três obrigações ao mesmo tempo.",
+      "link": "https://jornalcontabil.com.br/noticia/competencia-fechada-tem-que-ficar-fechada-agora-o-fisco-ve-a-reabertura/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 22 Dec 2026 15:23:43 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-22T17:47:08",
+      "primeira_vez_em": "2026-12-22T17:47:08"
+    },
+    "e1846da5a9fa2a58": {
+      "id": "e1846da5a9fa2a58",
+      "titulo": "Reforma Tributária: quem se preparou agora paga a conta do adiamento?",
+      "resumo": "Trabalho feito não se perde, mas a transição pode gerar custos extras",
+      "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-quem-se-preparou-agora-paga-a-conta-do-adiamento/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 22 Dec 2026 15:02:55 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária"
+      ],
+      "coletado_em": "2026-12-22T17:47:08",
+      "primeira_vez_em": "2026-12-22T17:47:08"
+    },
+    "75904fd72d774705": {
+      "id": "75904fd72d774705",
+      "titulo": "Imposto Seletivo: nova tabela exige atenção de contadores em 2027",
+      "resumo": "Informe Técnico 2026.004 apresenta classificações tributárias, códigos de situação e relação de produtos sujeitos ao novo imposto",
+      "link": "https://jornalcontabil.com.br/noticia/imposto-seletivo-nova-tabela-exige-atencao-de-contadores-em-2027/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 22 Dec 2026 14:15:25 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Imposto Seletivo"
+      ],
+      "coletado_em": "2026-12-22T17:47:08",
+      "primeira_vez_em": "2026-12-22T17:47:08"
+    },
+    "8ddcbf49b1887d23": {
+      "id": "8ddcbf49b1887d23",
+      "titulo": "Empresas podem errar nos impostos retidos se ignorarem novas regras",
+      "resumo": "Nova instrução da Receita Federal altera regras de IRRF e CSLL entre empresas. Contadores precisam revisar pagamentos",
+      "link": "https://jornalcontabil.com.br/noticia/empresas-podem-errar-nos-impostos-retidos-se-ignorarem-novas-regras/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 22 Dec 2026 13:11:38 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-22T17:47:08",
+      "primeira_vez_em": "2026-12-22T17:47:08"
+    },
+    "d2f2db553d9beb86": {
+      "id": "d2f2db553d9beb86",
+      "titulo": "Espírito Santo encerra 2026 com contas equilibradas, R$ 7 bilhões em caixa e recorde em investimentos",
+      "resumo": "Espírito Santo encerra 2026 com contas equilibradas, R$ 7 bilhões em caixa e recorde em investimentos",
+      "link": "https://sefaz.es.gov.br/espirito-santo-encerra-2026-com-contas-equilibradas-r-7-bilhoes-em-caixa-e-recorde-em-investimentos",
+      "fonte": "SEFAZ ES",
+      "esfera": "estadual",
+      "uf": "ES",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-22T17:48:39",
+      "primeira_vez_em": "2026-12-22T17:48:39"
     }
   }
 }
