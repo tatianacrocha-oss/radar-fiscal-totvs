@@ -1,5 +1,5 @@
 const RADAR_DADOS = {
-  "geradoEm": "2026-12-23T17:49:19",
+  "geradoEm": "2026-12-24T17:38:27",
   "noticias": [
     {
       "id": "609f3786f63814cd",
@@ -14,7 +14,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-23T17:49:19",
+      "coletado_em": "2026-12-24T17:38:26",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     {
@@ -30,7 +30,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-23T17:49:14",
+      "coletado_em": "2026-12-24T17:38:22",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -44,7 +44,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:49:14",
+      "coletado_em": "2026-12-24T17:38:22",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -60,7 +60,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-23T17:49:14",
+      "coletado_em": "2026-12-24T17:38:22",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -76,7 +76,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-23T17:49:14",
+      "coletado_em": "2026-12-24T17:38:22",
       "primeira_vez_em": "2026-12-16T20:09:59"
     },
     {
@@ -90,7 +90,7 @@ const RADAR_DADOS = {
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:49:12",
+      "coletado_em": "2026-12-24T17:38:20",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -106,7 +106,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-23T17:49:12",
+      "coletado_em": "2026-12-24T17:38:20",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -122,7 +122,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-23T17:49:11",
+      "coletado_em": "2026-12-24T17:38:19",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     {
@@ -136,7 +136,7 @@ const RADAR_DADOS = {
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:49:08",
+      "coletado_em": "2026-12-24T17:38:16",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -150,7 +150,7 @@ const RADAR_DADOS = {
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:49:08",
+      "coletado_em": "2026-12-24T17:38:16",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -164,7 +164,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:49:08",
+      "coletado_em": "2026-12-24T17:38:16",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -180,7 +180,7 @@ const RADAR_DADOS = {
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-23T17:49:08",
+      "coletado_em": "2026-12-24T17:38:16",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -194,7 +194,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:49:08",
+      "coletado_em": "2026-12-24T17:38:16",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -208,7 +208,7 @@ const RADAR_DADOS = {
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:49:08",
+      "coletado_em": "2026-12-24T17:38:16",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -224,7 +224,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-23T17:49:05",
+      "coletado_em": "2026-12-24T17:38:14",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     {
@@ -240,7 +240,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-23T17:49:04",
+      "coletado_em": "2026-12-24T17:38:12",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     {
@@ -256,7 +256,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-23T17:49:02",
+      "coletado_em": "2026-12-24T17:38:10",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     {
@@ -270,7 +270,7 @@ const RADAR_DADOS = {
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:49:00",
+      "coletado_em": "2026-12-24T17:38:09",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     {
@@ -284,7 +284,7 @@ const RADAR_DADOS = {
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:48:59",
+      "coletado_em": "2026-12-24T17:38:07",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -300,7 +300,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-23T17:48:59",
+      "coletado_em": "2026-12-24T17:38:07",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -316,7 +316,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-23T17:48:59",
+      "coletado_em": "2026-12-24T17:38:07",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -332,7 +332,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-23T17:48:57",
+      "coletado_em": "2026-12-24T17:38:06",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -348,7 +348,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-23T17:48:57",
+      "coletado_em": "2026-12-24T17:38:06",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -364,7 +364,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-23T17:48:57",
+      "coletado_em": "2026-12-24T17:38:06",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     {
@@ -380,7 +380,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-23T17:48:55",
+      "coletado_em": "2026-12-24T17:38:04",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -396,8 +396,152 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-23T17:48:55",
+      "coletado_em": "2026-12-24T17:38:04",
       "primeira_vez_em": "2026-09-17T15:44:31"
+    },
+    {
+      "id": "a3c81df26f68e684",
+      "titulo": "17:51 Notícias em Destaque Agente de Ouvidoria da Sefa recebe reconhecimento da CGE na categoria Agente de Transparência Compartilhe:",
+      "resumo": "17:51 Notícias em Destaque Agente de Ouvidoria da Sefa recebe reconhecimento da CGE na categoria Agente de Transparência Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Agente-de-Ouvidoria-da-Sefa-recebe-reconhecimento-da-CGE-na-categoria-Agente-de",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:36:38",
+      "primeira_vez_em": "2026-11-28T18:38:50"
+    },
+    {
+      "id": "894019a17df6e318",
+      "titulo": "08:46 Cidadania fiscal Fazenda participa de reuniões nacionais de Educação Fiscal em Fortaleza Compartilhe:",
+      "resumo": "08:46 Cidadania fiscal Fazenda participa de reuniões nacionais de Educação Fiscal em Fortaleza Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-participa-de-reunioes-nacionais-de-Educacao-Fiscal-em-Fortaleza",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:36:38",
+      "primeira_vez_em": "2026-11-28T18:38:50"
+    },
+    {
+      "id": "45fdc391a99ff02f",
+      "titulo": "15:21 Notícias em Destaque Fazenda e Receita Estadual do Paraná facilitam atendimento ao cidadão paranaense e oferecem mais de 250 serviços digitais. Compartilhe:",
+      "resumo": "15:21 Notícias em Destaque Fazenda e Receita Estadual do Paraná facilitam atendimento ao cidadão paranaense e oferecem mais de 250 serviços digitais. Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-e-Receita-Estadual-do-Parana-facilitam-atendimento-ao-cidadao-paranaense-e-oferecem",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:36:38",
+      "primeira_vez_em": "2026-12-05T19:02:54"
+    },
+    {
+      "id": "7cc77375b007a0af",
+      "titulo": "12:32 IPVA Com menor IPVA do Brasil, 3,4 milhões de veículos estão com o imposto quitado no Paraná Compartilhe:",
+      "resumo": "12:32 IPVA Com menor IPVA do Brasil, 3,4 milhões de veículos estão com o imposto quitado no Paraná Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Com-menor-IPVA-do-Brasil-34-milhoes-de-veiculos-estao-com-o-imposto-quitado-no-Parana",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:36:38",
+      "primeira_vez_em": "2026-12-05T19:02:54"
+    },
+    {
+      "id": "728dfbeae84dba12",
+      "titulo": "10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
+      "resumo": "10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Fundo-Estrategico-do-Parana-conquista-2o-lugar-no-31o-Premio-Nacional-de-Financas-Publicas",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:36:38",
+      "primeira_vez_em": "2026-12-11T04:02:13"
+    },
+    {
+      "id": "76f8dbe2eac0658c",
+      "titulo": "16:30 Geral Estado pagará 13º salário em 16 de dezembro e folha mensal no dia 30 Compartilhe:",
+      "resumo": "16:30 Geral Estado pagará 13º salário em 16 de dezembro e folha mensal no dia 30 Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Estado-pagara-13o-salario-em-16-de-dezembro-e-folha-mensal-no-dia-30",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:36:38",
+      "primeira_vez_em": "2026-12-11T04:02:13"
+    },
+    {
+      "id": "8396bc6614b5cfcd",
+      "titulo": "16:06 Nota Paraná Nota Paraná: mais de R$ 108 milhões em créditos expiraram por falta de saque em 2026 Compartilhe:",
+      "resumo": "16:06 Nota Paraná Nota Paraná: mais de R$ 108 milhões em créditos expiraram por falta de saque em 2026 Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Nota-Parana-mais-de-R-108-milhoes-em-creditos-expiraram-por-falta-de-saque-em-2026",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:36:38",
+      "primeira_vez_em": "2026-12-15T08:09:59"
+    },
+    {
+      "id": "9a31331ebf56f33a",
+      "titulo": "14:55 Notícias em Destaque Paraná Competitivo atraiu mais de R$ 80,5 bilhões em investimentos entre 2019 e 2026 Compartilhe:",
+      "resumo": "14:55 Notícias em Destaque Paraná Competitivo atraiu mais de R$ 80,5 bilhões em investimentos entre 2019 e 2026 Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Parana-Competitivo-atraiu-mais-de-R-805-bilhoes-em-investimentos-entre-2019-e-2026",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:36:38",
+      "primeira_vez_em": "2026-12-24T17:36:38"
+    },
+    {
+      "id": "f28b895e80159cd9",
+      "titulo": "10:12 Receita Estadual Paraná disponibiliza sistema para emissão da Nota Fiscal Eletrônica de Bens Imóveis Compartilhe:",
+      "resumo": "10:12 Receita Estadual Paraná disponibiliza sistema para emissão da Nota Fiscal Eletrônica de Bens Imóveis Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Parana-disponibiliza-sistema-para-emissao-da-Nota-Fiscal-Eletronica-de-Bens-Imoveis",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [
+        "NFe"
+      ],
+      "coletado_em": "2026-12-24T17:36:38",
+      "primeira_vez_em": "2026-12-24T17:36:38"
+    },
+    {
+      "id": "7334b050ddfdd40e",
+      "titulo": "10:36 Contabilidade Paraná contribui para estudos sobre reequilíbrio de contratos na Reforma Tributária Compartilhe:",
+      "resumo": "10:36 Contabilidade Paraná contribui para estudos sobre reequilíbrio de contratos na Reforma Tributária Compartilhe:",
+      "link": "https://www.fazenda.pr.gov.br/Noticia/Parana-contribui-para-estudos-sobre-reequilibrio-de-contratos-na-Reforma-Tributaria",
+      "fonte": "SEFAZ PR",
+      "esfera": "estadual",
+      "uf": "PR",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária"
+      ],
+      "coletado_em": "2026-12-24T17:36:38",
+      "primeira_vez_em": "2026-12-24T17:36:38"
     },
     {
       "id": "02a7947658b245dd",
@@ -410,7 +554,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:46:26",
+      "coletado_em": "2026-12-24T17:35:51",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     {
@@ -424,7 +568,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:46:26",
+      "coletado_em": "2026-12-24T17:35:51",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     {
@@ -438,7 +582,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:45:31",
+      "coletado_em": "2026-12-24T17:34:41",
       "primeira_vez_em": "2026-12-18T16:34:47"
     },
     {
@@ -452,7 +596,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:45:31",
+      "coletado_em": "2026-12-24T17:34:41",
       "primeira_vez_em": "2026-12-21T20:00:57"
     },
     {
@@ -466,8 +610,400 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-23T17:45:31",
+      "coletado_em": "2026-12-24T17:34:41",
       "primeira_vez_em": "2026-12-22T17:48:39"
+    },
+    {
+      "id": "6cff987543c8c065",
+      "titulo": "DAE para pagamento de IPVA - boleto/pix",
+      "resumo": "DAE para pagamento de IPVA - boleto/pix",
+      "link": "https://servicos.ce.gov.br/catalogo-de-servicos/2426",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:34:22",
+      "primeira_vez_em": "2026-09-17T15:43:33"
+    },
+    {
+      "id": "4d16eb417e6f99c9",
+      "titulo": "Notícias Centro de Memória da Fazenda recebe alunos para debate sobre tributação no Brasil e nos EUA 21/12/2026 – 10h01",
+      "resumo": "Notícias Centro de Memória da Fazenda recebe alunos para debate sobre tributação no Brasil e nos EUA 21/12/2026 – 10h01",
+      "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "21/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:34:22",
+      "primeira_vez_em": "2026-10-09T11:06:21"
+    },
+    {
+      "id": "1f588e686ac5fd39",
+      "titulo": "Ver mais matérias especiais arrow_forward",
+      "resumo": "Ver mais matérias especiais arrow_forward",
+      "link": "https://www.ce.gov.br/sefaz/todas-noticias/?categoria=materias-especiais",
+      "fonte": "SEFAZ CE",
+      "esfera": "estadual",
+      "uf": "CE",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:34:22",
+      "primeira_vez_em": "2026-10-09T11:06:21"
+    },
+    {
+      "id": "97c9fc474d7baec8",
+      "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
+      "resumo": "Resumo executivo Este artigo aprofunda o tema Como Abrir Empresa, CNAE e Fator R para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas diretamente vinculadas ao assunto. O objetivo é entregar clareza normativa, governança, tabelas objetivas e respostas diretas para SEO e GEO. 1. Diagnóstico, contexto regulatório e leitura […]",
+      "link": "https://jornalcontabil.com.br/noticia/como-abrir-empresa-cnae-fator-r/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 24 Dec 2026 17:24:27 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:33:09",
+      "primeira_vez_em": "2026-12-24T17:33:09"
+    },
+    {
+      "id": "8eaf1c6dd2065b94",
+      "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
+      "resumo": "Resumo executivo Este artigo aprofunda o tema CNPJ Técnico e Reforma Tributária (CBS/IBS) para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas diretamente vinculadas ao assunto. O objetivo é entregar clareza normativa, governança, tabelas objetivas e respostas diretas para SEO e GEO. 1. Diagnóstico, contexto regulatório e leitura de […]",
+      "link": "https://jornalcontabil.com.br/noticia/cnpj-tecnico-reforma-tributaria-2027/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 24 Dec 2026 17:02:47 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-24T17:33:09",
+      "primeira_vez_em": "2026-12-24T17:33:09"
+    },
+    {
+      "id": "9944a9e3841b4cc4",
+      "titulo": "Confraternização da empresa: quem responde por acidentes e problemas na festa?",
+      "resumo": "Acidentes, brigas e situações de assédio durante eventos corporativos podem gerar processos trabalhistas",
+      "link": "https://jornalcontabil.com.br/noticia/confraternizacao-da-empresa-quem-responde-por-acidentes-e-problemas-na-festa/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 24 Dec 2026 16:18:19 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:33:09",
+      "primeira_vez_em": "2026-12-24T17:33:09"
+    },
+    {
+      "id": "9b0fd554cd2f935f",
+      "titulo": "Compras pela internet disparam no Natal e crescem oito vezes mais que nas lojas físicas",
+      "resumo": "Levantamento da Visa aponta alta de 21,2% nos gastos do comércio eletrônico brasileiro durante a temporada de festas",
+      "link": "https://jornalcontabil.com.br/noticia/compras-pela-internet-disparam-no-natal-e-crescem-oito-vezes-mais-que-nas-lojas-fisicas/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 24 Dec 2026 15:05:35 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:33:09",
+      "primeira_vez_em": "2026-12-24T17:33:09"
+    },
+    {
+      "id": "696444f97bff7e45",
+      "titulo": "Inflação deve continuar pesando no bolso em 2027. O que pode ficar mais caro?",
+      "resumo": "Prévia da inflação encerrou dezembro com alta acumulada de 5,1% em 12 meses",
+      "link": "https://jornalcontabil.com.br/noticia/inflacao-deve-continuar-pesando-no-bolso-em-2027-o-que-pode-ficar-mais-caro/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 24 Dec 2026 14:34:06 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:33:09",
+      "primeira_vez_em": "2026-12-24T17:33:09"
+    },
+    {
+      "id": "bfb3b3b7139969dc",
+      "titulo": "Suas notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação? Confira!",
+      "resumo": "Projeto de lei nº 6.814/2026 propõe retirar gradualmente as cédulas de circulação.",
+      "link": "https://jornalcontabil.com.br/noticia/suas-notas-de-r-50-r-100-e-r-200-podem-sair-de-circulacao-confira/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 24 Dec 2026 14:11:15 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:33:09",
+      "primeira_vez_em": "2026-12-24T17:33:09"
+    },
+    {
+      "id": "54fc5b048e13d296",
+      "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "resumo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-24T17:29:39",
+      "primeira_vez_em": "2026-12-04T19:30:33"
+    },
+    {
+      "id": "7c65c63b8f0ac615",
+      "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+      "resumo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+      "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-24T17:29:39",
+      "primeira_vez_em": "2026-12-10T01:11:43"
+    },
+    {
+      "id": "d5fab31f65ca332f",
+      "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
+      "resumo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
+      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-24T17:29:39",
+      "primeira_vez_em": "2026-12-11T03:59:21"
+    },
+    {
+      "id": "f7ef59812be1bdc0",
+      "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+      "resumo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-24T17:29:39",
+      "primeira_vez_em": "2026-12-15T08:06:55"
+    },
+    {
+      "id": "713f0077a05e8d70",
+      "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+      "resumo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:29:39",
+      "primeira_vez_em": "2026-12-16T04:53:40"
+    },
+    {
+      "id": "f439f3c6dfebca40",
+      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "resumo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-24T17:29:39",
+      "primeira_vez_em": "2026-12-16T20:05:37"
+    },
+    {
+      "id": "3b95aa4ab1ecaac7",
+      "titulo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+      "resumo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+      "link": "https://www.cgibs.gov.br/mni",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS"
+      ],
+      "coletado_em": "2026-12-24T17:29:39",
+      "primeira_vez_em": "2026-12-20T15:54:10"
+    },
+    {
+      "id": "01700b69c98944a8",
+      "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+      "resumo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+      "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-24T17:29:39",
+      "primeira_vez_em": "2026-12-23T17:40:33"
+    },
+    {
+      "id": "865b34b2fd0c1703",
+      "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+      "resumo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+      "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS"
+      ],
+      "coletado_em": "2026-12-24T17:29:39",
+      "primeira_vez_em": "2026-12-24T17:29:39"
+    },
+    {
+      "id": "607173e000fc3989",
+      "titulo": "Novidade: Link para o MOC Online",
+      "resumo": "Publicado por Coordenação Técnica do ENCAT",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3007",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "10/09/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:29:19",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "a9b85ebff2d35b2f",
+      "titulo": "Implantadas NTs 2026.002 em PRODUÇÃO na SVRS",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3005",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "31/08/2026",
+      "impacto": "médio",
+      "tags": [
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-24T17:29:19",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "74129502b829908e",
+      "titulo": "Implantada a regra de validação de exigencia de IBS e CBS no ambiente de homologação",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/2981",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "06/07/2026",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-24T17:29:19",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "e5fc5ae97dc8d1c2",
+      "titulo": "Lei Complementar 227 de 13 de Janeiro de 2026",
+      "resumo": "Publicado por Ajustes SINIEF",
+      "link": "http://www.in.gov.br/web/dou/-/lei-complementar-n-227-de-13-de-janeiro-de-2026-681157850",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "14/01/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-24T17:29:19",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "ea66422fa837639b",
+      "titulo": "Validações do Ambiente de Homologação da NT 2026.004",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3021",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "09/11/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)",
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-24T17:29:19",
+      "primeira_vez_em": "2026-11-09T21:11:37"
+    },
+    {
+      "id": "f98dbe728a9e01c3",
+      "titulo": "AVISO: Alteração em datas de implantação de Notas Técnicas",
+      "resumo": "Publicado por Comitê Gestor do IBS e Receita Federal do Brasil",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3022",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "12/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-24T17:29:19",
+      "primeira_vez_em": "2026-11-13T18:17:23"
+    },
+    {
+      "id": "93068d29698356a9",
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3023",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "04/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)",
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-24T17:29:19",
+      "primeira_vez_em": "2026-12-05T18:59:50"
     },
     {
       "id": "0d85a83f82add06f",
@@ -556,24 +1092,6 @@ const RADAR_DADOS = {
       "primeira_vez_em": "2026-12-23T17:44:01"
     },
     {
-      "id": "54fc5b048e13d296",
-      "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-      "resumo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-      "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS",
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-12-23T17:40:33",
-      "primeira_vez_em": "2026-12-04T19:30:33"
-    },
-    {
       "id": "adaabc48ea021ed2",
       "titulo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
       "resumo": "Ambiente de produção (beta) da DeRE passa a receber os eventos mensais nesta sexta-feira, 04 de dezembro",
@@ -586,275 +1104,6 @@ const RADAR_DADOS = {
       "tags": [],
       "coletado_em": "2026-12-23T17:40:33",
       "primeira_vez_em": "2026-12-04T19:30:33"
-    },
-    {
-      "id": "7c65c63b8f0ac615",
-      "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
-      "resumo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
-      "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS",
-        "CBS"
-      ],
-      "coletado_em": "2026-12-23T17:40:33",
-      "primeira_vez_em": "2026-12-10T01:11:43"
-    },
-    {
-      "id": "d5fab31f65ca332f",
-      "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
-      "resumo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
-      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-23T17:40:33",
-      "primeira_vez_em": "2026-12-11T03:59:21"
-    },
-    {
-      "id": "f7ef59812be1bdc0",
-      "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
-      "resumo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
-      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-23T17:40:33",
-      "primeira_vez_em": "2026-12-15T08:06:55"
-    },
-    {
-      "id": "713f0077a05e8d70",
-      "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-      "resumo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-23T17:40:33",
-      "primeira_vez_em": "2026-12-16T04:53:40"
-    },
-    {
-      "id": "f439f3c6dfebca40",
-      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-      "resumo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS",
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-12-23T17:40:33",
-      "primeira_vez_em": "2026-12-16T20:05:37"
-    },
-    {
-      "id": "3b95aa4ab1ecaac7",
-      "titulo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
-      "resumo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
-      "link": "https://www.cgibs.gov.br/mni",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS"
-      ],
-      "coletado_em": "2026-12-23T17:40:33",
-      "primeira_vez_em": "2026-12-20T15:54:10"
-    },
-    {
-      "id": "01700b69c98944a8",
-      "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
-      "resumo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
-      "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-23T17:40:33",
-      "primeira_vez_em": "2026-12-23T17:40:33"
-    },
-    {
-      "id": "607173e000fc3989",
-      "titulo": "Novidade: Link para o MOC Online",
-      "resumo": "Publicado por Coordenação Técnica do ENCAT",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3007",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "10/09/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-23T17:40:14",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "a9b85ebff2d35b2f",
-      "titulo": "Implantadas NTs 2026.002 em PRODUÇÃO na SVRS",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3005",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "31/08/2026",
-      "impacto": "médio",
-      "tags": [
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-23T17:40:14",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "74129502b829908e",
-      "titulo": "Implantada a regra de validação de exigencia de IBS e CBS no ambiente de homologação",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/2981",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "06/07/2026",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS",
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-23T17:40:14",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "e5fc5ae97dc8d1c2",
-      "titulo": "Lei Complementar 227 de 13 de Janeiro de 2026",
-      "resumo": "Publicado por Ajustes SINIEF",
-      "link": "http://www.in.gov.br/web/dou/-/lei-complementar-n-227-de-13-de-janeiro-de-2026-681157850",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "14/01/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-23T17:40:14",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "ea66422fa837639b",
-      "titulo": "Validações do Ambiente de Homologação da NT 2026.004",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3021",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "09/11/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)",
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-23T17:40:14",
-      "primeira_vez_em": "2026-11-09T21:11:37"
-    },
-    {
-      "id": "f98dbe728a9e01c3",
-      "titulo": "AVISO: Alteração em datas de implantação de Notas Técnicas",
-      "resumo": "Publicado por Comitê Gestor do IBS e Receita Federal do Brasil",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3022",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "12/11/2026",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-23T17:40:14",
-      "primeira_vez_em": "2026-11-13T18:17:23"
-    },
-    {
-      "id": "93068d29698356a9",
-      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3023",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "04/12/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)",
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-23T17:40:14",
-      "primeira_vez_em": "2026-12-05T18:59:50"
-    },
-    {
-      "id": "6cff987543c8c065",
-      "titulo": "DAE para pagamento de IPVA - boleto/pix",
-      "resumo": "DAE para pagamento de IPVA - boleto/pix",
-      "link": "https://servicos.ce.gov.br/catalogo-de-servicos/2426",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-22T17:48:20",
-      "primeira_vez_em": "2026-09-17T15:43:33"
-    },
-    {
-      "id": "4d16eb417e6f99c9",
-      "titulo": "Notícias Centro de Memória da Fazenda recebe alunos para debate sobre tributação no Brasil e nos EUA 21/12/2026 – 10h01",
-      "resumo": "Notícias Centro de Memória da Fazenda recebe alunos para debate sobre tributação no Brasil e nos EUA 21/12/2026 – 10h01",
-      "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "21/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-22T17:48:20",
-      "primeira_vez_em": "2026-10-09T11:06:21"
-    },
-    {
-      "id": "1f588e686ac5fd39",
-      "titulo": "Ver mais matérias especiais arrow_forward",
-      "resumo": "Ver mais matérias especiais arrow_forward",
-      "link": "https://www.ce.gov.br/sefaz/todas-noticias/?categoria=materias-especiais",
-      "fonte": "SEFAZ CE",
-      "esfera": "estadual",
-      "uf": "CE",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-22T17:48:20",
-      "primeira_vez_em": "2026-10-09T11:06:21"
     },
     {
       "id": "96f15dd5f853fa48",
@@ -3327,34 +3576,6 @@ const RADAR_DADOS = {
       "primeira_vez_em": "2026-11-20T18:57:49"
     },
     {
-      "id": "a3c81df26f68e684",
-      "titulo": "17:51 Notícias em Destaque Agente de Ouvidoria da Sefa recebe reconhecimento da CGE na categoria Agente de Transparência Compartilhe:",
-      "resumo": "17:51 Notícias em Destaque Agente de Ouvidoria da Sefa recebe reconhecimento da CGE na categoria Agente de Transparência Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Agente-de-Ouvidoria-da-Sefa-recebe-reconhecimento-da-CGE-na-categoria-Agente-de",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-15T08:09:59",
-      "primeira_vez_em": "2026-11-28T18:38:50"
-    },
-    {
-      "id": "894019a17df6e318",
-      "titulo": "08:46 Cidadania fiscal Fazenda participa de reuniões nacionais de Educação Fiscal em Fortaleza Compartilhe:",
-      "resumo": "08:46 Cidadania fiscal Fazenda participa de reuniões nacionais de Educação Fiscal em Fortaleza Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-participa-de-reunioes-nacionais-de-Educacao-Fiscal-em-Fortaleza",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-15T08:09:59",
-      "primeira_vez_em": "2026-11-28T18:38:50"
-    },
-    {
       "id": "a330f3cbbf29e89c",
       "titulo": "15:18 Geral Receita Estadual disponibiliza plataforma de inteligência artificial a todos os auditores fiscais Compartilhe:",
       "resumo": "15:18 Geral Receita Estadual disponibiliza plataforma de inteligência artificial a todos os auditores fiscais Compartilhe:",
@@ -3381,76 +3602,6 @@ const RADAR_DADOS = {
       "tags": [],
       "coletado_em": "2026-12-15T08:09:59",
       "primeira_vez_em": "2026-11-28T18:38:50"
-    },
-    {
-      "id": "45fdc391a99ff02f",
-      "titulo": "15:21 Notícias em Destaque Fazenda e Receita Estadual do Paraná facilitam atendimento ao cidadão paranaense e oferecem mais de 250 serviços digitais. Compartilhe:",
-      "resumo": "15:21 Notícias em Destaque Fazenda e Receita Estadual do Paraná facilitam atendimento ao cidadão paranaense e oferecem mais de 250 serviços digitais. Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-e-Receita-Estadual-do-Parana-facilitam-atendimento-ao-cidadao-paranaense-e-oferecem",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-15T08:09:59",
-      "primeira_vez_em": "2026-12-05T19:02:54"
-    },
-    {
-      "id": "7cc77375b007a0af",
-      "titulo": "12:32 IPVA Com menor IPVA do Brasil, 3,4 milhões de veículos estão com o imposto quitado no Paraná Compartilhe:",
-      "resumo": "12:32 IPVA Com menor IPVA do Brasil, 3,4 milhões de veículos estão com o imposto quitado no Paraná Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Com-menor-IPVA-do-Brasil-34-milhoes-de-veiculos-estao-com-o-imposto-quitado-no-Parana",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-15T08:09:59",
-      "primeira_vez_em": "2026-12-05T19:02:54"
-    },
-    {
-      "id": "728dfbeae84dba12",
-      "titulo": "Publicado há 5 dias 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
-      "resumo": "Publicado há 5 dias 9 de Dezembro de 2026 10:28 Geral Fundo Estratégico do Paraná conquista 2º lugar no 31º Prêmio Nacional de Finanças Públicas da Secretaria do Tesouro Nacional Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Fundo-Estrategico-do-Parana-conquista-2o-lugar-no-31o-Premio-Nacional-de-Financas-Publicas",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-15T08:09:59",
-      "primeira_vez_em": "2026-12-11T04:02:13"
-    },
-    {
-      "id": "76f8dbe2eac0658c",
-      "titulo": "16:30 Geral Estado pagará 13º salário em 16 de dezembro e folha mensal no dia 30 Compartilhe:",
-      "resumo": "16:30 Geral Estado pagará 13º salário em 16 de dezembro e folha mensal no dia 30 Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Estado-pagara-13o-salario-em-16-de-dezembro-e-folha-mensal-no-dia-30",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-15T08:09:59",
-      "primeira_vez_em": "2026-12-11T04:02:13"
-    },
-    {
-      "id": "8396bc6614b5cfcd",
-      "titulo": "16:06 Nota Paraná Nota Paraná: mais de R$ 108 milhões em créditos expiraram por falta de saque em 2026 Compartilhe:",
-      "resumo": "16:06 Nota Paraná Nota Paraná: mais de R$ 108 milhões em créditos expiraram por falta de saque em 2026 Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Nota-Parana-mais-de-R-108-milhoes-em-creditos-expiraram-por-falta-de-saque-em-2026",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-15T08:09:59",
-      "primeira_vez_em": "2026-12-15T08:09:59"
     },
     {
       "id": "af74af496bba1f64",
@@ -8248,296 +8399,6 @@ const RADAR_DADOS = {
       ],
       "coletado_em": "2026-11-24T20:56:47",
       "primeira_vez_em": "2026-11-24T20:56:47"
-    },
-    {
-      "id": "4cf0b4417c3f0fe2",
-      "titulo": "15:34 Contabilidade Fazenda lança manual para orientar encerramento do exercício financeiro no Paraná Compartilhe:",
-      "resumo": "15:34 Contabilidade Fazenda lança manual para orientar encerramento do exercício financeiro no Paraná Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-lanca-manual-para-orientar-encerramento-do-exercicio-financeiro-no-Parana",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:22:20",
-      "primeira_vez_em": "2026-11-12T18:41:13"
-    },
-    {
-      "id": "6d3413ff172ac9f4",
-      "titulo": "12:39 Geral Fazenda orienta órgãos estaduais sobre encerramento do exercício contábil de 2026 Compartilhe:",
-      "resumo": "12:39 Geral Fazenda orienta órgãos estaduais sobre encerramento do exercício contábil de 2026 Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-orienta-orgaos-estaduais-sobre-encerramento-do-exercicio-contabil-de-2026",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:22:20",
-      "primeira_vez_em": "2026-11-16T20:46:45"
-    },
-    {
-      "id": "62beaaec45c2ed49",
-      "titulo": "09:35 Geral Portal dos Municípios: experiência paranaense em fiscalização tributária é premiada nacionalmente Compartilhe:",
-      "resumo": "09:35 Geral Portal dos Municípios: experiência paranaense em fiscalização tributária é premiada nacionalmente Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Portal-dos-Municipios-experiencia-paranaense-em-fiscalizacao-tributaria-e-premiada",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:22:20",
-      "primeira_vez_em": "2026-11-16T20:46:45"
-    },
-    {
-      "id": "26bf5ec646743890",
-      "titulo": "09:15 Geral Coind: Receita Estadual debate os desafios e reflexos práticos da Reforma Tributária no Paraná Compartilhe:",
-      "resumo": "09:15 Geral Coind: Receita Estadual debate os desafios e reflexos práticos da Reforma Tributária no Paraná Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Coind-Receita-Estadual-debate-os-desafios-e-reflexos-praticos-da-Reforma-Tributaria-no",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-11-23T22:22:20",
-      "primeira_vez_em": "2026-11-16T20:46:45"
-    },
-    {
-      "id": "a9facf6f597fffd6",
-      "titulo": "10:39 Notícias Fazenda fortalece diálogo com equipes regionais da Receita Estadual Compartilhe:",
-      "resumo": "10:39 Notícias Fazenda fortalece diálogo com equipes regionais da Receita Estadual Compartilhe:",
-      "link": "https://www.fazenda.pr.gov.br/Noticia/Fazenda-fortalece-dialogo-com-equipes-regionais-da-Receita-Estadual",
-      "fonte": "SEFAZ PR",
-      "esfera": "estadual",
-      "uf": "PR",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:22:20",
-      "primeira_vez_em": "2026-11-18T19:14:17"
-    },
-    {
-      "id": "d5a8307dd6877401",
-      "titulo": "Sefaz esclarece dúvidas de produtores rurais em live sobre a Reforma Tributária",
-      "resumo": "Sefaz esclarece dúvidas de produtores rurais em live sobre a Reforma Tributária",
-      "link": "https://sefaz.es.gov.br/sefaz-esclarece-duvidas-de-produtores-rurais-em-live-sobre-a-reforma-tributaria",
-      "fonte": "SEFAZ ES",
-      "esfera": "estadual",
-      "uf": "ES",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-11-23T22:21:03",
-      "primeira_vez_em": "2026-11-17T19:31:06"
-    },
-    {
-      "id": "10986c67dac4431a",
-      "titulo": "Pix da empresa e Pix pessoal: misturar as contas traz problemas com a Receita?",
-      "resumo": "Pix na conta pessoal não gera imposto automaticamente, mas pode trazer problemas fiscais para MEIs e pequenos negócios.",
-      "link": "https://jornalcontabil.com.br/noticia/pix-da-empresa-e-pix-pessoal-misturar-as-contas-traz-problemas-com-a-receita/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 23 Nov 2026 20:15:11 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:33",
-      "primeira_vez_em": "2026-11-23T22:19:33"
-    },
-    {
-      "id": "c1547613fa0ecbb8",
-      "titulo": "Aluguéis e venda de imóveis terão novas notas fiscais em 2027",
-      "resumo": "Novas exigências começam em janeiro e março de 2027 e exigem atenção de imobiliárias, proprietários, empresas e contadores",
-      "link": "https://jornalcontabil.com.br/noticia/alugueis-e-venda-de-imoveis-terao-novas-notas-fiscais-em-2027/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 23 Nov 2026 19:41:15 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:33",
-      "primeira_vez_em": "2026-11-23T22:19:33"
-    },
-    {
-      "id": "ee61a5bea8ece52d",
-      "titulo": "Mercados em crescimento em 2027: conheça os setores que oferecem oportunidades de negócios",
-      "resumo": "Tecnologia, marketing digital, serviços financeiros e contabilidade estão entre os segmentos que encontram novas oportunidades com a digitalização da economia brasileira.",
-      "link": "https://jornalcontabil.com.br/noticia/mercados-em-crescimento-em-2027-conheca-os-setores-que-oferecem-oportunidades-de-negocios/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 23 Nov 2026 19:34:49 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:33",
-      "primeira_vez_em": "2026-11-23T22:19:33"
-    },
-    {
-      "id": "505ec3e2a937d800",
-      "titulo": "Fechamento fiscal sem correria: o que a pequena empresa pode entregar pronto ao contador",
-      "resumo": "Todo começo de mês, o escritório contábil vive a mesma cena: cobrar XMLs que não chegaram, descobrir notas canceladas que ninguém avisou, pedir o relatório de vendas do caixa e conferir número por número se não ficou nada para trás. Boa parte desse retrabalho não depende do contador. Depende de como a pequena empresa organiza […]",
-      "link": "https://jornalcontabil.com.br/noticia/fechamento-fiscal-sem-correria-o-que-a-pequena-empresa-pode-entregar-pronto-ao-contador/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 23 Nov 2026 18:41:45 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:33",
-      "primeira_vez_em": "2026-11-23T22:19:33"
-    },
-    {
-      "id": "b5ac3a44fb675403",
-      "titulo": "Outsourcing de TI e Reforma Tributária: como o IBS e a CBS podem favorecer o Bodyshop e o Staff Augmentation",
-      "resumo": "Entenda como a Reforma Tributária pode favorecer modelos de contratação terceirizada de TI como o Outsourcing, Bodyshop e Staff Augmentation com créditos de IBS e CBS.",
-      "link": "https://jornalcontabil.com.br/noticia/outsourcing-de-ti-e-reforma-tributaria-como-o-ibs-e-a-cbs-podem-favorecer-o-bodyshop-e-o-staff-augmentation/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 23 Nov 2026 18:35:26 +0000",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS",
-        "CBS"
-      ],
-      "coletado_em": "2026-11-23T22:19:33",
-      "primeira_vez_em": "2026-11-23T22:19:33"
-    },
-    {
-      "id": "e27725219ab3facb",
-      "titulo": "Abrir empresa em 2026 ou 2027? Mudanças no Simples Nacional",
-      "resumo": "Antecipar a formalização também pode gerar despesas e obrigações. Entenda",
-      "link": "https://jornalcontabil.com.br/noticia/abrir-empresa-em-2026-ou-2027-mudancas-no-simples-nacional/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 23 Nov 2026 18:32:07 +0000",
-      "impacto": "médio",
-      "tags": [
-        "Simples Nacional"
-      ],
-      "coletado_em": "2026-11-23T22:19:33",
-      "primeira_vez_em": "2026-11-23T22:19:33"
-    },
-    {
-      "id": "62254b6b272cc2aa",
-      "titulo": "CCJ facilita dispensa de licitação para associações de pessoas com deficiência",
-      "resumo": "A Comissão de Constituição e Justiça (CCJ) finalizou na quarta-feira (18) a votação em caráter terminativo do projeto de lei que permite a contratação direta, sem licitação, de associações sem fins lucrativos de pessoas com deficiência, mesmo quando os serviços forem prestados por pessoas sem deficiência. Caso não haja recurso para apreciação da proposta pelo Plenário do Senado, o projeto pode seguir diretamente para a Câmara dos Deputados. O PL 1.498/2023 altera a Lei de Licitações e Contratos na parte que autoriza a dispensa de licitação para contratação de associação de pessoas com deficiência, suprimindo de sua redação a ressalva que obriga que “os serviços contratados sejam prestados exclusivamente por pessoas com deficiência”. O projeto, do senador Flávio Arns (PSB-PR), recebeu parecer favorável do relator, senador Hamilton Mourão (Republicanos-RS). Inclusão Como justificativa, o senador Flávio Arns relata que muitas associações reúnem e capacitam pessoas sem deficiência para prestar serviços na área de acessibilidade. Assim, o senador pondera que exigir que a contratação por dispensa de licitação seja restrita às associações nas quais trabalham exclusivamente pessoas com deficiência prejudica outras entidades que também promovem a inclusão. Para Hamilton Mourão, a proposta não afasta o objetivo de fomentar a inserção de pessoas com deficiência no mercado de trabalho, mas o amplia, ao reconhecer a relevância de um ecossistema de apoio que envolve, necessariamente, a contribuição de profissionais capacitados, independentemente de sua condição pessoal. — A supressão do requisito de exclusividade amplia o universo de associações aptas a celebrar contratos com a administração pública por meio de dispensa de licitação, sem comprometer a finalidade da norma, que permanece condicionada à comprovação de idoneidade da entidade, à ausência de fins lucrativos e à compatibilidade do preço com o praticado no mercado — afirmou o relator.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/23/ccj-facilita-dispensa-de-licitacao-para-associacoes-de-pessoas-com-deficiencia",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-23T20:36:12Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:16",
-      "primeira_vez_em": "2026-11-23T22:19:16"
-    },
-    {
-      "id": "f0612634790a2c0b",
-      "titulo": "Veneziano contesta notícia falsa sobre fraudes no Banco do Brasil",
-      "resumo": "O senador Veneziano Vital do Rêgo (MDB-PB), em pronunciamento no Plenário nesta segunda-feira (23), contestou informações sobre supostas fraudes de R$ 256 bilhões em operações de crédito rural do Banco do Brasil. Segundo o senador, a agência Reuters informou que a notícia foi checada e classificada como falsa. Veneziano explicou que o valor citado na notícia falsa corresponde, na verdade, a uma estimativa da Frente Parlamentar da Agropecuária sobre o crédito problemático do setor, que inclui dívidas com bancos, cooperativas, tradings e revendas de insumos, e não a empréstimos fraudulentos supostamente concedidos pelo banco. — Transformar um indicador de dificuldade financeira em uma acusação de criminalidade contra produtores ou contra uma instituição como o Banco do Brasil, de importância que é inquestionável, é distorcer os fatos e desinformar a sociedade brasileira — afirmou. Veneziano disse que, entre o início de 2023 e setembro deste ano, o Banco do Brasil acumulou resultado ajustado de R$ 102,8 bilhões, um crescimento de 21,4% em comparação com o período de 2019 a 2022. Segundo o senador, a redução do lucro nos últimos meses está relacionada ao aumento das provisões para perdas esperadas na carteira de crédito rural. Ele destacou que o banco diferencia os produtores que perderam a capacidade de pagamento, inclusive em razão de adversidades climáticas, daqueles que têm condições de quitar as dívidas, mas não o fizeram. O parlamentar manifestou solidariedade à presidente do Banco do Brasil, Tarciana Medeiros, e criticou manifestações que, segundo ele, envolveram racismo, homofobia e ataques pessoais à dirigente.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/23/veneziano-contesta-noticia-falsa-sobre-fraudes-no-banco-do-brasil",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-23T20:18:56Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:16",
-      "primeira_vez_em": "2026-11-23T22:19:16"
-    },
-    {
-      "id": "3ec9039f60a337d9",
-      "titulo": "Aplicativo Senado Digital ganha novas funcionalidades para senadores e cidadãos",
-      "resumo": "O aplicativo Senado Digital teve suas funcionalidades ampliadas para apoiar a atividade parlamentar e facilitar o acesso da sociedade a informações sobre o Orçamento da União. Responsável pela tecnologia de processamento de dados no Senado, o Prodasen incluiu no aplicativo ferramentas exclusivas para uso dos senadores e um módulo público para consulta de pagamentos realizados pela União. A atualização tem objetivo de reforçar a transparência e modernizar os serviços da Casa. Atividade parlamentar O Senado Digital reúne funcionalidades com diferentes níveis de acesso. Na \"Área Parlamentar\" — ambiente para os senadores habilitado pela Secretaria-Geral da Mesa — estão disponíveis novos recursos: \"Agenda Parlamentar\" e \"Emendas ao Orçamento\". \"Agenda Parlamentar\": disponível desde setembro, permite aos senadores consultar compromissos organizados pelas equipes dos gabinetes. Os eventos são cadastrados na plataforma Outlook e sincronizados no aplicativo Senado Digital por meio de sistema desenvolvido pelo Prodasen para gestão de informações de agenda. \"Emendas ao Orçamento\": permite ao senador conferir e enviar pelo aplicativo lotes de emendas preparados pelo gabinete no Lexor, sistema do Congresso Nacional para elaboração, registro e encaminhamento de emendas orçamentárias. A ferramenta pode ser utilizada durante o período de elaboração do Orçamento. Pesquisa dos cidadãos Além dos recursos voltados à atividade parlamentar, o Senado Digital oferece uma área pública acessível a qualquer cidadão. Nesse espaço, a nova funcionalidade \"Orçamento\" permite consultar, pelo celular, ordens bancárias e pagamentos realizados pela União nos últimos 12 meses, com pesquisas por áreas temáticas, como saúde e educação. A solução foi desenvolvida em parceria com a Consultoria de Orçamentos, Fiscalização e Controle do Senado. Para a consultora legislativa Rita de Cassia, a medida fortalece o controle social dos gastos públicos. — Em um país de dimensões continentais como o Brasil, um dos principais empecilhos para se exercer o controle social dos gastos da União nos estados e municípios era a dificuldade de acesso a informações objetivas e tempestivas — afirmou. A nova funcionalidade complementa o Siga Brasil, sistema do Senado que reúne dados sobre o Orçamento da União e permite pesquisar receitas, despesas e a aplicação dos recursos públicos. Enquanto o Siga Brasil permite análises aprofundadas, o Senado Digital oferece uma consulta rápida e simplificada, pelo celular, das informações sobre pagamentos recentes. Luiz Victor de Andrade Lima, servidor do Prodasen, destaca que as mudanças têm um propósito comum. — Usar a tecnologia para facilitar o acesso a serviços e informações. Ao mesmo tempo que apoiamos a atividade parlamentar, também ampliamos as possibilidades de acesso da sociedade a informações de interesse público — explicou. Aplicativo O Senado Digital está disponível gratuitamente para dispositivos Android e iOS, na App Store e no Google Play.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/23/aplicativo-senado-digital-ganha-novas-funcionalidades-para-senadores-e-cidadaos",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-23T20:15:26Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:16",
-      "primeira_vez_em": "2026-11-23T22:19:16"
-    },
-    {
-      "id": "65b82236e5618acd",
-      "titulo": "Confúcio cobra continuidade de políticas públicas e combate às desigualdades",
-      "resumo": "Em pronunciamento no Plenário nesta segunda-feira (23), o senador Confúcio Moura (MDB-RO) cobrou maior empenho dos governos federal, estaduais e municipais para a continuidade de uma série de políticas públicas e a redução das desigualdades regionais. Ele afirmou que o desenvolvimento do país depende de planejamento, cooperação entre os entes federativos e investimentos permanentes em educação, saúde, infraestrutura e saneamento básico. — A gente precisa manter uma linha de aproveitamento das coisas boas que o país tem, dos bons exemplos. A responsabilidade dos governadores é muito grande. E não tem estado mais importante que outro. Nós fazemos parte de uma federação de vasos comunicantes, com um ajudando o outro. Se o nível de São Paulo está alto, tem de drenar um pouquinho aqui para elevar o nível do Nordeste, ir equilibrando, fazendo um jogo assim — disse. O senador chamou a atenção para as dificuldades enfrentadas pelos estados do Norte, que apresentam baixos indicadores de saneamento, pouca industrialização e limitações de arrecadação. Confúcio Moura também defendeu a solidariedade nacional diante de desastres climáticos, como os registrados no Rio Grande do Sul e no Paraná. Ele ressaltou a necessidade de se cumprir a meta de universalização do saneamento básico prevista para 2033. — Temos de combater desigualdades. Os estados do Norte têm os piores indicadores de saneamento do Brasil. É culpa deles? Não, porque realmente estão lá naquele \"cantão\". Dois terços do território nacional são pobres, isolados e distantes. Nós temos de implantar, até 2033, a lei geral do saneamento básico.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/23/confucio-cobra-continuidade-de-politicas-publicas-e-combate-as-desigualdades",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-23T19:43:32Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:16",
-      "primeira_vez_em": "2026-11-23T22:19:16"
-    },
-    {
-      "id": "9231d1ea8abde919",
-      "titulo": "Ministérios terão R$ 115 milhões para compensar Roraima por migração",
-      "resumo": "Os Ministérios da Educação, da Justiça e da Saúde contarão com um reforço de R$ 115 milhões para amenizar impactos causados pelo aumento do fluxo migratório em Roraima. É o que estabelece a Lei 15.549, sancionada pelo presidente Luiz Inácio Lula da Silva e publicada no Diário Oficial da União (DOU) nesta segunda-feira (23). A medida abre crédito especial no Orçamento da União para compensar financeiramente o estado pelas despesas extraordinárias nas áreas de educação, saúde e segurança pública, em razão da crise humanitária causada pela intensa migração de venezuelanos na região. A verba deve permitir o cumprimento da obrigação da União de transferir recursos ao estado, conforme acordo de conciliação firmado em uma ação no Supremo Tribunal Federal (STF). A maior parte dos recursos, cerca de 60%, foi destinada ao Ministério da Justiça. Os R$ 69 milhões serão distribuídos entre o Fundo Nacional de Segurança Pública, que receberá R$ 63 milhões, e o Fundo Penitenciário Nacional, que ficará com R$ 6 milhões. Do valor restante, R$ 10 milhões serão repassados ao Ministério da Educação, por meio do Fundo Nacional de Desenvolvimento da Educação (FNDE), para despesas extraordinárias na área do ensino. Já o Ministério da Saúde deve contar com R$ 36 milhões pelo Fundo Nacional de Saúde. Para que a abertura do crédito fosse possível, o governo federal cancelou dotações orçamentárias destinadas a outras áreas. Foram retirados R$ 69 milhões da reserva de contingência sob supervisão do Ministério do Planejamento e Orçamento. Do Ministério das Cidades, foram retirados R$ 46 milhões da ação de integralização de cotas ao Fundo de Arrendamento Residencial (FAR), vinculada ao programa Moradia Digna. A nova lei teve origem no Projeto de Lei do Congresso Nacional (PLN) 27/2026, encaminhado pelo Executivo. A proposta recebeu parecer favorável do relator, senador Eduardo Braga (MDB-AM), na Comissão Mista de Orçamento (CMO), e foi aprovada em sessão conjunta do Congresso Nacional, no dia 12 de novembro. Vitória Clementino, sub supervisão de Dante Accioly",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/23/ministerios-terao-r-115-milhoes-para-compensar-roraima-por-migracao",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-23T19:35:00Z",
-      "impacto": "alto",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:16",
-      "primeira_vez_em": "2026-11-23T22:19:16"
-    },
-    {
-      "id": "08c5103ae5abaaf8",
-      "titulo": "Coral do Senado é homenageado por 30 anos de história",
-      "resumo": "Os 30 anos do Coral do Senado foram comemorados em sessão especial nesta segunda-feira (23). Durante a homenagem, representantes do grupo relembraram sua trajetória e destacaram sua relevância cultural. Criado em 1996, o coro reúne servidores ativos e aposentados, colaboradores e membros da comunidade. Seu repertório é composto por músicas eruditas, populares e folclóricas. A sessão especial aconteceu a pedido do senador Nelsinho Trad (PSD-MS), que fez a solicitação por meio de um requerimento: o RQS 709/2026. — O coral enriquece a vida cultural do Senado e contribui para um ambiente de trabalho mais humano, respeitoso, leve e harmônico — declarou ele ao conduzir a cerimônia. Nelsinho também disse que o grupo contribui para o fortalecimento da cultura coral no Brasil, além de divulgar a imagem do Senado dentro e fora do país. Apoio institucional O diretor-executivo do Coral do Senado, João Raul Jardim Meneses, frisou que os 30 anos de história do grupo são marcados não apenas pelas apresentações, mas também pelas relações construídas ao longo desse período e pelo compromisso do Senado com a cultura. — Ao garantir a continuidade do coral, a Casa mostra que a arte integra a vida pública, pois investir em cultura é investir no desenvolvimento humano, na sensibilidade e na convivência social — afirmou. Para o maestro do coro, Eldom Soares dos Santos, o grupo deve inspirar a criação de corais em outros órgãos públicos. Foi o que ocorreu, segundo ele, com os corais do Supremo Tribunal Federal (STF) e do Ministério Público do Trabalho (MPT). — Que este marco de 30 anos inspire novas leis de incentivo e políticas públicas, que multiplique os corais em outras instituições e, sobretudo, dentro das nossas escolas, da infância ao ensino superior — defendeu. Ex-diretora-executiva do Coral do Senado, Maria Tereza Mariz Tavares salientou que a comemoração dos 30 anos reconhece a força transformadora da arte, a beleza da convivência e a capacidade da música de aproximar pessoas e construir pontes. — A maior lição do coral é que a harmonia não exige que sejamos iguais, mas nasce da capacidade de convivermos com as nossas diferenças, de ouvirmos uns aos outros e de compreendermos o valor de cada voz — enfatizou. A ex-diretora financeira do grupo, Elizabeth dos Reis Guimarães, pediu o apoio da Mesa Diretora para vincular o Coral do Senado a uma unidade administrativa da Casa. Segundo ela, a institucionalização oficial do grupo é indispensável para a continuidade das apresentações nacionais e internacionais. Atuação internacional Glicínia Mendes, que foi a maestrina do coro desde sua fundação até 2023, ressaltou que o repertório e as apresentações internacionais do Coral do Senado são planejados para cumprir a missão de promover a paz e o entendimento entre as pessoas. — Em sua trajetória, o Coral do Senado interpretou orações, canções de amor, uma ópera e trechos de diversas outras obras. O grupo também realizou primeiras audições de peças inéditas em palcos em Brasília, Nova York e Viena — lembrou. Origem Ex-diretora de eventos sociais do grupo, Lisane de Meira Lima Gesteira contou que a ideia da criação do coro surgiu durante a organização de uma confraternização de Natal da Biblioteca do Senado, em 1995. — O coral nasceu (...) quase por acaso, com a simples intenção de levar alegria a uma festa de Natal. Se o Coral do Senado ainda existe, é porque muitas pessoas regaram, e continuam regando, essa semente com amor, dedicação e resiliência.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/23/coral-do-senado-e-homenageado-por-30-anos-de-historia",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-23T18:59:02Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:16",
-      "primeira_vez_em": "2026-11-23T22:19:16"
-    },
-    {
-      "id": "b7334f0870a919d0",
-      "titulo": "Paim defende mudança na contribuição das empresas para financiar Previdência",
-      "resumo": "O senador Paulo Paim (PT-RS) defendeu nesta segunda-feira (23) que as empresas passem a contribuir para a Previdência Social com base no faturamento, e não mais sobre a folha de salários. Em discurso no Plenário, Paim disse que não quer acabar com a contribuição das empresas nem colocar em risco aposentadorias e pensões. Para ele, o modelo atual é injusto, uma vez que uma indústria com milhares de empregados paga 20% sobre uma folha grande, enquanto empresas automatizadas, que faturam bilhões com poucos funcionários, pagam menos. — Quero deixar bem claro: não estou propondo acabar com as contribuições das empresas, muito menos retirar dinheiro da Previdência ou colocar em risco o pagamento das aposentadorias e pensões. O que estou defendendo é justiça social. Quem emprega muita gente não pode ser penalizado por isso, e quem tem grande capacidade econômica também precisa contribuir de maneira mais justa — afirmou. O senador lembrou que apresentou um projeto de lei do Senado que previa contribuição de 2,5% sobre o faturamento (1% para exportadoras), sem alterar a arrecadação total (PLS 166/2004). Ele disse ainda que assinou a PEC 1/2026, que segue o mesmo princípio, embora discorde da alíquota de 1,4% prevista na proposta, apresentada pelo senador Laércio Oliveira (PP-SE). Para Paim, o ideal seria começar com 2,5% e ajustar depois de um período de teste. O parlamentar também manifestou solidariedade aos moradores de Tupanciretã (RS), devastada por tempestade severa, e de outras cidades gaúchas atingidas pela chuva na semana passada. De acordo com ele, o governo federal está atuando no socorro aos municípios.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/23/paim-defende-mudanca-na-contribuicao-das-empresas-para-financiar-previdencia",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-23T18:56:11Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:16",
-      "primeira_vez_em": "2026-11-23T22:19:16"
-    },
-    {
-      "id": "d794674af2cde118",
-      "titulo": "Sancionadas leis que destinam R$ 42 milhões à saúde, cultura e ciência",
-      "resumo": "Pacientes atendidos por hospitais e ambulatórios do SUS em nove estados vão contar com um reforço temporário no custeio que mantém o atendimento funcionando. Esse é um dos principais efeitos de uma das duas leis sancionadas pelo presidente da República, que remanejam, ao todo, R$ 42 milhões do Orçamento de 2026. A Lei 15.550 redistribui R$ 39 milhões de emendas parlamentares individuais. É um crédito suplementar, que reforça ações já previstas no Orçamento. A lei teve origem no PLN 28/2026, aprovado pelo Congresso em novembro. Saúde A maior parte do dinheiro vai para a saúde. Hospitais e ambulatórios de Rondônia, Amapá, Paraíba, Rio de Janeiro, São Paulo, Paraná, Santa Catarina, Rio Grande do Sul e Goiás recebem um reforço temporário de custeio. Também há recursos para estruturar unidades de atenção especializada, onde são feitos consultas com especialistas e exames de maior complexidade, e para a vigilância em saúde, responsável por monitorar e combater surtos e epidemias. O restante se divide entre ações regionais: políticas para jovens no Tocantins; apoio à agropecuária em Rondônia; eventos de divulgação científica, pelo Ministério da Ciência, Tecnologia e Inovação; preservação do patrimônio cultural no Espírito Santo e fomento à cultura em Pernambuco; qualificação profissional de trabalhadores em diversos estados; programas dos ministérios do Meio Ambiente, do Esporte, do Desenvolvimento Agrário, da Integração e do Desenvolvimento Social. Crédito especial A outra lei sancionada, a 15.546, abre crédito especial de R$ 3 milhões no Orçamento da Seguridade Social para o Ministério da Saúde. Crédito especial é o que cobre uma despesa que não estava prevista no Orçamento. A norma teve origem no PLN 14/2026, aprovado pelo Congresso em novembro.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/23/sancionadas-leis-que-destinam-r-42-milhoes-a-saude-cultura-e-ciencia",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-23T18:46:11Z",
-      "impacto": "alto",
-      "tags": [],
-      "coletado_em": "2026-11-23T22:19:16",
-      "primeira_vez_em": "2026-11-23T22:19:16"
     }
   ],
   "reforma": {
