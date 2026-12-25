@@ -11,7 +11,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:29:19",
+      "coletado_em": "2026-12-25T17:26:18",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "a9b85ebff2d35b2f": {
@@ -27,7 +27,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-24T17:29:19",
+      "coletado_em": "2026-12-25T17:26:18",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "74129502b829908e": {
@@ -45,7 +45,7 @@
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-24T17:29:19",
+      "coletado_em": "2026-12-25T17:26:18",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "e5fc5ae97dc8d1c2": {
@@ -59,7 +59,7 @@
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:29:19",
+      "coletado_em": "2026-12-25T17:26:18",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "08398f1e2c89c97b": {
@@ -73,7 +73,7 @@
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-22T17:46:33",
+      "coletado_em": "2026-12-25T17:26:20",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "246d24ac1d0cd774": {
@@ -87,7 +87,7 @@
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-22T17:46:33",
+      "coletado_em": "2026-12-25T17:26:20",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "0c1964e9f04584db": {
@@ -219,7 +219,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:57",
+      "coletado_em": "2026-12-25T17:26:37",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "c3ebc4e3910e68c9": {
@@ -235,7 +235,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:57",
+      "coletado_em": "2026-12-25T17:26:37",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "cf3d354183a6412b": {
@@ -251,7 +251,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:57",
+      "coletado_em": "2026-12-25T17:26:37",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "77284a5831435b93": {
@@ -267,7 +267,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:59",
+      "coletado_em": "2026-12-25T17:26:40",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "8edf3d8590ef2ea3": {
@@ -283,7 +283,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:59",
+      "coletado_em": "2026-12-25T17:26:40",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "1c95e3cfa05a4c5c": {
@@ -299,7 +299,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:47:01",
+      "coletado_em": "2026-12-25T17:26:42",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "f3fce5f00b2dda14": {
@@ -315,7 +315,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:47:02",
+      "coletado_em": "2026-12-25T17:26:44",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "6cff987543c8c065": {
@@ -329,7 +329,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:34:22",
+      "coletado_em": "2026-12-25T17:27:52",
       "primeira_vez_em": "2026-09-17T15:43:33"
     },
     "f94584d6e23d07ae": {
@@ -345,7 +345,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-24T17:38:04",
+      "coletado_em": "2026-12-25T17:30:59",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "c4bd59e18d311f35": {
@@ -361,7 +361,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-24T17:38:04",
+      "coletado_em": "2026-12-25T17:30:59",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "ce7ddd9753d793fb": {
@@ -377,7 +377,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-24T17:38:06",
+      "coletado_em": "2026-12-25T17:31:00",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "da3b5c5a1cc32cf3": {
@@ -393,7 +393,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-24T17:38:06",
+      "coletado_em": "2026-12-25T17:31:00",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "be8638660c3332cb": {
@@ -407,7 +407,7 @@
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:38:07",
+      "coletado_em": "2026-12-25T17:31:02",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "5794323834606a06": {
@@ -423,7 +423,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-24T17:38:07",
+      "coletado_em": "2026-12-25T17:31:02",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "bc7500769f467d84": {
@@ -439,7 +439,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-24T17:38:07",
+      "coletado_em": "2026-12-25T17:31:02",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "552f0735a0423c26": {
@@ -453,7 +453,7 @@
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:38:09",
+      "coletado_em": "2026-12-25T17:31:03",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     "58e10eba2750e488": {
@@ -469,7 +469,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-24T17:38:10",
+      "coletado_em": "2026-12-25T17:31:04",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     "a4607235adf1b80f": {
@@ -485,7 +485,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-24T17:38:12",
+      "coletado_em": "2026-12-25T17:31:06",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     "b676f2adf3c22d0a": {
@@ -501,7 +501,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-24T17:38:14",
+      "coletado_em": "2026-12-25T17:31:07",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     "5af4c5ee52d4ce9c": {
@@ -515,7 +515,7 @@
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:38:16",
+      "coletado_em": "2026-12-25T17:31:09",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "a454d4d897b3839f": {
@@ -529,7 +529,7 @@
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:38:16",
+      "coletado_em": "2026-12-25T17:31:09",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "23085cc0899edc3f": {
@@ -543,7 +543,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:38:16",
+      "coletado_em": "2026-12-25T17:31:09",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "fd3d7b1235ebc490": {
@@ -559,7 +559,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-24T17:38:16",
+      "coletado_em": "2026-12-25T17:31:09",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "98a8cf0b506f52a9": {
@@ -573,7 +573,7 @@
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:38:16",
+      "coletado_em": "2026-12-25T17:31:09",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "7ce12346e4b886ec": {
@@ -587,7 +587,7 @@
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:38:16",
+      "coletado_em": "2026-12-25T17:31:09",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "2d256ec029c6add1": {
@@ -603,7 +603,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-24T17:38:19",
+      "coletado_em": "2026-12-25T17:31:12",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     "e31b387cddf7fd5d": {
@@ -617,7 +617,7 @@
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:38:20",
+      "coletado_em": "2026-12-25T17:31:13",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "c067fe8403247755": {
@@ -633,7 +633,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-24T17:38:20",
+      "coletado_em": "2026-12-25T17:31:13",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "4cb90c79835b4cd1": {
@@ -649,7 +649,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-24T17:38:22",
+      "coletado_em": "2026-12-25T17:31:15",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "485fb61a2a751098": {
@@ -663,7 +663,7 @@
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:38:22",
+      "coletado_em": "2026-12-25T17:31:15",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "0b1cf5b29af11e57": {
@@ -679,7 +679,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-24T17:38:22",
+      "coletado_em": "2026-12-25T17:31:15",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "e0eaa5a24d485f65": {
@@ -830,7 +830,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:57",
+      "coletado_em": "2026-12-25T17:26:37",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     "a7086811f0b75d7a": {
@@ -894,7 +894,7 @@
       "data_publicacao": "21/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:34:22",
+      "coletado_em": "2026-12-25T17:27:52",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1f588e686ac5fd39": {
@@ -908,7 +908,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:34:22",
+      "coletado_em": "2026-12-25T17:27:52",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1bd01ac5c48ef90c": {
@@ -986,7 +986,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:55",
+      "coletado_em": "2026-12-25T17:26:35",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     "f1f55e6a5414bb73": {
@@ -1155,7 +1155,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:57",
+      "coletado_em": "2026-12-25T17:26:37",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     "ddaabbaff7082b26": {
@@ -1171,7 +1171,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:59",
+      "coletado_em": "2026-12-25T17:26:40",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     "6b9079cf79ed3957": {
@@ -1187,7 +1187,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-24T17:38:06",
+      "coletado_em": "2026-12-25T17:31:00",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     "d2e13a6d9d9cb7d7": {
@@ -1237,7 +1237,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-24T17:38:26",
+      "coletado_em": "2026-12-25T17:31:19",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     "31cc03ec2cb09e32": {
@@ -1282,7 +1282,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-24T17:29:19",
+      "coletado_em": "2026-12-25T17:26:18",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     "467ddb5152fb2f50": {
@@ -1314,7 +1314,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-24T17:29:19",
+      "coletado_em": "2026-12-25T17:26:18",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     "0d76d57b3e694039": {
@@ -1350,34 +1350,6 @@
       "coletado_em": "2026-12-14T02:15:15",
       "primeira_vez_em": "2026-11-14T16:47:06"
     },
-    "48a337eb002d7047": {
-      "id": "48a337eb002d7047",
-      "titulo": "Ganhador do 100º sorteio da Nota Fiscal Mineira recebe prêmio de R$ 50 mil na CAMG Secretária de Estado de Fazenda, Luciana Mundim, fez a entrega ao morador de Belo Horizonte",
-      "resumo": "Ganhador do 100º sorteio da Nota Fiscal Mineira recebe prêmio de R$ 50 mil na CAMG Secretária de Estado de Fazenda, Luciana Mundim, fez a entrega ao morador de Belo Horizonte",
-      "link": "https://www.fazenda.mg.gov.br/noticias/2026/2026.10.29_entrega_50mil/",
-      "fonte": "SEFAZ MG",
-      "esfera": "estadual",
-      "uf": "MG",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-24T20:58:42",
-      "primeira_vez_em": "2026-11-16T20:46:15"
-    },
-    "6dc73128f9799c22": {
-      "id": "6dc73128f9799c22",
-      "titulo": "Nota Fiscal Mineira terá prêmio especial de R$ 135 mil de aniversário da SEF/MG Sorteio será em 23 de novembro, e o período de compras para gerar os bilhetes vai de 28/10 a 12/11",
-      "resumo": "Nota Fiscal Mineira terá prêmio especial de R$ 135 mil de aniversário da SEF/MG Sorteio será em 23 de novembro, e o período de compras para gerar os bilhetes vai de 28/10 a 12/11",
-      "link": "https://www.fazenda.mg.gov.br/noticias/2026/2026.10.28_NFM_Especial_135/",
-      "fonte": "SEFAZ MG",
-      "esfera": "estadual",
-      "uf": "MG",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-24T20:58:42",
-      "primeira_vez_em": "2026-11-16T20:46:15"
-    },
     "83d0e89c08eaf0f6": {
       "id": "83d0e89c08eaf0f6",
       "titulo": "Comitê Gestor da NFS-e realiza nova etapa de homologação de funcionalidades para a Reforma Tributária em Belo Horizonte/MG",
@@ -1394,20 +1366,6 @@
       ],
       "coletado_em": "2026-12-14T02:15:15",
       "primeira_vez_em": "2026-11-18T19:11:11"
-    },
-    "6e081a19c01405f8": {
-      "id": "6e081a19c01405f8",
-      "titulo": "IPVA 2027: pagamento começa em abril, com desconto de 15% à vista e parcelamento em até seis vezes",
-      "resumo": "IPVA 2027: pagamento começa em abril, com desconto de 15% à vista e parcelamento em até seis vezes",
-      "link": "https://sefaz.es.gov.br/ipva-2027-pagamento-comeca-em-abril-com-desconto-de-15-a-vista-e-parcelamento-em-ate-seis-vezes",
-      "fonte": "SEFAZ ES",
-      "esfera": "estadual",
-      "uf": "ES",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-24T20:58:18",
-      "primeira_vez_em": "2026-11-18T19:12:51"
     },
     "9efdbc83aa1b72bb": {
       "id": "9efdbc83aa1b72bb",
@@ -1512,235 +1470,6 @@
       "tags": [],
       "coletado_em": "2026-12-15T08:09:59",
       "primeira_vez_em": "2026-11-20T18:57:49"
-    },
-    "214199c45514b169": {
-      "id": "214199c45514b169",
-      "titulo": "Nota Premiada Capixaba sorteia 15 prêmios nesta quinta-feira (26), em novo horário",
-      "resumo": "Nota Premiada Capixaba sorteia 15 prêmios nesta quinta-feira (26), em novo horário",
-      "link": "https://sefaz.es.gov.br/nota-premiada-capixaba-sorteia-15-premios-nesta-quinta-feira-26-em-novo-horario",
-      "fonte": "SEFAZ ES",
-      "esfera": "estadual",
-      "uf": "ES",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-24T20:58:18",
-      "primeira_vez_em": "2026-11-23T22:21:03"
-    },
-    "aa141e1e90a7a2e9": {
-      "id": "aa141e1e90a7a2e9",
-      "titulo": "Lei do ajuste fiscal é publicada e já está valendo",
-      "resumo": "Após sanção imediata do presidente Luiz Inácio Lula da Silva, sem vetos, o projeto de ajuste fiscal do governo federal já virou lei, publicada em edição extra do Diário Oficial da União nesta terça-feira (24). A Lei Complementar 239 poderá dar um alívio de até R$ 50 bilhões aos cofres públicos, de acordo com cálculos do governo federal. Proposto pelo Executivo e apresentado pelo senador Jaques Wagner (PT-BA), o projeto que deu origem à nova lei (PLP 299/2026) foi aprovado na segunda (23) pela Câmara dos Deputados, após passar pelo Senado com modificações do relator, senador Eduardo Braga (MDB-AM). Na Câmara, não houve alterações em relação ao texto que passou no Senado. A lei complementar altera regras fiscais para permitir que o Executivo limite a execução de despesas para alcançar as metas de superávit primário a partir de 2027. A meta do ano que vem é de um superávit de R$ 18,7 bilhões, após deduções da ordem de R$ 64,7 bilhões permitidas pelo arcabouço fiscal. Se o resultado primário do ano anterior for menor que 0,5% do PIB, o Executivo deverá apresentar à Comissão Mista de Orçamento (CMO) as causas do resultado e as medidas previstas para sua melhora, determina a nova lei. De 2027 em diante, se o relatório bimestral de receitas e despesas indicar necessidade para atingir a meta fiscal, o governo poderá travar mais despesas do que exige atualmente a Lei de Responsabilidade Fiscal (LRF). Com isso, o crescimento real da despesa em relação ao ano anterior não poderá passar de 2%, contra os atuais 2,5%. No entanto, o contingenciamento adicional — que implicará gasto menor — atingirá somente as despesas do Poder Executivo, exceto: obrigações constitucionais; despesas obrigatórias; pagamento do serviço da dívida pública; despesas de inovação e desenvolvimento científico e tecnológico ; despesas ressalvadas pela Lei de Diretrizes Orçamentárias. A redução ou o cancelamento de dotações orçamentárias feitas dessa forma deverão ocorrer por meio da lei orçamentária, que indicará os valores e quais programações serão atingidas. Investimentos Se, em determinado ano, tiverem sido adotadas as medidas extras de trava de despesas e o resultado fiscal tiver sido maior que a meta, o dinheiro que sobrou poderá ser usado pelo Executivo para bancar investimentos estruturantes no ano seguinte, levando-se em conta aqueles definidos pelas bancadas estaduais quando da votação do Orçamento. Entretanto, o crédito adicional aberto será, no máximo, igual ao valor que o governo conseguir economizar a mais com as medidas adicionais de contingenciamento. O crédito também não entrará no limite de despesas do ano em que for utilizado, embora conte para a meta de resultado fiscal. Bolsas de estudo A lei do ajuste fiscal permite que a Lei Orçamentária Anual destine, a cada exercício, parcela dos recursos não reembolsáveis do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) para a concessão e o pagamento de bolsas de estudo e de pesquisa no ensino superior e demais auxílios a ela vinculados ou para formação, capacitação e fixação de recursos humanos para o desenvolvimento científico. Na prática, se o orçamento da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (Capes) ou do Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) sofrer cortes, o FNDCT poderá custear o pagamento das bolsas. Óleo diesel Excepcionalmente para o ano de 2026, o projeto autoriza o governo a deduzir da meta fiscal até R$ 10,5 bilhões em despesas com subvenções econômicas a produtores e importadores de óleo diesel para tentar conter a alta do combustível no mercado interno, devido à guerra dos Estados Unidos e Israel contra o Irã. O argumento é que os gastos extraordinários com subsídio aos combustíveis foram bancados com receita também extraordinária advinda do aumento dos preços do petróleo. Contenção de despesas A lei torna obrigatórias regras recentes da Lei Complementar 235 para contenção de despesas, independentemente de o relatório de receitas e despesas projetar déficit. Fica proibido incluir, na receita corrente líquida (RCL) da União, o dinheiro da venda de petróleo a que o governo federal tem direito nos contratos de exploração sob o regime de partilha. A RCL é usada, por exemplo, como base de cálculo para o piso constitucional (mínimo de recursos a ser destinado para uma determinada área) do governo federal para a saúde. O Executivo argumenta que receitas com a comercialização desse petróleo são receitas patrimoniais ou extraordinárias com destinação específica (como o Fundo Social), e não receitas tributárias recorrentes para sustentar despesas obrigatórias permanentes. A lei também tira da RCL a receita obtida com o imposto de exportação de petróleo (aumentado neste ano devido à alta do preço da commodity provocada pela guerra). Dispositivo introduzido durante a tramitação no Senado excluiu o Fundo Constitucional do Distrito Federal dessa norma, permitindo o cálculo da receita corrente líquida sem reduções. A intenção do governo inicialmente era incluir o fundo na nova regra. Compensação de tributos Pelo lado da receita, o projeto pretende ampliar a arrecadação efetiva do governo a curto prazo, diminuindo o quanto as empresas podem usar de créditos tributários para compensar impostos a pagar. Esses créditos decorrem, principalmente, de causas ganhas na Justiça. Os percentuais de redução da compensação poderão ser diferenciados em função do valor total ou do tipo de crédito usado na compensação. Devido às regras de transição da reforma tributária, os créditos do PIS e da Cofins (que deixarão de existir a partir do próximo ano) poderão ser compensados no pagamento da Contribuição sobre Bens e Serviços (CBS), o novo tributo que irá substituí-los. Isso deverá evitar o represamento de créditos pequenos, não relacionados com causas perdidas pela União na Justiça, por exemplo. A estimativa de economia é de R$ 12,8 bilhões a R$ 18,3 bilhões. Incentivos tributários Também pelo lado da receita, o governo espera arrecadação a mais (cerca de R$ 15 bilhões) com a diminuição dos incentivos e deduções tributárias em 10 pontos percentuais. A redução gradual está prevista na Emenda Constitucional 109, que prevê período de oito anos para o total de incentivos e renúncias ficar em 2% do PIB. Embora a renúncia total antes das reduções fosse calculada em torno de R$ 600 bilhões ao ano, várias exceções criadas a partir da emenda constitucional reduziram o total passível de corte. A nova lei complementar mantém os incentivos, isenções ou benefícios tributários na compra de automóvel por pessoas com deficiência ou com transtorno do espectro autista. Supersalários Em relação aos supersalários, a LC 239 prevê que o Congresso Nacional vote, em até 60 dias da publicação da futura lei, projeto para definir o que pode ser considerado indenização a ser paga fora do teto constitucional do funcionalismo. Após virar lei, a LDO deverá prever os valores reduzidos dos gastos com pessoal em virtude da nova regra. O total que vier a ser economizado com a folha do Executivo será destinado a investimentos ou ao financiamento de atividades finalísticas do Sistema Único de Segurança Pública (Susp) e do Sistema Nacional de Atendimento Socioeducativo. Já a economia obtida no âmbito do Judiciário e do Legislativo poderá ser usada com despesas de pessoal nos próprios poderes ou órgãos autônomos (Ministério Público e Defensoria Pública), sendo proibida a redução de suas dotações orçamentárias e dos limites individualizados de despesas primárias. Com Agência Câmara",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/24/lei-do-ajuste-fiscal-e-publicada-e-ja-esta-valendo",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-24T20:49:21Z",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "CBS",
-        "PIS/COFINS",
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-24T20:56:47",
-      "primeira_vez_em": "2026-11-24T20:56:47"
-    },
-    "bd062d35b726a601": {
-      "id": "bd062d35b726a601",
-      "titulo": "Humberto Costa celebra aprovação do projeto de ajuste fiscal",
-      "resumo": "Em pronunciamento nesta terça-feira (24), o senador Humberto Costa (PT-PE) comemorou a aprovação, pela Câmara dos Deputados, do projeto de ajuste fiscal. Segundo o parlamentar, a proposta (PLP 299/2026) permite conciliar o equilíbrio das contas públicas com a manutenção de políticas sociais. O texto foi acatado pelos deputados sem alterações em relação à versão do Senado. Sancionado pela Presidência da República já nesta terça, foi publicado em edição extra do Diário Oficial da União (DOU) como Lei Complementar 239/2026. — Temos de fazer caber no Orçamento a agenda que venceu nas urnas e de modo que os programas possam ser ampliados e sustentados ao longo dos próximos anos, com a responsabilidade que nos cabe — disse. A nova norma prevê a redução do limite de crescimento das despesas de 2,5% para 2% acima da inflação, caso haja risco de descumprimento da meta fiscal. Humberto destaca, porém, que o ajuste será gradual, e as obrigações constitucionais ficarão protegidas do mecanismo de contenção. O senador afirmou que o piso da educação está mantido, e a saúde deverá receber cerca de R$ 20 bilhões a mais no próximo ano. Segundo Humberto, a valorização do salário mínimo e a preservação de benefícios também estão entre as prioridades. — O plano é bem desenhado e oferece instrumentos para 2027 acolhendo quem mais precisa. Para quem depende do Benefício de Prestação Continuada [BPC], por exemplo, o reajuste que acompanha o salário mínimo faz diferença na compra do mês. Para quem espera uma consulta ou um exame pelo SUS, o que interessa é saber se haverá equipe, equipamento e atendimento — defendeu. Lurya Rocha, sob supervisão de Dante Accioly",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/24/humberto-costa-celebra-aprovacao-do-projeto-de-ajuste-fiscal",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-24T20:04:08Z",
-      "impacto": "alto",
-      "tags": [],
-      "coletado_em": "2026-11-24T20:56:47",
-      "primeira_vez_em": "2026-11-24T20:56:47"
-    },
-    "c096ec0816030d2a": {
-      "id": "c096ec0816030d2a",
-      "titulo": "Reparação para população negra precisa ser política de Estado, afirma Zenaide",
-      "resumo": "A senadora Zenaide Maia (PSD-RN) defendeu, nesta terça-feira (24), a adoção de políticas públicas permanentes voltadas à reparação histórica da população negra e ao combate às desigualdades sociais. Em pronunciamento no Plenário, a parlamentar lembrou que o Brasil foi um dos últimos países a abolir a escravidão, em 1888. Em referência ao feriado do Dia Nacional de Zumbi e da Consciência Negra, celebrado na última sexta-feira (20), Zenaide destacou que o mês de novembro convoca a sociedade para um exercício de cidadania e responsabilidade coletiva sobre o passado, o presente e o futuro do país. — Temos que colocar no Orçamento público a população negra deste país. Precisa ser uma política permanente de Estado brasileiro a reparação histórica dessa chaga da escravidão, que condenou tantos brasileiros à miséria, à fome e à falta de morada digna — afirmou. Entre os avanços legislativos, a senadora destacou a Lei de Cotas, de 2012, que ela afirmou considerar uma questão de justiça social e reparação histórica, e a chamada PEC das Empregadas Domésticas, a Emenda Constitucional 72, de 2013. Zenaide observou, no entanto, que, mesmo após a aprovação desta última, ainda são realizadas operações de combate ao trabalho análogo à escravidão. A parlamentar também ressaltou a importância da representatividade da população negra nas artes e nos veículos de comunicação como forma de democratizar esses espaços. Ela lembrou personalidades negras que marcaram a história do país, como os ex-senadores Abdias Nascimento (1914–2011) e Benedita da Silva. Zenaide chamou a atenção para a violência contra as mulheres negras, que representam a maioria das vítimas de feminicídio no país. Segundo dados do Fórum Brasileiro de Segurança Pública apresentados pela senadora, dos 5.729 registros oficiais desse crime entre 2021 e 2024, 62,6% das vítimas eram negras. Ao abordar a situação de crianças e adolescentes negros, a parlamentar defendeu investimentos em educação pública de qualidade e na ampliação da oferta de ensino em tempo integral. Para ela, a falta de acesso à escola durante o período de trabalho dos pais pode deixar as crianças vulneráveis ao aliciamento pelo crime. — Quem quis reduzir a violência investiu em educação pública de qualidade, em tempo integral. Por isso, defendo políticas públicas e avanços legislativos como o Programa Bolsa Família, a Lei Maria da Penha, o Prouni, os institutos federais de educação tecnológica, o Sistema Único de Saúde (SUS) — disse. Vitória Clementino, sob supervisão de Dante Accioly",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/24/reparacao-para-populacao-negra-precisa-ser-politica-de-estado-afirma-zenaide",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-24T19:59:38Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-24T20:56:47",
-      "primeira_vez_em": "2026-11-24T20:56:47"
-    },
-    "3ed32708ea0782ce": {
-      "id": "3ed32708ea0782ce",
-      "titulo": "Paim defende votação rápida do Estatuto dos Cães e Gatos",
-      "resumo": "O senador Paulo Paim (PT-RS) comemorou nesta terça-feira (24) a aprovação, pela Comissão de Meio Ambiente (CMA), do projeto de lei que institui o Estatuto dos Cães e Gatos. O PL 6.191/2025, que estabelece direitos e deveres relacionados à proteção e ao bem-estar dos animais, segue agora para votação no Plenário do Senado, em regime de urgência. — O estatuto reconhece esses animais como seres sencientes, capazes de sentir dor, sofrimento, medo, prazer e afeto. Esperamos que a votação aconteça de forma urgente — afirmou Paim, em pronunciamento. O Brasil tem cerca de 160 milhões de animais de estimação, segundo estimativa citada pelo senador, o que coloca o país na terceira posição mundial em população de pets. De acordo com Paim, deputados que acompanharam a discussão já manifestaram compromisso de votar a proposta rapidamente na Câmara, caso seja aprovada pelo Senado. O parlamentar lembrou que a proposta surgiu de uma iniciativa de organizações de proteção animal durante a tragédia climática que atingiu o Rio Grande do Sul, em 2024. O texto foi apresentado como sugestão legislativa à Comissão de Direitos Humanos (CDH), que a transformou em projeto de lei sob a relatoria de Paim. Lurya Rocha, sob supervisão de Dante Accioly",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/24/paim-defende-votacao-rapida-do-estatuto-dos-caes-e-gatos",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-24T19:34:01Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-24T20:56:47",
-      "primeira_vez_em": "2026-11-24T20:56:47"
-    },
-    "8a3bcdad0a222bef": {
-      "id": "8a3bcdad0a222bef",
-      "titulo": "Chico Rodrigues comemora liberação de R$ 115 milhões para Roraima",
-      "resumo": "O senador Chico Rodrigues (PSB-RR) comemorou a sanção da Lei 15.549, de 2026, que determina a liberação de crédito especial de R$ 115 milhões para despesas relacionadas ao atendimento de imigrantes venezuelanos em Roraima. Em pronunciamento no Plenário nesta terça-feira (24), o sendaor afirmou que os recursos devem aliviar a pressão sobre o orçamento estadual e reforçar os serviços de educação, saúde e segurança pública. — Lógico que é necessário que o governo federal tome uma iniciativa no sentido de mitigar os efeitos dessas despesas, que são despesas recorrentes tanto na área da segurança pública quanto na área da agricultura e, principalmente, da saúde, pois criam um certo gap entre a necessidade do estado e o atendimento da população brasileira e dos imigrantes que ali vivem — disse. Segundo Chico Rodrigues, o governo estadual havia solicitado o ressarcimento de aproximadamente R$ 300 milhões à União pelas despesas decorrentes da migração venezuelana. Após decisão do Supremo Tribunal Federal (STF) e acordo com o governo federal, o valor foi fixado em R$ 115 milhões. O senador informou que cerca de 120 mil venezuelanos vivem atualmente em Roraima e defendeu a transferência dos recursos ainda neste ano. — Estamos fazendo gestões junto ao governo federal, à Presidência da República, à Casa Civil, ao Ministério do [Planejamento], ao Ministério da Fazenda também, para que possamos, realmente, num prazo o mais curto possível, resolver isso e que esses recursos venham a ser disponibilizados para o estado de Roraima — afirmou.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/24/chico-rodrigues-comemora-liberacao-de-r-115-milhoes-para-roraima",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-24T19:30:49Z",
-      "impacto": "médio",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-24T20:56:47",
-      "primeira_vez_em": "2026-11-24T20:56:47"
-    },
-    "67cb245dae5fe223": {
-      "id": "67cb245dae5fe223",
-      "titulo": "SC tem menor desigualdade salarial entre pretos e brancos, aponta Esperidião Amin",
-      "resumo": "O senador Esperidião Amin (PP-SC), em pronunciamento por videoconferência nesta terça-feira (24), chamou a atenção para as diferenças de remuneração entre trabalhadores de diferentes grupos raciais no Brasil. O parlamentar citou um levantamento atribuído ao Instituto Brasileiro de Geografia e Estatística (IBGE), segundo o qual seu estado, Santa Catarina, apresenta a menor desigualdade salarial entre pretos, pardos e indígenas, de um lado, e brancos e amarelos, de outro. Segundo os dados citados, a diferença de rendimentos em Santa Catarina é de pouco mais de 20%, enquanto, na unidade da Federação com o maior índice, chega a 46%. Todos os estados precisam melhorar, reconheceu Amin. — Fico menos triste ao constatar que o estado que eu tenho a honra de representar é o estado que ostenta o menor quociente de injustiça, digamos assim. Santa Catarina está menos mal do que o Brasil. Nesse ranking, Santa Catarina eu acho que não serve como exemplo de número, mas como exemplo de atitude — concluiu, ressalvando que o estudo não levou em conta o trabalho informal. Amin afirmou que os resultados mostram a necessidade de políticas públicas para combater desigualdades históricas na remuneração dos trabalhadores. O senador também lembrou a trajetória de Antonieta de Barros, primeira mulher negra a ocupar um cargo legislativo no Brasil, e citou estudos sobre relações raciais em Santa Catarina. Para ele, a legislação deve contribuir para reduzir as diferenças salariais entre homens e mulheres e entre os grupos raciais. Ministros do STF No mesmo discurso, o senador manifestou preocupação com as alterações entre dois relatórios da Polícia Federal encaminhados à Procuradoria-Geral da República sobre possíveis ligações de ministros do Supremo Tribunal Federal (STF) com Daniel Vorcaro, ligado ao Banco Master. Segundo o parlamentar, o primeiro relatório mencionava três ministros, enquanto o segundo passou a mencionar quatro. Ele defendeu que o assunto volte a ser examinado pela Comissão de Constituição e Justiça (CCJ) e que as alterações sejam esclarecidas.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/24/sc-tem-menor-desigualdade-salarial-entre-pretos-e-brancos-aponta-esperidiao-amin",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-24T19:21:25Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-24T20:56:47",
-      "primeira_vez_em": "2026-11-24T20:56:47"
-    },
-    "e08267fcd86ea580": {
-      "id": "e08267fcd86ea580",
-      "titulo": "Políticas de gênero e raça precisam estar na execução orçamentária, mostra debate",
-      "resumo": "Apesar da inclusão das agendas de gênero e raça no planejamento dos orçamentos públicos, ainda é preciso garantir os recursos para que essas políticas sejam efetivamente executadas. Essa é a avaliação dos participantes de audiência pública desta terça-feira (24) na Comissão Mista de Orçamento (CMO), que debateu o Projeto de Lei Orçamentária Anual (PLOA) de 2027 sob as perspectivas de gênero e raça. O debate foi requerido pela deputada Denise Pessôa (PT-RS). Ela afirmou que considerar as desigualdades de gênero e raça na elaboração do Orçamento da União é necessário para orientar as políticas públicas e garantir que os recursos cheguem às populações que mais precisam. — O Orçamento não é neutro, ele mostra as prioridades de um país — afirmou. Planejamento e execução Representante do Ministério do Planejamento e Orçamento, Elaine Xavier apresentou os instrumentos utilizados pelo governo federal para identificar e acompanhar os gastos destinados às agendas transversais de mulheres e de igualdade racial. Segundo ela, o processo começa com a identificação das ações durante a elaboração do PLOA, passa pela validação das informações pelos ministérios responsáveis e inclui o acompanhamento dos valores efetivamente executados. Entre os desafios, Elaine Xavier destacou que, apesar dos avanços metodológicos e da ampliação da transparência, ainda é necessário aperfeiçoar a relação entre as metas do PPA e os recursos orçamentários, ampliar a produção de dados pelos órgãos executores e utilizar as informações disponíveis para orientar as decisões de alocação de recursos. Representante adjunta da ONU Mulheres Brasil, Ana Carolina Querino destacou que receitas e despesas públicas têm impactos diferentes sobre homens e mulheres, especialmente sobre mulheres negras, indígenas, rurais e com deficiência. Ela citou instrumentos já existentes para acompanhar os gastos com políticas de igualdade de gênero, como o relatório A Mulher no Orçamento e as agendas transversais do Plano Plurianual (PPA) 2024-2027. Mas defendeu o aperfeiçoamento dos mecanismos de identificação e monitoramento dos recursos, a ampliação dos dados por raça e território e o reconhecimento das políticas de cuidado como investimento. A representante do Conselho Nacional dos Direitos da Mulher, Iyá Sandrali, disse que as perspectivas de gênero e raça devem ser consideradas em todas as etapas do ciclo orçamentário, do planejamento à execução e à avaliação dos gastos públicos. Ela ressaltou que a previsão de recursos, por si só, não garante a implementação das políticas. — Não basta saber quanto foi previsto no Orçamento, nós precisamos acompanhar o quanto foi efetivamente executado, quais as políticas foram implementadas e quais resultados foram alcançados — disse. Emendas parlamentares Coordenadora-geral dos Direitos da Mulher da Câmara dos Deputados, deputada Jack Rocha (PT-ES) defendeu a inclusão de metas específicas de gênero e raça na Lei de Diretrizes Orçamentárias (LDO) de 2027 e na Lei Orçamentária Anual (LOA). Segundo ela, embora o PPA 2024-2027 tenha incorporado a agenda transversal das mulheres, a execução do Orçamento ainda não assegura recursos específicos para essas políticas. A deputada também apresentou dados sobre a distribuição de emendas parlamentares entre 2024 e 2026. De acordo com estudo da Secretaria da Mulher da Câmara, políticas para mulheres, igualdade racial, direitos humanos e povos indígenas receberam 1,4% dos recursos das emendas individuais, 0,6% das emendas de comissão e 0,34% das emendas de bancada. — Não podemos, como Legislativo, exigir que o Executivo alinhe suas prioridades orçamentárias se não corrigirmos as nossas prioridades. A crítica precisa ser honesta e precisa ser uma autocrítica deste Parlamento — afirmou. A secretária executiva do Ministério das Mulheres, Eutália Barbosa, afirmou que a pasta busca ampliar sua capacidade de execução orçamentária e a articulação com outros órgãos do governo para implementar políticas voltadas às mulheres. Ela defendeu a destinação de emendas parlamentares a ações previstas nos programas e no planejamento da pasta. Segundo Eutália Barbosa, o orçamento discricionário da pasta cresceu 254,5% em relação a 2023. Apesar disso, houve redução dos valores recebidos por meio de emendas individuais e ausência de emendas coletivas em 2025. Para ela, as emendas coletivas podem viabilizar projetos estruturantes. — As emendas parlamentares são orçamento público. Elas também compõem o orçamento público dos nossos órgãos e elas precisam estar antenadas, afinadas, concatenadas com o que diz os nossos programas e com o que diz o nosso planejamento — afirmou. A assessora política do Instituto de Estudos Socioeconômicos (Inesc), Carmela Morena Zigoni Pereira, defendeu a definição de percentuais mínimos para destinação de emendas parlamentares a políticas voltadas às mulheres e à igualdade racial. A medida, segundo ela, poderia ser incluída na LDO. A assessora também recomendou atenção especial às emendas de bancada e de comissão para ampliar o financiamento dessas políticas. Também participaram da audiência as deputadas Laura Carneiro (PSD-RJ) e Antônia Lúcia (MDB-AC); a educadora e assessora técnica do Centro Feminista de Estudos e Assessoria (CFEMEA), Laura Lyrio Gonçalves; e a representante do Ministério da Igualdade Racial, Bárbara Souza.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/24/politicas-de-genero-e-raca-precisam-estar-na-execucao-orcamentaria-mostra-debate",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-24T19:17:52Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-24T20:56:47",
-      "primeira_vez_em": "2026-11-24T20:56:47"
-    },
-    "b3dadfae33f90ac0": {
-      "id": "b3dadfae33f90ac0",
-      "titulo": "Avançam diretrizes para política de apoio à indústria brasileira",
-      "resumo": "A Comissão de Assuntos Econômicos (CAE) aprovou nesta terça-feira (24) as bases para uma futura política de reindustrialização nacional. O PL 4.133/2023 define diretrizes para a política industrial, tecnológica, de inovação e de comércio exterior brasileira, com vistas à maior competitividade e à inovação. Entre as diretrizes, estão o foco na venda internacional de produtos industrializados, com exportações de maior valor agregado, além da atenção para inteligência artificial, data centers e melhor infraestrutura logística. Os instrumentos da política deverão incluir incentivos fiscais (que reduzem impostos a determinados setores), uso de empresas estatais e financiamento, estabelece o projeto de lei, que segue para a Comissão de Ciência e Tecnologia (CCT). O texto determina que a política industrial, tecnológica e de comércio exterior do país seja definida no primeiro ano de cada governo, com objetivos e metas quantitativas e qualitativas de todos os programas e ações federais pertinentes. De autoria do deputado Heitor Schuch (PSD-RS), o projeto recebeu relatório favorável do senador Cid Gomes (PSB-CE), lido na reunião da CAE pelo senador Izalci Lucas (PL-DF). Izalci apontou que as empresas beneficiadas pelas medidas de incentivo deverão assumir obrigações para assegurar os objetivos da política. Além disso, terão de prestar informações ao governo, ressaltou: — A exigência de contrapartidas, a fixação de metas e indicadores mensuráveis e a criação de sistema de monitoramento são essenciais para que o apoio seja mantido apenas enquanto produzir resultados verificáveis. A reunião foi presidida pelo senador Hamilton Mourão (Republicanos-RS). Superação de desafios Segundo a proposta, a política poderá ser elaborada em formato de “missões”, com “metas ambiciosas com respectivos prazos de realização” voltadas para resolver os desafios que o governo entender mais relevantes para a sociedade. Os objetivos e as metas deverão considerar empregos criados, salários, redução das emissões de gases de efeito estufa e desigualdades regionais. O Tribunal de Contas da União (TCU) não responsabilizará o gestor público que não alcançar os resultados esperados, exceto se houver dolo (intenção) ou erro grosseiro na gestão. As avaliações do órgão terão caráter orientador no âmbito da política. Governo como cliente O texto amplia as vantagens de produtos e serviços nacionais nas compras de órgãos públicos. Hoje a Lei de Licitações proíbe tratamento diferenciado entre empresas brasileiras e estrangeiras, o que deverá ser revogado, se o projeto for sancionado. Nas situações que o Poder Executivo estabelecer, a contratação de bens ou serviços brasileiros poderá ser obrigatória. A medida também aumenta a margem de preferência para os concorrentes nacionais, mecanismo que permite que produtos brasileiros vençam as licitações mesmo quando forem mais caros que os estrangeiros. A margem será de: 20% para bens e serviços nacionais, o que significa que esses itens podem ser escolhidos se custarem até 20% a mais que os concorrentes do exterior. Hoje, o percentual de até 20% vale apenas para alguns casos oriundos de inovação tecnológica no país; 30% para bens e serviços nacionais que cumpram critérios de sustentabilidade ou resultem de inovação. Nas contratações de tecnologia da informação, a compra poderá ser restrita a itens com tecnologia desenvolvida no país. Além disso, a margem de preferência também poderá valer para empresas estatais, concessões e permissões de serviços públicos, e para parcerias público-privadas. Comércio exterior O projeto amplia as possibilidades de resposta brasileira contra países que tarifam produtos nacionais. Pelo texto, o Poder Executivo definirá posteriormente as contramedidas previstas na Lei da Reciprocidade Econômica. Hoje a lei prevê um número limitado de instrumentos, como a suspensão de concessões comerciais e obrigações sobre propriedade intelectual. Para proteger a indústria e a soberania brasileira, as diretrizes para comércio exterior preveem: foco em acordos comerciais que ampliem mercados para produtos e serviços brasileiros de maior valor agregado; mapeamento e soluções negociais para impostos de importação ou outras restrições comerciais, como exigências sanitárias; diversificação da pauta exportadora; melhoria da infraestrutura logística; políticas de propriedade intelectual; desenvolvimento de serviços digitais, em especial a inteligência artificial e data centers. O Poder Executivo poderá impor condições a investimentos estrangeiros diretos no Brasil quando houver ameaça à segurança nacional ou a setores estratégicos. Também deverá buscar a soberania energética, por exemplo, ao melhorar a capacidade de refino de petróleo e da geração de energias renováveis. Se for aprovada pelo Congresso, a política deverá ser regulamentada pelo Poder Executivo.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/24/avancam-diretrizes-para-politica-de-apoio-a-industria-brasileira",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-24T19:17:07Z",
-      "impacto": "alto",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-24T20:56:47",
-      "primeira_vez_em": "2026-11-24T20:56:47"
-    },
-    "4c4251718303d2c9": {
-      "id": "4c4251718303d2c9",
-      "titulo": "Simples Nacional: veja o que muda com a nova resolução do CGSN",
-      "resumo": "Resolução CGSN nº 196/2026 adapta o regime à Reforma Tributária e estabelece mudanças na declaração de receitas",
-      "link": "https://jornalcontabil.com.br/noticia/simples-nacional-veja-o-que-muda-com-a-nova-resolucao-do-cgsn/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Tue, 24 Nov 2026 19:11:28 +0000",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "Simples Nacional"
-      ],
-      "coletado_em": "2026-11-24T20:57:00",
-      "primeira_vez_em": "2026-11-24T20:57:00"
-    },
-    "a54e893b53b349e7": {
-      "id": "a54e893b53b349e7",
-      "titulo": "DeRE: veja quem pode acessar o novo ambiente de testes da CBS",
-      "resumo": "Receita Federal liberou o acesso ao ambiente de testes, permitindo que empresas validem declarações e sistemas antes de 2027",
-      "link": "https://jornalcontabil.com.br/noticia/dere-veja-quem-pode-acessar-o-novo-ambiente-de-testes-da-cbs/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Tue, 24 Nov 2026 19:02:49 +0000",
-      "impacto": "alto",
-      "tags": [
-        "CBS"
-      ],
-      "coletado_em": "2026-11-24T20:57:00",
-      "primeira_vez_em": "2026-11-24T20:57:00"
-    },
-    "42468bc7e4c46c49": {
-      "id": "42468bc7e4c46c49",
-      "titulo": "Reforma Tributária: o que os escritórios contábeis precisam organizar para 2027?",
-      "resumo": "Mudanças na tributação exigem revisão de cadastros, documentos fiscais, contratos e atendimento aos clientes",
-      "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-o-que-os-escritorios-contabeis-precisam-organizar-para-2027/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Tue, 24 Nov 2026 18:25:42 +0000",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-11-24T20:57:00",
-      "primeira_vez_em": "2026-11-24T20:57:00"
-    },
-    "6047c8307e9023cf": {
-      "id": "6047c8307e9023cf",
-      "titulo": "É possível sair de férias antes de completar 1 ano na empresa?",
-      "resumo": "Entenda como funciona o cálculo e quais regras a empresa deve seguir",
-      "link": "https://jornalcontabil.com.br/noticia/e-possivel-sair-de-ferias-antes-de-completar-1-ano-na-empresa-2/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Tue, 24 Nov 2026 17:32:43 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-24T20:57:00",
-      "primeira_vez_em": "2026-11-24T20:57:00"
-    },
-    "1a84751e3e67bef0": {
-      "id": "1a84751e3e67bef0",
-      "titulo": "Como comparar empresas de mudanças em São Paulo: orçamento, contrato e documentação",
-      "resumo": "Da pesquisa de fornecedores à aprovação do pagamento, critérios claros ajudam famílias e empresas a comparar propostas e controlar despesas. Contratar uma mudança residencial ou corporativa em São Paulo exige decisões que começam antes da chegada do caminhão. Volume de bens, condições de acesso, serviços de embalagem e disponibilidade do imóvel precisam estar definidos para […]",
-      "link": "https://jornalcontabil.com.br/noticia/como-comparar-empresas-de-mudancas-em-sao-paulo-orcamento-contrato-e-documentacao/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Tue, 24 Nov 2026 16:39:44 +0000",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-24T20:57:00",
-      "primeira_vez_em": "2026-11-24T20:57:00"
-    },
-    "be1a48a38002f387": {
-      "id": "be1a48a38002f387",
-      "titulo": "Férias coletivas: o que acontece se a empresa errar a comunicação ou o pagamento?",
-      "resumo": "Chegou o fim do ano, e muita empresa já pensa em parar as atividades por alguns dias. O comunicado de férias coletivas ao MTE é o primeiro passo para fazer isso do jeito certo. Quando o aviso sai fora do prazo ou o pagamento atrasa, a empresa pode enfrentar multa, questionamentos na Justiça e retrabalho […]",
-      "link": "https://jornalcontabil.com.br/noticia/ferias-coletivas-o-que-acontece-se-a-empresa-errar-a-comunicacao-ou-o-pagamento/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Tue, 24 Nov 2026 16:31:47 +0000",
-      "impacto": "alto",
-      "tags": [
-        "Prazo/Obrigação",
-        "Multa/Penalidade"
-      ],
-      "coletado_em": "2026-11-24T20:57:00",
-      "primeira_vez_em": "2026-11-24T20:57:00"
     },
     "c69b7257967a4d75": {
       "id": "c69b7257967a4d75",
@@ -2489,7 +2218,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:36:38",
+      "coletado_em": "2026-12-25T17:29:27",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "894019a17df6e318": {
@@ -2503,7 +2232,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:36:38",
+      "coletado_em": "2026-12-25T17:29:27",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     "a330f3cbbf29e89c": {
@@ -3340,7 +3069,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:55",
+      "coletado_em": "2026-12-25T17:26:35",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "8bcce2d42fae7330": {
@@ -3357,7 +3086,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:55",
+      "coletado_em": "2026-12-25T17:26:35",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "d022dbd4a680d79a": {
@@ -3375,7 +3104,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-22T17:46:55",
+      "coletado_em": "2026-12-25T17:26:35",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "48a06d52fb5e99f9": {
@@ -3391,7 +3120,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:57",
+      "coletado_em": "2026-12-25T17:26:37",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     "7d500fd98b3a838c": {
@@ -3407,7 +3136,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:59",
+      "coletado_em": "2026-12-25T17:26:40",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     "e6ac9f42c3114246": {
@@ -3424,7 +3153,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-22T17:47:01",
+      "coletado_em": "2026-12-25T17:26:42",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     "28b77a5d1fe5fa6b": {
@@ -3577,7 +3306,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-24T17:29:39",
+      "coletado_em": "2026-12-25T17:26:23",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "adaabc48ea021ed2": {
@@ -3949,7 +3678,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-24T17:29:19",
+      "coletado_em": "2026-12-25T17:26:18",
       "primeira_vez_em": "2026-12-05T18:59:50"
     },
     "71654377b08ad95c": {
@@ -4113,7 +3842,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:36:38",
+      "coletado_em": "2026-12-25T17:29:27",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     "7cc77375b007a0af": {
@@ -4127,7 +3856,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:36:38",
+      "coletado_em": "2026-12-25T17:29:27",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     "7866100b0adc975e": {
@@ -4398,7 +4127,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:55",
+      "coletado_em": "2026-12-25T17:26:35",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "64007d4dcc991ffe": {
@@ -4819,7 +4548,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-24T17:29:39",
+      "coletado_em": "2026-12-25T17:26:23",
       "primeira_vez_em": "2026-12-10T01:11:43"
     },
     "dab0c0e3015ea1ed": {
@@ -5151,7 +4880,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-24T17:29:39",
+      "coletado_em": "2026-12-25T17:26:23",
       "primeira_vez_em": "2026-12-11T03:59:21"
     },
     "73fa0443ced691ee": {
@@ -5469,7 +5198,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:36:38",
+      "coletado_em": "2026-12-25T17:29:27",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     "76f8dbe2eac0658c": {
@@ -5483,7 +5212,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:36:38",
+      "coletado_em": "2026-12-25T17:29:27",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     "e9c94fe04028caf1": {
@@ -5497,7 +5226,7 @@
       "data_publicacao": "2026-12-10T19:10:40Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-22T17:46:33",
+      "coletado_em": "2026-12-25T17:26:20",
       "primeira_vez_em": "2026-12-12T03:51:23"
     },
     "ee4aeaadac7a2992": {
@@ -5834,7 +5563,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-24T17:29:39",
+      "coletado_em": "2026-12-25T17:26:23",
       "primeira_vez_em": "2026-12-15T08:06:55"
     },
     "81810d5352311fb4": {
@@ -6318,7 +6047,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:36:38",
+      "coletado_em": "2026-12-25T17:29:27",
       "primeira_vez_em": "2026-12-15T08:09:59"
     },
     "713f0077a05e8d70": {
@@ -6332,7 +6061,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:29:39",
+      "coletado_em": "2026-12-25T17:26:23",
       "primeira_vez_em": "2026-12-16T04:53:40"
     },
     "55653e9ca5148c98": {
@@ -6346,7 +6075,7 @@
       "data_publicacao": "15/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-22T17:46:41",
+      "coletado_em": "2026-12-25T17:26:27",
       "primeira_vez_em": "2026-12-16T04:53:43"
     },
     "e6c39e5e36aeff62": {
@@ -6620,7 +6349,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-24T17:29:39",
+      "coletado_em": "2026-12-25T17:26:23",
       "primeira_vez_em": "2026-12-16T20:05:37"
     },
     "a5e532eabdea461d": {
@@ -6814,7 +6543,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-24T17:38:22",
+      "coletado_em": "2026-12-25T17:31:15",
       "primeira_vez_em": "2026-12-16T20:09:59"
     },
     "a48dae159f5b48d2": {
@@ -6845,7 +6574,7 @@
       "data_publicacao": "16/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-22T17:46:41",
+      "coletado_em": "2026-12-25T17:26:27",
       "primeira_vez_em": "2026-12-17T16:59:51"
     },
     "139b766d04efac45": {
@@ -7126,7 +6855,7 @@
       "data_publicacao": "17/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-22T17:46:41",
+      "coletado_em": "2026-12-25T17:26:27",
       "primeira_vez_em": "2026-12-18T16:33:07"
     },
     "6520cd2c58461c6e": {
@@ -7361,7 +7090,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:34:41",
+      "coletado_em": "2026-12-25T17:28:10",
       "primeira_vez_em": "2026-12-18T16:34:47"
     },
     "02a7947658b245dd": {
@@ -7375,7 +7104,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:35:51",
+      "coletado_em": "2026-12-25T17:28:40",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     "73e23192a0e1aec3": {
@@ -7389,7 +7118,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:35:51",
+      "coletado_em": "2026-12-25T17:28:40",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     "d45b5c4e097973f0": {
@@ -7403,7 +7132,7 @@
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-22T17:46:42",
+      "coletado_em": "2026-12-25T17:26:28",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     "5ebbe21628a5bd87": {
@@ -7420,7 +7149,7 @@
         "Reforma Tributária",
         "CBS"
       ],
-      "coletado_em": "2026-12-22T17:46:42",
+      "coletado_em": "2026-12-25T17:26:28",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     "9f11042e96eaae7c": {
@@ -7434,7 +7163,7 @@
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-22T17:46:42",
+      "coletado_em": "2026-12-25T17:26:28",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     "0c8b2b59149f8615": {
@@ -7601,7 +7330,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-22T17:46:55",
+      "coletado_em": "2026-12-25T17:26:35",
       "primeira_vez_em": "2026-12-19T15:39:21"
     },
     "eb4d61fadeb2d591": {
@@ -7676,7 +7405,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-24T17:29:39",
+      "coletado_em": "2026-12-25T17:26:23",
       "primeira_vez_em": "2026-12-20T15:54:10"
     },
     "944a6b451f3913a4": {
@@ -7706,7 +7435,7 @@
       "data_publicacao": "21/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-22T17:46:42",
+      "coletado_em": "2026-12-25T17:26:28",
       "primeira_vez_em": "2026-12-21T19:59:26"
     },
     "62223220585b6fec": {
@@ -7904,7 +7633,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:34:41",
+      "coletado_em": "2026-12-25T17:28:10",
       "primeira_vez_em": "2026-12-21T20:00:57"
     },
     "b418cf847639bce7": {
@@ -7918,7 +7647,7 @@
       "data_publicacao": "22/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-22T17:46:41",
+      "coletado_em": "2026-12-25T17:26:27",
       "primeira_vez_em": "2026-12-22T17:46:41"
     },
     "5da6e3ad6d2ba470": {
@@ -7934,7 +7663,7 @@
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-22T17:46:41",
+      "coletado_em": "2026-12-25T17:26:27",
       "primeira_vez_em": "2026-12-22T17:46:41"
     },
     "29608280fb8aef9e": {
@@ -7948,7 +7677,7 @@
       "data_publicacao": "21/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-22T17:46:42",
+      "coletado_em": "2026-12-25T17:26:28",
       "primeira_vez_em": "2026-12-22T17:46:42"
     },
     "593d0195596eafc0": {
@@ -8143,7 +7872,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:34:41",
+      "coletado_em": "2026-12-25T17:28:10",
       "primeira_vez_em": "2026-12-22T17:48:39"
     },
     "01700b69c98944a8": {
@@ -8159,7 +7888,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-24T17:29:39",
+      "coletado_em": "2026-12-25T17:26:23",
       "primeira_vez_em": "2026-12-23T17:40:33"
     },
     "0d85a83f82add06f": {
@@ -8262,7 +7991,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-24T17:29:39",
+      "coletado_em": "2026-12-25T17:26:23",
       "primeira_vez_em": "2026-12-24T17:29:39"
     },
     "97c9fc474d7baec8": {
@@ -8276,7 +8005,7 @@
       "data_publicacao": "Thu, 24 Dec 2026 17:24:27 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:33:09",
+      "coletado_em": "2026-12-25T17:26:50",
       "primeira_vez_em": "2026-12-24T17:33:09"
     },
     "8eaf1c6dd2065b94": {
@@ -8294,7 +8023,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-24T17:33:09",
+      "coletado_em": "2026-12-25T17:26:50",
       "primeira_vez_em": "2026-12-24T17:33:09"
     },
     "9944a9e3841b4cc4": {
@@ -8308,7 +8037,7 @@
       "data_publicacao": "Thu, 24 Dec 2026 16:18:19 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:33:09",
+      "coletado_em": "2026-12-25T17:26:50",
       "primeira_vez_em": "2026-12-24T17:33:09"
     },
     "9b0fd554cd2f935f": {
@@ -8322,7 +8051,7 @@
       "data_publicacao": "Thu, 24 Dec 2026 15:05:35 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:33:09",
+      "coletado_em": "2026-12-25T17:26:50",
       "primeira_vez_em": "2026-12-24T17:33:09"
     },
     "696444f97bff7e45": {
@@ -8336,7 +8065,7 @@
       "data_publicacao": "Thu, 24 Dec 2026 14:34:06 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:33:09",
+      "coletado_em": "2026-12-25T17:26:50",
       "primeira_vez_em": "2026-12-24T17:33:09"
     },
     "bfb3b3b7139969dc": {
@@ -8350,7 +8079,7 @@
       "data_publicacao": "Thu, 24 Dec 2026 14:11:15 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:33:09",
+      "coletado_em": "2026-12-25T17:26:50",
       "primeira_vez_em": "2026-12-24T17:33:09"
     },
     "9a31331ebf56f33a": {
@@ -8364,7 +8093,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-24T17:36:38",
+      "coletado_em": "2026-12-25T17:29:27",
       "primeira_vez_em": "2026-12-24T17:36:38"
     },
     "f28b895e80159cd9": {
@@ -8380,7 +8109,7 @@
       "tags": [
         "NFe"
       ],
-      "coletado_em": "2026-12-24T17:36:38",
+      "coletado_em": "2026-12-25T17:29:27",
       "primeira_vez_em": "2026-12-24T17:36:38"
     },
     "7334b050ddfdd40e": {
@@ -8396,8 +8125,282 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-24T17:36:38",
+      "coletado_em": "2026-12-25T17:29:27",
       "primeira_vez_em": "2026-12-24T17:36:38"
+    },
+    "f8d7826823140c1a": {
+      "id": "f8d7826823140c1a",
+      "titulo": "PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
+      "resumo": "PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "23/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária"
+      ],
+      "coletado_em": "2026-12-25T17:26:27",
+      "primeira_vez_em": "2026-12-25T17:26:27"
+    },
+    "13c0034929c55f06": {
+      "id": "13c0034929c55f06",
+      "titulo": "Futuro ministro Luiz Carlos Trabuco anuncia nomes para a equipe do Ministério da Fazenda em 2027",
+      "resumo": "Composição reúne novos secretários para áreas estratégicas e mantém nomes da atual estrutura, incluindo titulares da Receita Federal e da Procuradoria-Geral da Fazenda Nacional",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/futuro-ministro-luiz-carlos-trabuco-anuncia-nomes-para-a-equipe-do-ministerio-da-fazenda-em-2027",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "23/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-25T17:26:28",
+      "primeira_vez_em": "2026-12-25T17:26:28"
+    },
+    "231058c84c682145": {
+      "id": "231058c84c682145",
+      "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
+      "resumo": "Microempreendedor Individual deve aguardar até o dia 10 de janeiro para conferir o extrato no Portal Regularize",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "22/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-25T17:26:28",
+      "primeira_vez_em": "2026-12-25T17:26:28"
+    },
+    "cf58e2d4c24a5bb9": {
+      "id": "cf58e2d4c24a5bb9",
+      "titulo": "PGFN suspende prazos de manifestação administrativa relacionados à dívida ativa da União e do FGTS",
+      "resumo": "Suspensão ocorre entre 20 de dezembro e 20 de janeiro e não interrompe o atendimento nem os serviços da Procuradoria",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "22/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-25T17:26:28",
+      "primeira_vez_em": "2026-12-25T17:26:28"
+    },
+    "20d25f4f8561e06b": {
+      "id": "20d25f4f8561e06b",
+      "titulo": "Crédito suplementar prevê R$ 3,15 milhões para ações em bacias hidrográficas",
+      "resumo": "Foi publicada nesta quarta-feira (23), no Diário oficial da União, a Lei 15.590, de 2026, que abre crédito suplementar de R$ 3,15 milhões para a Agência Nacional de Águas e Saneamento Básico (ANA). O dinheiro, arrecadado com a cobrança pelo uso da água, será repassado às agências responsáveis pela gestão dos recursos hídricos em sete bacias hidrográficas. Oriunda do PLN 5/2026, projeto de lei aprovado na quinta-feira (17), a lei altera o Orçamento de 2026 para reforçar os repasses às agências responsáveis pela gestão dos recursos hídricos nas bacias. Os valores poderão ser usados em ações como recuperação de nascentes, controle de erosão e estudos de despoluição. O dinheiro vem do cancelamento de recursos do Fundo Nacional de Desenvolvimento da Educação (FNDE) destinados para a poupança de incentivo à permanência e à conclusão do ensino médio. A maior parcela, de R$ 1,27 milhão, será destinada à bacia do Rio São Francisco. Também receberão recursos as bacias dos rios Grande, Paranaíba, Doce, Paraíba do Sul e Verde Grande, além da bacia dos rios Piracicaba, Capivari e Jundiaí. Diferentemente do crédito especial (que inclui no Orçamento despesas que não estavam previstas), o crédito suplementar aumenta os recursos disponíveis para despesas previamente autorizadas. Inicialmente o crédito previsto no projeto era de R$ 33,63 milhões. O governo, no entanto pediu a retirada do texto de R$ 30,47 milhões que seriam destinados à Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (Codevasf) para a operação e a manutenção de projetos públicos de irrigação de interesse social.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/credito-suplementar-preve-r-3-15-milhoes-para-acoes-em-bacias-hidrograficas",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-23T20:06:48Z",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-25T17:26:32",
+      "primeira_vez_em": "2026-12-25T17:26:32"
+    },
+    "38d045911109ba6d": {
+      "id": "38d045911109ba6d",
+      "titulo": "O Senado em 2026",
+      "resumo": "O Senado em 2026",
+      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/o-senado-em-2026",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-23T19:59:26Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-25T17:26:32",
+      "primeira_vez_em": "2026-12-25T17:26:32"
+    },
+    "122b73fa720cd5f9": {
+      "id": "122b73fa720cd5f9",
+      "titulo": "Conselho Nacional do Ministério Público receberá R$ 223 mil para despesas com servidores",
+      "resumo": "Foi publicada, em edição extra do Diário Oficial da União desta quarta-feira (23), a Lei 15.594, que libera R$ 223 mil para despesas do Conselho Nacional do Ministério Público (CNMP) neste ano. A lei teve origem no PLN 32/2026, projeto de lei aprovado pelo Congresso Nacional na semana passada. Esses recursos se destinam ao pagamento de despesas com servidores da ativa do conselho, em Brasília, por meio da ação “Ativos Civis da União” (que integra o Programa de Gestão e Manutenção do Ministério Público). Os recursos são provenientes do cancelamento parcial da verba destinada ao pagamento de ajuda de custo para moradia ou auxílio-moradia a agentes públicos do próprio conselho. Segundo o ministro do Planejamento e Orçamento, Bruno Moretti, o CNMP informou que a redução dos recursos destinados ao auxílio-moradia não compromete o pagamento do benefício, porque a atualização das projeções de gastos até o fim do ano indicou economia nessa despesa. Com o remanejamento, a verba destinada ao benefício cairá de R$ 1,57 milhão para R$ 1,35 milhão, valor 34,8% inferior aos R$ 2,07 milhões inicialmente previstos na Lei Orçamentária Anual de 2026 (Lei 15.346, de 2026). O governo também afirma que a medida não compromete o cumprimento da meta de resultado primário de 2026, já que, segundo o Executivo, o remanejamento não altera o montante das despesas primárias da União.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/conselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-23T19:54:46Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-25T17:26:32",
+      "primeira_vez_em": "2026-12-25T17:26:32"
+    },
+    "e0cc4bb82e8303f2": {
+      "id": "e0cc4bb82e8303f2",
+      "titulo": "TJDFT receberá R$ 2,22 milhões para pagamento de magistrados aposentados",
+      "resumo": "Foi publicada no Diário Oficial da União desta quarta-feira (23) a lei que libera R$ 2,28 milhões para órgãos do Judiciário (Lei 15.592). Desse total, R$ 2,22 milhões (97%) serão destinados ao Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT). Os recursos devem ser utilizados no pagamento de magistrados aposentados compulsoriamente por interesse público. Outros R$ 60 mil serão distribuídos entre o Tribunal Superior Eleitoral (TSE) e os tribunais regionais eleitorais para cobrir acertos financeiros relacionados à compensação entre os sistemas de previdência da União e dos demais entes federativos. A nova lei tem origem no PLN 21/2026, projeto de lei aprovado pelo Congresso Nacional na sessão do último dia 17.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/tjdft-recebera-r-2-22-milhoes-para-pagamento-de-magistrados-aposentados",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-23T19:30:01Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-25T17:26:32",
+      "primeira_vez_em": "2026-12-25T17:26:32"
+    },
+    "76f4c3c6e5bd4cf2": {
+      "id": "76f4c3c6e5bd4cf2",
+      "titulo": "Lei libera R$ 2,7 milhões para quatro ministérios",
+      "resumo": "Foi publicada nesta quarta-feira (23), em edição extra do Diário Oficial da União, a lei que libera cerca de R$ 2,76 milhões neste ano para quatro ministérios (Lei 15.593). A norma teve origem no PLN 31/2026, projeto de lei aprovado pelo Congresso Nacional na semana passada. Os recursos serão distribuídos entre quatro ministérios: o Ministério das Cidades vai receber R$ 1,015 milhão; esses recursos devem ser destinados à contribuição brasileira ao Programa das Nações Unidas para os Assentamentos Humanos (ONU-Habitat); o Ministério do Trabalho e Emprego vai receber R$ 1 milhão, que deverá ser utilizado na ação de Proteção, Reparação e Garantia de Direitos dos Trabalhadores; o Ministério da Agricultura e da Pecuária ficará com R$ 603 mil, que deverá ser usado para contribuir para o Fundo Mundial de Saúde e Bem-Estar da Organização Mundial de Saúde Animal (Omsa); o Ministério da Gestão e da Inovação em Serviços Públicos destinará sua parcela (R$ 140 mil) à Rede Interamericana de Compras Governamentais.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-libera-r-2-7-milhoes-para-quatro-ministerios",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-23T19:20:59Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-25T17:26:32",
+      "primeira_vez_em": "2026-12-25T17:26:32"
+    },
+    "8648b388c8a2a8ac": {
+      "id": "8648b388c8a2a8ac",
+      "titulo": "TRT do Paraná receberá R$ 3,9 milhões para aquisição de terreno",
+      "resumo": "Foi publicada no Diário Oficial da União desta quarta-feira (23) a lei que libera cerca de R$ 4,2 milhões para a Justiça do Trabalho e para a Justiça Eleitoral (Lei 15.591, de 2026). A maior parte dos recursos, R$ 3,9 milhões, será destinada ao Tribunal Regional do Trabalho da 9ª Região (TRT-9), no Paraná, para a aquisição de um terreno de 737 metros quadrados, em Curitiba, pertencente ao Instituto Brasileiro de Geografia e Estatística (IBGE). O imóvel será utilizado na ampliação do edifício-sede do tribunal. A lei também prevê R$ 284 mil para o Tribunal Regional Eleitoral de Alagoas (TRE-AL). Esses recursos devem ser utilizados na compra de um imóvel contíguo à antiga sede do TRE-AL, em Maceió, para, entre outros objetivos, ampliar as instalações administrativas do tribunal. Essa lei teve origem no PLN 9/2026, projeto de lei aprovado pelo Congresso Nacional na sessão do último dia 17.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/trt-do-parana-recebera-r-3-9-milhoes-para-aquisicao-de-terreno",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-23T19:02:50Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-25T17:26:32",
+      "primeira_vez_em": "2026-12-25T17:26:32"
+    },
+    "cb9107afe341b67c": {
+      "id": "cb9107afe341b67c",
+      "titulo": "Lei destina R$ 15,2 milhões a investimentos em três estatais",
+      "resumo": "Três empresas estatais terão R$ 15,2 milhões adicionais para investimentos em tecnologia da informação, infraestrutura de transporte de gás natural e adequação de imóveis. A Lei 15.595, que abre crédito suplementar ao Orçamento de Investimento da União, foi sancionada pelo presidente Luiz Inácio Lula da Silva e publicada nesta quarta-feira (23) em edição extra do Diário Oficial da União. A Transportadora Brasileira Gasoduto Bolívia-Brasil (TBG) receberá a maior parcela dos recursos: R$ 9,36 milhões para a expansão do trecho sul do Gasoduto Bolívia-Brasil. O dinheiro virá de recursos inicialmente destinados à manutenção da infraestrutura de transporte de gás natural. A BB Ativos S.A. terá R$ 5,3 milhões para investimentos em tecnologia da informação, financiados com receitas próprias da empresa. Já a Companhia Docas do Ceará (CDC) receberá R$ 600 mil para a manutenção e adequação de imóveis. Os recursos estavam inicialmente previstos para melhorias nas instalações de atracação de embarcações, movimentação e armazenamento de cargas do Porto de Fortaleza. A lei é originada do Projeto de Lei do Congresso (PLN) 34/2026, aprovada pelos parlamentares em 17 de dezembro.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-23T18:58:27Z",
+      "impacto": "alto",
+      "tags": [],
+      "coletado_em": "2026-12-25T17:26:32",
+      "primeira_vez_em": "2026-12-25T17:26:32"
+    },
+    "ede6c8afb1385211": {
+      "id": "ede6c8afb1385211",
+      "titulo": "Congresso terá comissão sobre proteção de dados e inteligência artificial",
+      "resumo": "O Congresso Nacional terá uma comissão mista para tratar de proteção de dados e inteligência artificial. A Resolução do Congresso Nacional 1/2026, que cria a comissão, foi publicada nesta quarta-feira (23) no Diário Oficial da União. A publicação também traz a Resolução do Congresso Nacional 2/2026, que trata de outras três comissões, relacionadas aos seguintes temas: violência contra a mulher, refugiados e mudanças climáticas. As comissões mistas têm esse nome porque são formadas por senadores e deputados federais. Proteção de dados e IA A Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER) será responsável por elaborar e analisar propostas, fiscalizar políticas públicas e acompanhar os avanços tecnológicos nessas áreas. A Resolução do Congresso Nacional 1/2026, que cria o colegiado, é resultado de um projeto apresentado pelo senador Eduardo Gomes (PL-TO): o PRN 1/2024. O projeto, que teve como relator o senador Laércio Oliveira (PP-SE), foi aprovado na quinta-feira (17) pelo Congresso. Eduardo Gomes foi o relator, no Senado, do PL 2.338/2023, projeto que regulamenta a inteligência artificial (IA) no país. A CMCIBER será composta por 11 senadores, 11 deputados federais e igual número de suplentes. O presidente e o vice-presidente terão mandatos anuais, com alternância entre representantes do Senado e da Câmara dos Deputados. A presidência deve ficar com um senador na primeira e na terceira sessões legislativas ordinárias de cada legislatura. O relator do grupo será designado pelo presidente entre os representantes da Casa à qual pertencer o vice-presidente (ou seja, se o vice for do Senado, o relator também o será; se o vice for da Câmara, o relator também o será). Os suplentes não poderão ocupar os cargos de presidente, vice-presidente ou relator do colegiado. Violência contra a mulher Já a Resolução do Congresso Nacional 2/2026 garantiu a continuidade dos trabalhos da Comissão Permanente Mista de Combate à Violência contra a Mulher (CMCVM), que encerrarias suas atividades em janeiro de 2027. Essa resolução teve origem no PRN 1/2026, projeto apresentado pelas das Mesas do Senado e da Câmara. Apesar de ter sido instituída como comissão permanente, a previsão era que esse colegiado (criado em 2014) teria atividades do longo de três legislaturas consecutivas. Com a nova resolução, fica garantido o seu funcionamento contínuo. Refugiados A Resolução do Congresso Nacional 2/2026 também formalizou a criação da Comissão Mista Permanente sobre Migrações Internacionais e Refugiados (CMMIR). O colegiado foi instituído em 2019 por ato conjunto das presidências do Senado e da Câmara, e agora passa a ter sua organização e suas competências regulamentadas. Essa comissão é responsável por acompanhar, monitorar e fiscalizar questões relacionadas aos movimentos migratórios nas fronteiras brasileiras e aos direitos dos refugiados. Entre os assuntos de sua competência estão as políticas públicas de controle migratório, as causas e os efeitos dos fluxos migratórios internacionais e a defesa dos direitos das pessoas refugiadas. Mudança Climática Além disso, a Resolução do Congresso Nacional 2/2026 atualiza as regras da Comissão Mista Permanente sobre Mudanças Climáticas (CMMC) para adequar sua organização às normas gerais de funcionamento das comissões mistas do Congresso. O texto estabelece mandatos anuais para presidente e vice-presidente, com alternância entre senadores e deputados federais. Também prevê que o relator da CMMC apresentará um relatório anual das atividades desenvolvidas.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/congresso-tera-comissao-sobre-protecao-de-dados-e-inteligencia-artificial",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-23T18:50:20Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-25T17:26:32",
+      "primeira_vez_em": "2026-12-25T17:26:32"
+    },
+    "e4f12ebb74903853": {
+      "id": "e4f12ebb74903853",
+      "titulo": "Nota Técnica 2026.011 v1.01 - Publicada em 24/12/2026",
+      "resumo": "Divulga os eventos da Reforma Tributária do Consumo para NF-e/NFC-e",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=8//E5DW4zYk=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "24/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "NFe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-25T17:26:35",
+      "primeira_vez_em": "2026-12-25T17:26:35"
+    },
+    "f66ea29297d9d2a8": {
+      "id": "f66ea29297d9d2a8",
+      "titulo": "Nota Técnica 2025.002 v1.62 - Publicada em 24/12/2026",
+      "resumo": "Nota técnica de adequação dos leiautes da NF-e e da NFC-e para inclusão dos campos e das regras de validação referentes à Reforma Tributária do Consumo - RTC",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=jSbrC2dPO8M=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "24/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "NFe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-25T17:26:35",
+      "primeira_vez_em": "2026-12-25T17:26:35"
+    },
+    "87bf6a0a2736ef1e": {
+      "id": "87bf6a0a2736ef1e",
+      "titulo": "Nota Técnica 2026.007 v1.12 - Publicada em 23/12/2026",
+      "resumo": "Regras de validação e atualiza regras existentes da NF-e/NFC-e para verificação dos cadastros na Lista Centralizada de Contribuintes da RFB (LCC-RFB) e no Cadastro Centralizado de Contribuintes (CCC).",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=nr7t7tVofDY=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "23/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NFe",
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-25T17:26:35",
+      "primeira_vez_em": "2026-12-25T17:26:35"
+    },
+    "a791622fa71c2827": {
+      "id": "a791622fa71c2827",
+      "titulo": "Nota Técnica 2026.012 v1.00 - Publicada em 23/12/2026",
+      "resumo": "Valor final do produto (Preço de Gôndola)",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=90Ia5C7KrH0=",
+      "fonte": "NF-e - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "23/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-25T17:26:35",
+      "primeira_vez_em": "2026-12-25T17:26:35"
+    },
+    "e208608e0036b55c": {
+      "id": "e208608e0036b55c",
+      "titulo": "Nota Técnica 2027.001 v1.00 - Publicada em 24/12/2026",
+      "resumo": "Divulga alteração no leiaute e regras de validação",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=3UTsRd QLQg=",
+      "fonte": "NFAg - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "24/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)"
+      ],
+      "coletado_em": "2026-12-25T17:26:37",
+      "primeira_vez_em": "2026-12-25T17:26:37"
+    },
+    "a572ce6427728b25": {
+      "id": "a572ce6427728b25",
+      "titulo": "Nota Técnica 2026.005 v1.02 - Publicada em 24/12/2026",
+      "resumo": "Divulga atualizações para o Simples Nacional",
+      "link": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=BWg8OjZGgAY=",
+      "fonte": "NFCom - Notas Técnicas",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "24/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)",
+        "Simples Nacional"
+      ],
+      "coletado_em": "2026-12-25T17:26:42",
+      "primeira_vez_em": "2026-12-25T17:26:42"
     }
   }
 }
