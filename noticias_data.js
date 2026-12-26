@@ -1,5 +1,5 @@
 const RADAR_DADOS = {
-  "geradoEm": "2026-12-25T17:31:20",
+  "geradoEm": "2026-12-26T16:48:10",
   "noticias": [
     {
       "id": "609f3786f63814cd",
@@ -14,7 +14,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-25T17:31:19",
+      "coletado_em": "2026-12-26T16:48:09",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     {
@@ -30,7 +30,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-25T17:31:15",
+      "coletado_em": "2026-12-26T16:48:04",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -44,7 +44,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:31:15",
+      "coletado_em": "2026-12-26T16:48:04",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -60,7 +60,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-25T17:31:15",
+      "coletado_em": "2026-12-26T16:48:04",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -76,7 +76,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-25T17:31:15",
+      "coletado_em": "2026-12-26T16:48:04",
       "primeira_vez_em": "2026-12-16T20:09:59"
     },
     {
@@ -90,7 +90,7 @@ const RADAR_DADOS = {
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:31:13",
+      "coletado_em": "2026-12-26T16:48:02",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -106,7 +106,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-25T17:31:13",
+      "coletado_em": "2026-12-26T16:48:02",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -122,7 +122,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-25T17:31:12",
+      "coletado_em": "2026-12-26T16:48:00",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     {
@@ -136,7 +136,7 @@ const RADAR_DADOS = {
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:31:09",
+      "coletado_em": "2026-12-26T16:47:57",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -150,7 +150,7 @@ const RADAR_DADOS = {
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:31:09",
+      "coletado_em": "2026-12-26T16:47:57",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -164,7 +164,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:31:09",
+      "coletado_em": "2026-12-26T16:47:57",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -180,7 +180,7 @@ const RADAR_DADOS = {
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-25T17:31:09",
+      "coletado_em": "2026-12-26T16:47:57",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -194,7 +194,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:31:09",
+      "coletado_em": "2026-12-26T16:47:57",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -208,7 +208,7 @@ const RADAR_DADOS = {
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:31:09",
+      "coletado_em": "2026-12-26T16:47:57",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -224,7 +224,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-25T17:31:07",
+      "coletado_em": "2026-12-26T16:47:55",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     {
@@ -240,7 +240,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-25T17:31:06",
+      "coletado_em": "2026-12-26T16:47:54",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     {
@@ -256,7 +256,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-25T17:31:04",
+      "coletado_em": "2026-12-26T16:47:52",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     {
@@ -270,7 +270,7 @@ const RADAR_DADOS = {
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:31:03",
+      "coletado_em": "2026-12-26T16:47:50",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     {
@@ -284,7 +284,7 @@ const RADAR_DADOS = {
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:31:02",
+      "coletado_em": "2026-12-26T16:47:49",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -300,7 +300,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-25T17:31:02",
+      "coletado_em": "2026-12-26T16:47:49",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -316,7 +316,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-25T17:31:02",
+      "coletado_em": "2026-12-26T16:47:49",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -332,7 +332,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-25T17:31:00",
+      "coletado_em": "2026-12-26T16:47:47",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -348,7 +348,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-25T17:31:00",
+      "coletado_em": "2026-12-26T16:47:47",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -364,7 +364,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-25T17:31:00",
+      "coletado_em": "2026-12-26T16:47:47",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     {
@@ -380,7 +380,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:30:59",
+      "coletado_em": "2026-12-26T16:47:45",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -396,7 +396,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-25T17:30:59",
+      "coletado_em": "2026-12-26T16:47:45",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -410,7 +410,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:29:27",
+      "coletado_em": "2026-12-26T16:46:16",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -424,7 +424,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:29:27",
+      "coletado_em": "2026-12-26T16:46:16",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -438,7 +438,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:29:27",
+      "coletado_em": "2026-12-26T16:46:16",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     {
@@ -452,7 +452,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:29:27",
+      "coletado_em": "2026-12-26T16:46:16",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     {
@@ -466,7 +466,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:29:27",
+      "coletado_em": "2026-12-26T16:46:16",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     {
@@ -480,7 +480,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:29:27",
+      "coletado_em": "2026-12-26T16:46:16",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     {
@@ -494,7 +494,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:29:27",
+      "coletado_em": "2026-12-26T16:46:16",
       "primeira_vez_em": "2026-12-15T08:09:59"
     },
     {
@@ -508,7 +508,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:29:27",
+      "coletado_em": "2026-12-26T16:46:16",
       "primeira_vez_em": "2026-12-24T17:36:38"
     },
     {
@@ -524,7 +524,7 @@ const RADAR_DADOS = {
       "tags": [
         "NFe"
       ],
-      "coletado_em": "2026-12-25T17:29:27",
+      "coletado_em": "2026-12-26T16:46:16",
       "primeira_vez_em": "2026-12-24T17:36:38"
     },
     {
@@ -540,7 +540,7 @@ const RADAR_DADOS = {
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-25T17:29:27",
+      "coletado_em": "2026-12-26T16:46:16",
       "primeira_vez_em": "2026-12-24T17:36:38"
     },
     {
@@ -554,7 +554,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:28:40",
+      "coletado_em": "2026-12-26T16:45:29",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     {
@@ -568,7 +568,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:28:40",
+      "coletado_em": "2026-12-26T16:45:29",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     {
@@ -582,7 +582,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:28:10",
+      "coletado_em": "2026-12-26T16:44:55",
       "primeira_vez_em": "2026-12-18T16:34:47"
     },
     {
@@ -596,7 +596,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:28:10",
+      "coletado_em": "2026-12-26T16:44:55",
       "primeira_vez_em": "2026-12-21T20:00:57"
     },
     {
@@ -610,7 +610,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:28:10",
+      "coletado_em": "2026-12-26T16:44:55",
       "primeira_vez_em": "2026-12-22T17:48:39"
     },
     {
@@ -624,7 +624,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:27:52",
+      "coletado_em": "2026-12-26T16:44:36",
       "primeira_vez_em": "2026-09-17T15:43:33"
     },
     {
@@ -638,7 +638,7 @@ const RADAR_DADOS = {
       "data_publicacao": "21/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:27:52",
+      "coletado_em": "2026-12-26T16:44:36",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     {
@@ -652,7 +652,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:27:52",
+      "coletado_em": "2026-12-26T16:44:36",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     {
@@ -666,7 +666,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Thu, 24 Dec 2026 17:24:27 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:50",
+      "coletado_em": "2026-12-26T16:43:27",
       "primeira_vez_em": "2026-12-24T17:33:09"
     },
     {
@@ -684,7 +684,7 @@ const RADAR_DADOS = {
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-25T17:26:50",
+      "coletado_em": "2026-12-26T16:43:27",
       "primeira_vez_em": "2026-12-24T17:33:09"
     },
     {
@@ -698,7 +698,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Thu, 24 Dec 2026 16:18:19 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:50",
+      "coletado_em": "2026-12-26T16:43:27",
       "primeira_vez_em": "2026-12-24T17:33:09"
     },
     {
@@ -712,7 +712,7 @@ const RADAR_DADOS = {
       "data_publicacao": "Thu, 24 Dec 2026 15:05:35 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:50",
+      "coletado_em": "2026-12-26T16:43:27",
       "primeira_vez_em": "2026-12-24T17:33:09"
     },
     {
@@ -726,22 +726,25 @@ const RADAR_DADOS = {
       "data_publicacao": "Thu, 24 Dec 2026 14:34:06 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:50",
+      "coletado_em": "2026-12-26T16:43:27",
       "primeira_vez_em": "2026-12-24T17:33:09"
     },
     {
-      "id": "bfb3b3b7139969dc",
-      "titulo": "Suas notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação? Confira!",
-      "resumo": "Projeto de lei nº 6.814/2026 propõe retirar gradualmente as cédulas de circulação.",
-      "link": "https://jornalcontabil.com.br/noticia/suas-notas-de-r-50-r-100-e-r-200-podem-sair-de-circulacao-confira/",
+      "id": "7ed3f8b8041b5a0e",
+      "titulo": "IBS e CBS: o que acontece quando o cliente cancela uma compra depois do pagamento?",
+      "resumo": "Empresas precisarão controlar estornos, créditos e documentos fiscais para evitar cobranças indevidas",
+      "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-o-que-acontece-quando-o-cliente-cancela-uma-compra-depois-do-pagamento/",
       "fonte": "Jornal Contábil",
       "esfera": "federal",
       "uf": "",
-      "data_publicacao": "Thu, 24 Dec 2026 14:11:15 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-25T17:26:50",
-      "primeira_vez_em": "2026-12-24T17:33:09"
+      "data_publicacao": "Fri, 25 Dec 2026 17:44:55 +0000",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-26T16:43:27",
+      "primeira_vez_em": "2026-12-26T16:43:27"
     },
     {
       "id": "f3fce5f00b2dda14",
@@ -756,7 +759,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:44",
+      "coletado_em": "2026-12-26T16:43:21",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     {
@@ -772,7 +775,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:42",
+      "coletado_em": "2026-12-26T16:43:19",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     {
@@ -789,7 +792,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-25T17:26:42",
+      "coletado_em": "2026-12-26T16:43:19",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     {
@@ -806,7 +809,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-25T17:26:42",
+      "coletado_em": "2026-12-26T16:43:19",
       "primeira_vez_em": "2026-12-25T17:26:42"
     },
     {
@@ -822,7 +825,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:40",
+      "coletado_em": "2026-12-26T16:43:16",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     {
@@ -838,7 +841,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:40",
+      "coletado_em": "2026-12-26T16:43:16",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     {
@@ -854,7 +857,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:40",
+      "coletado_em": "2026-12-26T16:43:16",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     {
@@ -870,7 +873,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:40",
+      "coletado_em": "2026-12-26T16:43:16",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     {
@@ -886,7 +889,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:37",
+      "coletado_em": "2026-12-26T16:43:14",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -902,7 +905,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:37",
+      "coletado_em": "2026-12-26T16:43:14",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -918,7 +921,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:37",
+      "coletado_em": "2026-12-26T16:43:14",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     {
@@ -934,7 +937,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:37",
+      "coletado_em": "2026-12-26T16:43:14",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     {
@@ -950,7 +953,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:37",
+      "coletado_em": "2026-12-26T16:43:14",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     {
@@ -966,7 +969,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:37",
+      "coletado_em": "2026-12-26T16:43:14",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     {
@@ -982,7 +985,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:37",
+      "coletado_em": "2026-12-26T16:43:14",
       "primeira_vez_em": "2026-12-25T17:26:37"
     },
     {
@@ -998,7 +1001,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:35",
+      "coletado_em": "2026-12-26T16:43:11",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     {
@@ -1014,7 +1017,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:35",
+      "coletado_em": "2026-12-26T16:43:11",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     {
@@ -1031,7 +1034,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:35",
+      "coletado_em": "2026-12-26T16:43:11",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     {
@@ -1049,7 +1052,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-25T17:26:35",
+      "coletado_em": "2026-12-26T16:43:11",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     {
@@ -1065,7 +1068,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:35",
+      "coletado_em": "2026-12-26T16:43:11",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     {
@@ -1083,7 +1086,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:35",
+      "coletado_em": "2026-12-26T16:43:11",
       "primeira_vez_em": "2026-12-19T15:39:21"
     },
     {
@@ -1101,7 +1104,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:35",
+      "coletado_em": "2026-12-26T16:43:11",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     {
@@ -1119,7 +1122,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:35",
+      "coletado_em": "2026-12-26T16:43:11",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     {
@@ -1136,7 +1139,7 @@ const RADAR_DADOS = {
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:35",
+      "coletado_em": "2026-12-26T16:43:11",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     {
@@ -1152,7 +1155,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-25T17:26:35",
+      "coletado_em": "2026-12-26T16:43:11",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     {
@@ -1166,7 +1169,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-23T20:06:48Z",
       "impacto": "baixo",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:32",
+      "coletado_em": "2026-12-26T16:43:08",
       "primeira_vez_em": "2026-12-25T17:26:32"
     },
     {
@@ -1180,7 +1183,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-23T19:59:26Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:32",
+      "coletado_em": "2026-12-26T16:43:08",
       "primeira_vez_em": "2026-12-25T17:26:32"
     },
     {
@@ -1194,7 +1197,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-23T19:54:46Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:32",
+      "coletado_em": "2026-12-26T16:43:08",
       "primeira_vez_em": "2026-12-25T17:26:32"
     },
     {
@@ -1208,7 +1211,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-23T19:30:01Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:32",
+      "coletado_em": "2026-12-26T16:43:08",
       "primeira_vez_em": "2026-12-25T17:26:32"
     },
     {
@@ -1222,7 +1225,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-23T19:20:59Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:32",
+      "coletado_em": "2026-12-26T16:43:08",
       "primeira_vez_em": "2026-12-25T17:26:32"
     },
     {
@@ -1236,7 +1239,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-23T19:02:50Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:32",
+      "coletado_em": "2026-12-26T16:43:08",
       "primeira_vez_em": "2026-12-25T17:26:32"
     },
     {
@@ -1250,7 +1253,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-23T18:58:27Z",
       "impacto": "alto",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:32",
+      "coletado_em": "2026-12-26T16:43:08",
       "primeira_vez_em": "2026-12-25T17:26:32"
     },
     {
@@ -1264,7 +1267,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-23T18:50:20Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:32",
+      "coletado_em": "2026-12-26T16:43:08",
       "primeira_vez_em": "2026-12-25T17:26:32"
     },
     {
@@ -1278,7 +1281,7 @@ const RADAR_DADOS = {
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:28",
+      "coletado_em": "2026-12-26T16:43:04",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     {
@@ -1295,7 +1298,7 @@ const RADAR_DADOS = {
         "Reforma Tributária",
         "CBS"
       ],
-      "coletado_em": "2026-12-25T17:26:28",
+      "coletado_em": "2026-12-26T16:43:04",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     {
@@ -1309,7 +1312,7 @@ const RADAR_DADOS = {
       "data_publicacao": "18/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:28",
+      "coletado_em": "2026-12-26T16:43:04",
       "primeira_vez_em": "2026-12-19T15:39:13"
     },
     {
@@ -1323,7 +1326,7 @@ const RADAR_DADOS = {
       "data_publicacao": "21/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:28",
+      "coletado_em": "2026-12-26T16:43:04",
       "primeira_vez_em": "2026-12-21T19:59:26"
     },
     {
@@ -1337,7 +1340,7 @@ const RADAR_DADOS = {
       "data_publicacao": "21/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:28",
+      "coletado_em": "2026-12-26T16:43:04",
       "primeira_vez_em": "2026-12-22T17:46:42"
     },
     {
@@ -1351,7 +1354,7 @@ const RADAR_DADOS = {
       "data_publicacao": "23/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:28",
+      "coletado_em": "2026-12-26T16:43:04",
       "primeira_vez_em": "2026-12-25T17:26:28"
     },
     {
@@ -1365,7 +1368,7 @@ const RADAR_DADOS = {
       "data_publicacao": "22/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:28",
+      "coletado_em": "2026-12-26T16:43:04",
       "primeira_vez_em": "2026-12-25T17:26:28"
     },
     {
@@ -1381,7 +1384,7 @@ const RADAR_DADOS = {
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-25T17:26:28",
+      "coletado_em": "2026-12-26T16:43:04",
       "primeira_vez_em": "2026-12-25T17:26:28"
     },
     {
@@ -1395,7 +1398,7 @@ const RADAR_DADOS = {
       "data_publicacao": "15/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:27",
+      "coletado_em": "2026-12-26T16:43:03",
       "primeira_vez_em": "2026-12-16T04:53:43"
     },
     {
@@ -1409,7 +1412,7 @@ const RADAR_DADOS = {
       "data_publicacao": "16/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:27",
+      "coletado_em": "2026-12-26T16:43:03",
       "primeira_vez_em": "2026-12-17T16:59:51"
     },
     {
@@ -1423,7 +1426,7 @@ const RADAR_DADOS = {
       "data_publicacao": "17/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:27",
+      "coletado_em": "2026-12-26T16:43:03",
       "primeira_vez_em": "2026-12-18T16:33:07"
     },
     {
@@ -1437,7 +1440,7 @@ const RADAR_DADOS = {
       "data_publicacao": "22/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:27",
+      "coletado_em": "2026-12-26T16:43:03",
       "primeira_vez_em": "2026-12-22T17:46:41"
     },
     {
@@ -1453,7 +1456,7 @@ const RADAR_DADOS = {
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-25T17:26:27",
+      "coletado_em": "2026-12-26T16:43:03",
       "primeira_vez_em": "2026-12-22T17:46:41"
     },
     {
@@ -1469,7 +1472,7 @@ const RADAR_DADOS = {
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-25T17:26:27",
+      "coletado_em": "2026-12-26T16:43:03",
       "primeira_vez_em": "2026-12-25T17:26:27"
     },
     {
@@ -1487,7 +1490,7 @@ const RADAR_DADOS = {
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-25T17:26:23",
+      "coletado_em": "2026-12-26T16:42:58",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     {
@@ -1505,7 +1508,7 @@ const RADAR_DADOS = {
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-25T17:26:23",
+      "coletado_em": "2026-12-26T16:42:58",
       "primeira_vez_em": "2026-12-10T01:11:43"
     },
     {
@@ -1521,7 +1524,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-25T17:26:23",
+      "coletado_em": "2026-12-26T16:42:58",
       "primeira_vez_em": "2026-12-11T03:59:21"
     },
     {
@@ -1537,7 +1540,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-25T17:26:23",
+      "coletado_em": "2026-12-26T16:42:58",
       "primeira_vez_em": "2026-12-15T08:06:55"
     },
     {
@@ -1551,7 +1554,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:23",
+      "coletado_em": "2026-12-26T16:42:58",
       "primeira_vez_em": "2026-12-16T04:53:40"
     },
     {
@@ -1569,7 +1572,7 @@ const RADAR_DADOS = {
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-25T17:26:23",
+      "coletado_em": "2026-12-26T16:42:58",
       "primeira_vez_em": "2026-12-16T20:05:37"
     },
     {
@@ -1586,7 +1589,7 @@ const RADAR_DADOS = {
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-25T17:26:23",
+      "coletado_em": "2026-12-26T16:42:58",
       "primeira_vez_em": "2026-12-20T15:54:10"
     },
     {
@@ -1602,7 +1605,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-25T17:26:23",
+      "coletado_em": "2026-12-26T16:42:58",
       "primeira_vez_em": "2026-12-23T17:40:33"
     },
     {
@@ -1619,7 +1622,7 @@ const RADAR_DADOS = {
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-25T17:26:23",
+      "coletado_em": "2026-12-26T16:42:58",
       "primeira_vez_em": "2026-12-24T17:29:39"
     },
     {
@@ -1633,7 +1636,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:20",
+      "coletado_em": "2026-12-26T16:42:55",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     {
@@ -1647,7 +1650,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:20",
+      "coletado_em": "2026-12-26T16:42:55",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     {
@@ -1661,7 +1664,7 @@ const RADAR_DADOS = {
       "data_publicacao": "2026-12-10T19:10:40Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:20",
+      "coletado_em": "2026-12-26T16:42:55",
       "primeira_vez_em": "2026-12-12T03:51:23"
     },
     {
@@ -1675,7 +1678,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:18",
+      "coletado_em": "2026-12-26T16:42:53",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1691,7 +1694,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-25T17:26:18",
+      "coletado_em": "2026-12-26T16:42:53",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1709,7 +1712,7 @@ const RADAR_DADOS = {
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-25T17:26:18",
+      "coletado_em": "2026-12-26T16:42:53",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1723,7 +1726,7 @@ const RADAR_DADOS = {
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-25T17:26:18",
+      "coletado_em": "2026-12-26T16:42:53",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     {
@@ -1740,7 +1743,7 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-25T17:26:18",
+      "coletado_em": "2026-12-26T16:42:53",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     {
@@ -1756,7 +1759,7 @@ const RADAR_DADOS = {
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-25T17:26:18",
+      "coletado_em": "2026-12-26T16:42:53",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     {
@@ -1773,8 +1776,22 @@ const RADAR_DADOS = {
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-25T17:26:18",
+      "coletado_em": "2026-12-26T16:42:53",
       "primeira_vez_em": "2026-12-05T18:59:50"
+    },
+    {
+      "id": "bfb3b3b7139969dc",
+      "titulo": "Suas notas de R$ 50, R$ 100 e R$ 200 podem sair de circulação? Confira!",
+      "resumo": "Projeto de lei nº 6.814/2026 propõe retirar gradualmente as cédulas de circulação.",
+      "link": "https://jornalcontabil.com.br/noticia/suas-notas-de-r-50-r-100-e-r-200-podem-sair-de-circulacao-confira/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 24 Dec 2026 14:11:15 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-25T17:26:50",
+      "primeira_vez_em": "2026-12-24T17:33:09"
     },
     {
       "id": "0d85a83f82add06f",
@@ -8180,228 +8197,6 @@ const RADAR_DADOS = {
       ],
       "coletado_em": "2026-11-26T19:55:13",
       "primeira_vez_em": "2026-09-30T11:04:55"
-    },
-    {
-      "id": "c69b7257967a4d75",
-      "titulo": "Auditoria garante retorno de R$ 9,6 milhões em ICMS ao Espírito Santo",
-      "resumo": "Auditoria garante retorno de R$ 9,6 milhões em ICMS ao Espírito Santo",
-      "link": "https://sefaz.es.gov.br/auditoria-garante-retorno-de-r-9-6-milhoes-em-icms-ao-espirito-santo",
-      "fonte": "SEFAZ ES",
-      "esfera": "estadual",
-      "uf": "ES",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [
-        "ICMS"
-      ],
-      "coletado_em": "2026-11-25T20:20:28",
-      "primeira_vez_em": "2026-11-24T20:58:18"
-    },
-    {
-      "id": "27cc84f37b876388",
-      "titulo": "Reforma Tributária: pesquisas expõem falta de profissionais contábeis",
-      "resumo": "Pesquisa revela que 87% dos escritórios paulistas enfrentam dificuldades para contratar. Falta de qualificação técnica preocupa",
-      "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-pesquisas-expoem-falta-de-profissionais-contabeis/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Wed, 25 Nov 2026 19:24:47 +0000",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-11-25T20:19:14",
-      "primeira_vez_em": "2026-11-25T20:19:14"
-    },
-    {
-      "id": "92c747137a7db0b1",
-      "titulo": "eSocial passa a validar CPF de dependentes e pode rejeitar informações da folha",
-      "resumo": "Nova regra exige revisão dos cadastros de trabalhadores. Inconsistências podem impedir o envio de eventos trabalhistas",
-      "link": "https://jornalcontabil.com.br/noticia/esocial-passa-a-validar-cpf-de-dependentes-e-pode-rejeitar-informacoes-da-folha/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Wed, 25 Nov 2026 19:04:48 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-25T20:19:14",
-      "primeira_vez_em": "2026-11-25T20:19:14"
-    },
-    {
-      "id": "30af2d77160355d1",
-      "titulo": "INSS: veja quem pode receber parte dos R$ 2,77 bilhões liberados",
-      "resumo": "Saiba quem tem direito, como consultar a RPV e quando sacar.",
-      "link": "https://jornalcontabil.com.br/noticia/inss-veja-quem-pode-receber-parte-dos-r-277-bilhoes-liberados/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Wed, 25 Nov 2026 18:18:16 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-25T20:19:14",
-      "primeira_vez_em": "2026-11-25T20:19:14"
-    },
-    {
-      "id": "c757ce6f4679576a",
-      "titulo": "Marketing contábil em 2027: como ser citado por ChatGPT, Gemini e Perplexity",
-      "resumo": "A Geostack, agência de GEO (Generative Engine Optimization), explica o que faz um escritório contábil ser indicado pelos assistentes de inteligência artificial e por onde começar.",
-      "link": "https://jornalcontabil.com.br/noticia/marketing-contabil-em-2027-como-ser-citado-por-chatgpt-gemini-e-perplexity/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Wed, 25 Nov 2026 17:55:32 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-25T20:19:14",
-      "primeira_vez_em": "2026-11-25T20:19:14"
-    },
-    {
-      "id": "deb9d6b00416891e",
-      "titulo": "Existe uma plataforma que tenha prospecção B2B, CRM, WhatsApp e IA no mesmo lugar?",
-      "resumo": "Sim, existe. O cnpj.biz reúne as quatro frentes em um único produto: uma base própria com cerca de 72 milhões de empresas brasileiras, um CRM de vendas completo, atendimento por WhatsApp e assistentes de inteligência artificial. Tudo usa o mesmo cadastro, então a lista de prospecção vira lead, conversa e oportunidade sem sair da plataforma. […]",
-      "link": "https://jornalcontabil.com.br/noticia/existe-uma-plataforma-que-tenha-prospeccao-b2b-crm-whatsapp-e-ia-no-mesmo-lugar/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Wed, 25 Nov 2026 17:42:24 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-25T20:19:14",
-      "primeira_vez_em": "2026-11-25T20:19:14"
-    },
-    {
-      "id": "0682e8cb2ed663b9",
-      "titulo": "Contador: 4 obrigações acessórias vencem em 30 de novembro. Confira!",
-      "resumo": "DCTFWeb, DME, DOI e DeCripto estão entre os últimos compromissos do mês. Evite atrasos que podem gerar multas",
-      "link": "https://jornalcontabil.com.br/noticia/contador-4-obrigacoes-acessorias-vencem-em-30-de-novembro-confira/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Wed, 25 Nov 2026 17:21:00 +0000",
-      "impacto": "alto",
-      "tags": [
-        "Multa/Penalidade"
-      ],
-      "coletado_em": "2026-11-25T20:19:14",
-      "primeira_vez_em": "2026-11-25T20:19:14"
-    },
-    {
-      "id": "ca9b52a8224669d5",
-      "titulo": "Banco Master: Esperidião Amin questiona mudanças em relatórios da Polícia Federal",
-      "resumo": "O senador Esperidião Amin (PP-SC) manifestou preocupação com a condução das investigações relacionadas ao Banco Master. Durante pronunciamento em Plenário nesta terça-feira (25), ele questionou mudanças feitas em relatórios da Polícia Federal encaminhados ao Supremo Tribunal Federal (STF). Ao cobrar o acompanhamento do caso pelo Senado, o senador lembrou que as alterações ocorreram após a substituição de dois delegados que eram responsáveis pelos relatórios. Para Esperidião Amin, as mudanças precisam ser examinadas e comparadas com as versões anteriores. — O Senado não pode se omitir diante dessa trama que se desenha, debochando da sociedade brasileira e trazendo a desmoralização das nossas instituições — protestou ele.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/25/banco-master-esperidiao-amin-questiona-mudancas-em-relatorios-da-policia-federal",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-25T19:52:41Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-25T20:18:58",
-      "primeira_vez_em": "2026-11-25T20:18:58"
-    },
-    {
-      "id": "7a7525d21b2ba7fc",
-      "titulo": "Paim volta a defender mudança na contribuição previdenciária das empresas",
-      "resumo": "Em pronunciamento no Plenário nesta quarta-feira (25), o senador Paulo Paim (PT-RS) voltou a defender a mudança na forma de contribuição das empresas para a Previdência Social que está prevista na PEC 1/2026: com a cobrança calculada sobre o faturamento, e não sobre a folha de salários. A PEC 1/2026 é uma proposta de emenda à Constituição apresentada pelo senador Laércio Oliveira (PP-SE). O texto prevê que a contribuição patronal será calculada a partir da receita ou do faturamento das empresas, com alíquota máxima de 1,4%. Paim lembrou que em 2004 apresentou um projeto de lei — o PLS 166/2004 — que também previa a contribuição sobre o faturamento. Segundo ele, a reforma tributária tornou necessária a apresentação de uma proposta de emenda à Constituição para promover essa mudança. Ao comentar a proximidade do fim de seu mandato, após 40 anos atuando no Congresso Nacional (como deputado federal e como senador), ele fez um agradecimento aos colegas e aos servidores da Casa — e especialmente ao senador Alessandro Vieira (MDB-SE), que solicitou uma sessão especial em homenagem à atuação parlamentar de Paim. Ele disse que sua última participação como senador deve acontecer em 10 de dezembro, quando se comemora o Dia Internacional dos Direitos Humanos. Ao explicar sua decisão de não disputar uma nova eleição, Paim ressaltou que não está \"deixando a política\". — A política não é apenas o mandato — declarou.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/25/paim-volta-a-defender-mudanca-na-contribuicao-previdenciaria-das-empresas",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-25T19:39:02Z",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-11-25T20:18:58",
-      "primeira_vez_em": "2026-11-25T20:18:58"
-    },
-    {
-      "id": "964a39faa155d600",
-      "titulo": "CDH: vínculo posterior entre réu e vítima de estupro de vulnerável não afasta pena",
-      "resumo": "Praticar sexo com pessoa menor de 14 anos é crime. E, pela lei, não há circunstância capaz de relativizar o cumprimento da pena, de 10 a 18 anos de reclusão. Para deixar ainda mais clara a \"absoluta presunção de vulnerabilidade da vítima\" e a \"inadmissibilidade da relativização da pena\", conforme já estabelece o Código Penal, a Comissão de Direitos Humanos (CDH) aprovou nesta quarta-feira (25) projeto segundo o qual a pena não será afastada caso haja a formação posterior de uma família ou exista um filho do criminoso com a vítima. O texto segue para análise da Comissão de Constituição e Justiça (CCJ). Da senadora Damares Alves (Republicanos-DF), o Projeto de Lei (PL) 654/2024 foi apresentado antes da sanção da Lei 15.353, de 2026, que estabeleceu o caráter absoluto da vulnerabilidade da vítima menor de 14 anos de idade e proíbe a relativização do crime. A maior parte do projeto já foi contemplado pela legislação. Por isso o relator, senador Marcio Bittar (PL-AC), considerou parte do texto de Damares prejudicado e apresentou um substitutivo, que aproveita a proposta de listar mais restrições entre as circunstâncias que poderiam ser alegadas em juízo a favor do réu. A lei já dispõe que o suposto consentimento da vítima, ou sua experiência sexual, ou o fato de ela ter mantido relações sexuais anteriormente ao crime ou a gravidez dele resultante não podem ser alegados como circunstância para afastar a aplicação da pena. Bittar também considerou prejudicado o trecho que impede a alegação de desconhecimento da ilegalidade da conduta, por entender que o tema também já está regulamentado pelo Código Penal. O relator então manteve, do texto de Damares, o trecho segundo o qual a constituição de uma família, a existência de filho ou alegação de que a conduta não foi efetivamente lesiva também não poderão servir de alegação para afastar a pena. Na justificativa do projeto, Damares afirma que, apesar do entendimento dos tribunais superiores de que a vulnerabilidade de menores de 14 anos é absoluta, decisões judiciais flexibilizaram a aplicação das penas. Segundo a senadora, sua proposta tem objetivo de \"reforçar a segurança jurídica”. Audiência pública Os senadores também aprovaram dois requerimentos para a realização de audiência pública para discutir o PL 501/2023, que tipifica como crime e estabelece pena para a submissão de crianças ou adolescentes a intervenção cirúrgica ou tratamento de transexualização. Os requerimentos foram apresentados pelo senador Humberto Costa (PT-PE) (REQ 139/2026 – CDH) e pela senadora Mara Gabrilli (PT-PE) (REQ 142/2026 – CDH). A data da audiência pública ainda será definida.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/25/cdh-vinculo-posterior-entre-reu-e-vitima-de-estupro-de-vulneravel-nao-afasta-pena",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-25T19:28:32Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-25T20:18:58",
-      "primeira_vez_em": "2026-11-25T20:18:58"
-    },
-    {
-      "id": "9f3e19a7e1d045a8",
-      "titulo": "Dueire celebra 81 anos do Hospital de Câncer e pede mais investimentos",
-      "resumo": "O senador Fernando Dueire (PSD-PE) homenageou nesta quarta-feira (25) os 81 anos do Hospital de Câncer de Pernambuco, fundado em 1945. Em pronunciamento no Plenário, ele ressaltou a contribuição da instituição para a saúde pública no estado e o trabalho de atendimento e acolhimento de pacientes com câncer e de seus familiares. Segundo ele, a instituição passa por um processo de modernização, resultado do trabalho conjunto de profissionais de saúde, gestores, colaboradores e voluntários. Pelos dados apresentados pelo senador, o hospital faz por ano cerca de 1 milhão de exames, 9 mil cirurgias e 7,4 mil procedimentos de quimioterapia. Dueire defendeu a continuidade dos investimentos para ampliar a capacidade de atendimento e modernizar a estrutura. Dueire afirmou que a assistência aos pacientes deve considerar não apenas o tratamento da doença, mas também o apoio emocional. — Quem chega a um hospital de câncer, entre muitas coisas, chega com um mínimo de duas doenças, a do corpo e a da alma, e precisa de dois tipos de tratamento: o tratamento da medicina convencional e o acolhimento da alma sofredora — declarou o senador. Pesar O senador manifestou pesar pela morte de Enedina Costa Lima, mãe do senador Humberto Costa (PT-PE), e solidarizou-se com a família do parlamentar.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/25/dueire-celebra-81-anos-do-hospital-de-cancer-e-pede-mais-investimentos",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-25T19:23:28Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-25T20:18:58",
-      "primeira_vez_em": "2026-11-25T20:18:58"
-    },
-    {
-      "id": "b6d33a7f29f9e386",
-      "titulo": "Dra. Eudócia questiona contrato de R$ 209 milhões entre Alagoas e Caixa",
-      "resumo": "Em pronunciamento no Plenário nesta quarta-feira (25), a senadora Dra. Eudócia (PSDB-AL) questionou contrato firmado sem licitação entre o governo de Alagoas e a Caixa Econômica Federal. Pelo contrato, o banco vai pagar mais de R$ 209 milhões ao estado pela exclusividade na gestão da folha de pagamento e de outros serviços financeiros. O acordo tem vigência de cinco anos e abrange mais de 77 mil pessoas, entre servidores ativos, aposentados, pensionistas, estagiários e prestadores de serviço. A parlamentar cobrou esclarecimentos sobre os critérios usados para definir o valor e sobre a legalidade da operação. — Estou aqui denunciando a falta de regularidade, a falta de transparência e a falta de responsabilidade na condução de uma operação que envolve mais de R$ 209 milhões em recursos públicos — disse a senadora. Dra. Eudócia informou que enviou ofícios à presidência da Caixa e à superintendência regional da instituição em Alagoas. Ela pediu a revisão administrativa do contrato, acesso aos documentos da contratação e medidas cautelares para impedir que o banco faça o pagamento antes da conclusão das análises. A senadora também comunicou o caso ao Ministério Público Federal (MPF). Além disso, cobrou que a Caixa esclareça o papel da Vice-Presidência de Governo (Vigov), área responsável pela negociação e aprovação do contrato. — Não estamos aqui pedindo que se descumpra um contrato de forma arbitrária. Estamos exigindo prudência, responsabilidade e respeito ao interesse público — afirmou Dra. Eudócia. Segundo a senadora, se não houver resposta dos envolvidos, ela pretende levar o caso ao Tribunal de Contas da União (TCU) e à Controladoria-Geral da União (CGU).",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/25/dra-eudocia-questiona-contrato-de-r-209-milhoes-entre-alagoas-e-caixa",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-25T19:16:56Z",
-      "impacto": "médio",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-25T20:18:58",
-      "primeira_vez_em": "2026-11-25T20:18:58"
-    },
-    {
-      "id": "f0006f68a64f0c21",
-      "titulo": "Zenaide critica juros altos e defende limite para cobranças dos bancos",
-      "resumo": "A senadora Zenaide Maia (PSD-RN), em pronunciamento no Plenário nesta quarta-feira (25), defendeu a aprovação de uma proposta de emenda à Constituição, de autoria dela, que estabelece um limite de três vezes a taxa Selic para os juros cobrados por bancos e instituições financeiras em operações de crédito (PEC 79/2019). Segundo a parlamentar, os juros elevados comprometem o orçamento das famílias e dificultam o crescimento econômico. — Hoje não existe limite algum. No cartão de crédito e no cheque especial, cobram-se juros que chegam a 420% ao ano. Isso não é custo de dinheiro, é margem abusiva arrancada do pai e da mãe de família que passam anos pagando uma dívida que nunca termina. Não é à toa que a maioria das famílias brasileiras está endividada — disse. Zenaide afirmou que a taxa Selic, mantida em 13,75% ao ano, encarece o crédito, reduz os investimentos e prejudica a geração de empregos. A senadora explicou que a proposta não altera a política monetária nem as atribuições do Banco Central, mas busca limitar os juros cobrados dos consumidores. Ela também defendeu maior transparência sobre o custo da dívida pública e a remuneração dos recursos mantidos pelos bancos no Banco Central. — E quero deixar claro o que a PEC não faz: ela não mexe na política monetária, ela não tira a atribuição do Banco Central e nem interfere na taxa Selic; atua só no excesso cobrado do cidadão — declarou.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/25/zenaide-critica-juros-altos-e-defende-limite-para-cobrancas-dos-bancos",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-25T19:16:47Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-25T20:18:58",
-      "primeira_vez_em": "2026-11-25T20:18:58"
-    },
-    {
-      "id": "0583c46457f44b1e",
-      "titulo": "CCJ aprova registro de motéis como meio de hospedagem no Ministério do Turismo",
-      "resumo": "A Comissão de Constituição e Justiça (CCJ) aprovou nesta quarta-feira (25) um projeto que obriga o registro de motéis no Cadastro de Prestadores de Serviços Turísticos (Cadastur). O cadastro é exigido para atuar legalmente no setor e dá acesso a vantagens como financiamento e qualificação profissional. O texto segue para a Comissão de Desenvolvimento Regional (CDR). A relatora, senadora Soraya Thronicke (PSB-MS), deu parecer favorável ao Projeto de Lei (PL) 1.383/2024 na forma aprovada pela Câmara dos Deputados. O autor é o deputado Gilson Daniel (Podemos-ES). Segundo a relatora, os motéis já são usados como hospedagem sem cumprir as regras do setor, o que prejudica a segurança de clientes e trabalhadores. — Os motéis contam com uma infraestrutura agradável aos turistas que querem hospedagens de curta duração e não querem pagar uma diária completa do hotel, ou a trabalhadores que estão em trânsito. Muitos, inclusive, são chamados de pousadas — argumentou Soraya. Ela observou ainda que, nos motéis, a identificação é mais rápida que na hotelaria e a entrada é feita diretamente com o automóvel, sem passar por balcão. Para a senadora, essas características facilitam o uso desses estabelecimentos para a prática de crimes. A reunião foi conduzida pelo senador Vanderlan Cardoso (PSD-GO). Regras O texto altera a Lei 11.771, de 2008 (Lei do Turismo), que exige o cadastro de diversos prestadores de serviços turísticos. Com a classificação como meio de hospedagem, os motéis terão de seguir a regulamentação do Ministério do Turismo sobre procedimentos operacionais mínimos, como diárias e entrada de hóspedes. O cadastro também serve de fonte de consulta para turistas, que podem verificar quais prestadores estão registrados. Entre as vantagens para os cadastrados estão: acesso a linhas de financiamento de bancos oficiais; apoio em eventos e feiras; participação em programas governamentais; oportunidades de qualificação profissional; maior visibilidade nos canais de divulgação do Ministério do Turismo. Atualmente, o cadastro é gratuito e obrigatório para meios de hospedagem, acampamentos turísticos, agências de turismo, organizadoras de eventos, transportadoras turísticas, parques temáticos e guias de turismo. É opcional para outros ramos, como locadoras de veículos para turistas, restaurantes e bares.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/25/ccj-aprova-registro-de-moteis-como-meio-de-hospedagem-no-ministerio-do-turismo",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-25T18:39:58Z",
-      "impacto": "alto",
-      "tags": [
-        "SPED"
-      ],
-      "coletado_em": "2026-11-25T20:18:58",
-      "primeira_vez_em": "2026-11-25T20:18:58"
-    },
-    {
-      "id": "afa16e4b14e161e8",
-      "titulo": "Comissão convoca ministro para explicar concessão de rodovia entre RO e MT",
-      "resumo": "A Comissão de Infraestrutura (CI) aprovou nesta quarta-feira (25) a convocação do ministro dos Transportes, George Santoro, para prestar esclarecimentos sobre o edital de concessão da Rota Agro Central, trecho rodoviário entre Vilhena (RO) e Cuiabá (MT). O leilão está previsto para 17 de dezembro, e o comparecimento do ministro deverá ocorrer até 2 de dezembro. A solicitação foi apresentada por requerimento (REQ 96/2026 - CI) do senador Jaime Bagattoli (PL-RO). O edital O Edital de Concessão 2/2026, publicado pela Agência Nacional de Transportes Terrestres (ANTT), estabelece as regras para a licitação da concessão do Lote CN3 do sistema rodoviário denominado Rota Agro Central , que abrange trechos das rodovias BR-070, BR-174 e BR-364 nos estados de Mato Grosso e Rondônia. Na justificativa, Bagattoli argumenta que, apesar da importância estratégica do corredor rodoviário para o escoamento da produção agrícola da região, a modelagem da concessão prevê investimentos considerados insuficientes em ampliação da capacidade da via, especialmente diante da cobrança de pedágios elevados. O autor questiona a relação entre os investimentos previstos e os custos impostos aos usuários. Embora o edital estime R$ 6,13 bilhões em obras de infraestrutura e R$ 4,28 bilhões em despesas operacionais, com arrecadação tarifária projetada em R$ 23,4 bilhões ao longo de 30 anos, apenas 22,8 quilômetros de duplicação obrigatória estão previstos nos 887,6 quilômetros concedidos — o que, segundo a justificativa, é insuficiente para atender às necessidades da rodovia. O requerimento também critica o modelo tarifário da concessão, que prevê sete praças de pedágio e autoriza a cobrança já a partir do segundo ano de contrato. De acordo com o autor, as tarifas para veículos de passeio em pistas simples chegam a R$ 24,21 em municípios como Cáceres, Jauru e Nova Lacerda (MT), e a R$ 11,91 em Vilhena (RO). Para veículos pesados utilizados no transporte de grãos e insumos, os valores podem ultrapassar R$ 160 a R$ 230 por praça, o que, na avaliação do senador, pode elevar os custos logísticos e reduzir a competitividade do setor produtivo da região. Política de resíduos A CI também aprovou pedido de audiência pública para debater os desafios e as perspectivas de regulamentação da Lei de Resíduos Sólidos. O pedido foi apresentado pelo senador Jorge Kajuru (PSB-GO), por meio do REQ 97/2026 - CI. Na justificativa, Kajuru destaca que a legislação passou a permitir, em casos específicos, o retorno ao Brasil de resíduos derivados de produtos nacionais exportados, destinados à logística reversa e à reciclagem integral. Segundo o autor, embora parte das mudanças introduzidas pela Lei dos Resíduos Sólidos já tenha sido regulamentada, permanecem pendentes as regras para a aplicação desse dispositivo. Para Kajuru, a demora dificulta a implementação de uma medida que pode fortalecer a economia circular, ampliar a reciclagem, gerar benefícios ambientais e aumentar a competitividade da indústria nacional.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/25/comissao-convoca-ministro-para-explicar-concessao-de-rodovia-entre-ro-e-mt",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-25T18:37:02Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-25T20:18:58",
-      "primeira_vez_em": "2026-11-25T20:18:58"
     }
   ],
   "reforma": {
