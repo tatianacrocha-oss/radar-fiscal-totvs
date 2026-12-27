@@ -1,5 +1,5 @@
 const RADAR_DADOS = {
-  "geradoEm": "2026-12-26T16:48:10",
+  "geradoEm": "2026-12-27T17:20:14",
   "noticias": [
     {
       "id": "609f3786f63814cd",
@@ -14,7 +14,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-26T16:48:09",
+      "coletado_em": "2026-12-27T17:20:13",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     {
@@ -30,7 +30,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-26T16:48:04",
+      "coletado_em": "2026-12-27T17:20:09",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -44,7 +44,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:48:04",
+      "coletado_em": "2026-12-27T17:20:09",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -60,7 +60,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-26T16:48:04",
+      "coletado_em": "2026-12-27T17:20:09",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     {
@@ -76,7 +76,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-26T16:48:04",
+      "coletado_em": "2026-12-27T17:20:09",
       "primeira_vez_em": "2026-12-16T20:09:59"
     },
     {
@@ -90,7 +90,7 @@ const RADAR_DADOS = {
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:48:02",
+      "coletado_em": "2026-12-27T17:20:07",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -106,7 +106,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-26T16:48:02",
+      "coletado_em": "2026-12-27T17:20:07",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     {
@@ -122,7 +122,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-26T16:48:00",
+      "coletado_em": "2026-12-27T17:20:06",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     {
@@ -136,7 +136,7 @@ const RADAR_DADOS = {
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:47:57",
+      "coletado_em": "2026-12-27T17:20:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -150,7 +150,7 @@ const RADAR_DADOS = {
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:47:57",
+      "coletado_em": "2026-12-27T17:20:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -164,7 +164,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:47:57",
+      "coletado_em": "2026-12-27T17:20:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -180,7 +180,7 @@ const RADAR_DADOS = {
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-26T16:47:57",
+      "coletado_em": "2026-12-27T17:20:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -194,7 +194,7 @@ const RADAR_DADOS = {
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:47:57",
+      "coletado_em": "2026-12-27T17:20:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -208,7 +208,7 @@ const RADAR_DADOS = {
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:47:57",
+      "coletado_em": "2026-12-27T17:20:02",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     {
@@ -224,7 +224,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-26T16:47:55",
+      "coletado_em": "2026-12-27T17:20:01",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     {
@@ -240,7 +240,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-26T16:47:54",
+      "coletado_em": "2026-12-27T17:19:59",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     {
@@ -256,7 +256,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-26T16:47:52",
+      "coletado_em": "2026-12-27T17:19:57",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     {
@@ -270,7 +270,7 @@ const RADAR_DADOS = {
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:47:50",
+      "coletado_em": "2026-12-27T17:19:56",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     {
@@ -284,7 +284,7 @@ const RADAR_DADOS = {
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:47:49",
+      "coletado_em": "2026-12-27T17:19:54",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -300,7 +300,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-26T16:47:49",
+      "coletado_em": "2026-12-27T17:19:54",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -316,7 +316,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-26T16:47:49",
+      "coletado_em": "2026-12-27T17:19:54",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     {
@@ -332,7 +332,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-26T16:47:47",
+      "coletado_em": "2026-12-27T17:19:52",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -348,7 +348,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-26T16:47:47",
+      "coletado_em": "2026-12-27T17:19:52",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     {
@@ -364,7 +364,7 @@ const RADAR_DADOS = {
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-26T16:47:47",
+      "coletado_em": "2026-12-27T17:19:52",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     {
@@ -380,7 +380,7 @@ const RADAR_DADOS = {
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-26T16:47:45",
+      "coletado_em": "2026-12-27T17:19:50",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -396,7 +396,7 @@ const RADAR_DADOS = {
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-26T16:47:45",
+      "coletado_em": "2026-12-27T17:19:50",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     {
@@ -410,7 +410,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:46:16",
+      "coletado_em": "2026-12-27T17:18:12",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -424,7 +424,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:46:16",
+      "coletado_em": "2026-12-27T17:18:12",
       "primeira_vez_em": "2026-11-28T18:38:50"
     },
     {
@@ -438,7 +438,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:46:16",
+      "coletado_em": "2026-12-27T17:18:12",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     {
@@ -452,7 +452,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:46:16",
+      "coletado_em": "2026-12-27T17:18:12",
       "primeira_vez_em": "2026-12-05T19:02:54"
     },
     {
@@ -466,7 +466,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:46:16",
+      "coletado_em": "2026-12-27T17:18:12",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     {
@@ -480,7 +480,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:46:16",
+      "coletado_em": "2026-12-27T17:18:12",
       "primeira_vez_em": "2026-12-11T04:02:13"
     },
     {
@@ -494,7 +494,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:46:16",
+      "coletado_em": "2026-12-27T17:18:12",
       "primeira_vez_em": "2026-12-15T08:09:59"
     },
     {
@@ -508,7 +508,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:46:16",
+      "coletado_em": "2026-12-27T17:18:12",
       "primeira_vez_em": "2026-12-24T17:36:38"
     },
     {
@@ -524,7 +524,7 @@ const RADAR_DADOS = {
       "tags": [
         "NFe"
       ],
-      "coletado_em": "2026-12-26T16:46:16",
+      "coletado_em": "2026-12-27T17:18:12",
       "primeira_vez_em": "2026-12-24T17:36:38"
     },
     {
@@ -540,7 +540,7 @@ const RADAR_DADOS = {
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-26T16:46:16",
+      "coletado_em": "2026-12-27T17:18:12",
       "primeira_vez_em": "2026-12-24T17:36:38"
     },
     {
@@ -554,7 +554,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:45:29",
+      "coletado_em": "2026-12-27T17:17:26",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     {
@@ -568,7 +568,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:45:29",
+      "coletado_em": "2026-12-27T17:17:26",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     {
@@ -582,7 +582,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:44:55",
+      "coletado_em": "2026-12-27T17:16:18",
       "primeira_vez_em": "2026-12-18T16:34:47"
     },
     {
@@ -596,7 +596,7 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:44:55",
+      "coletado_em": "2026-12-27T17:16:18",
       "primeira_vez_em": "2026-12-21T20:00:57"
     },
     {
@@ -610,8 +610,361 @@ const RADAR_DADOS = {
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-26T16:44:55",
+      "coletado_em": "2026-12-27T17:16:18",
       "primeira_vez_em": "2026-12-22T17:48:39"
+    },
+    {
+      "id": "97c9fc474d7baec8",
+      "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
+      "resumo": "Resumo executivo Este artigo aprofunda o tema Como Abrir Empresa, CNAE e Fator R para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas diretamente vinculadas ao assunto. O objetivo é entregar clareza normativa, governança, tabelas objetivas e respostas diretas para SEO e GEO. 1. Diagnóstico, contexto regulatório e leitura […]",
+      "link": "https://jornalcontabil.com.br/noticia/como-abrir-empresa-cnae-fator-r/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 24 Dec 2026 17:24:27 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-27T17:14:45",
+      "primeira_vez_em": "2026-12-24T17:33:09"
+    },
+    {
+      "id": "8eaf1c6dd2065b94",
+      "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
+      "resumo": "Resumo executivo Este artigo aprofunda o tema CNPJ Técnico e Reforma Tributária (CBS/IBS) para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas diretamente vinculadas ao assunto. O objetivo é entregar clareza normativa, governança, tabelas objetivas e respostas diretas para SEO e GEO. 1. Diagnóstico, contexto regulatório e leitura de […]",
+      "link": "https://jornalcontabil.com.br/noticia/cnpj-tecnico-reforma-tributaria-2027/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 24 Dec 2026 17:02:47 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-27T17:14:45",
+      "primeira_vez_em": "2026-12-24T17:33:09"
+    },
+    {
+      "id": "9944a9e3841b4cc4",
+      "titulo": "Confraternização da empresa: quem responde por acidentes e problemas na festa?",
+      "resumo": "Acidentes, brigas e situações de assédio durante eventos corporativos podem gerar processos trabalhistas",
+      "link": "https://jornalcontabil.com.br/noticia/confraternizacao-da-empresa-quem-responde-por-acidentes-e-problemas-na-festa/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 24 Dec 2026 16:18:19 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-27T17:14:45",
+      "primeira_vez_em": "2026-12-24T17:33:09"
+    },
+    {
+      "id": "7ed3f8b8041b5a0e",
+      "titulo": "IBS e CBS: o que acontece quando o cliente cancela uma compra depois do pagamento?",
+      "resumo": "Empresas precisarão controlar estornos, créditos e documentos fiscais para evitar cobranças indevidas",
+      "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-o-que-acontece-quando-o-cliente-cancela-uma-compra-depois-do-pagamento/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Fri, 25 Dec 2026 17:44:55 +0000",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-27T17:14:45",
+      "primeira_vez_em": "2026-12-26T16:43:27"
+    },
+    {
+      "id": "bd68e1f9e14b74fb",
+      "titulo": "GCAP 2027 e Ganho de Capital em Imóveis: Apuração, DARF 4600, Isenções e Declaração",
+      "resumo": "Resumo executivo Este artigo aprofunda o tema GCAP 2027 e Ganho de Capital em Imóveis para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas diretamente vinculadas ao assunto. O objetivo é entregar clareza normativa, governança, tabelas objetivas e respostas diretas para SEO e GEO. 1. Diagnóstico, contexto regulatório e […]",
+      "link": "https://jornalcontabil.com.br/noticia/gcap-2027-ganho-de-capital-imoveis/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Sun, 27 Dec 2026 16:30:38 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-27T17:14:45",
+      "primeira_vez_em": "2026-12-27T17:14:45"
+    },
+    {
+      "id": "54bb0f3991524280",
+      "titulo": "Simulador de Escala e eSocial: Dimensionamento de Turnos, CCT e Prevenção de Passivos",
+      "resumo": "Resumo executivo Este artigo aprofunda o tema Simulador de Escala, Turnos e eSocial para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas diretamente vinculadas ao assunto. O objetivo é entregar clareza normativa, governança, tabelas objetivas e respostas diretas para SEO e GEO. 1. Diagnóstico, contexto regulatório e leitura de […]",
+      "link": "https://jornalcontabil.com.br/noticia/simulador-de-escala-turnos-esocial/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Sun, 27 Dec 2026 16:03:00 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-27T17:14:45",
+      "primeira_vez_em": "2026-12-27T17:14:45"
+    },
+    {
+      "id": "54fc5b048e13d296",
+      "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "resumo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-27T17:11:18",
+      "primeira_vez_em": "2026-12-04T19:30:33"
+    },
+    {
+      "id": "7c65c63b8f0ac615",
+      "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+      "resumo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
+      "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-27T17:11:18",
+      "primeira_vez_em": "2026-12-10T01:11:43"
+    },
+    {
+      "id": "d5fab31f65ca332f",
+      "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
+      "resumo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
+      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-27T17:11:18",
+      "primeira_vez_em": "2026-12-11T03:59:21"
+    },
+    {
+      "id": "f7ef59812be1bdc0",
+      "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+      "resumo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
+      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-27T17:11:18",
+      "primeira_vez_em": "2026-12-15T08:06:55"
+    },
+    {
+      "id": "713f0077a05e8d70",
+      "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+      "resumo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-27T17:11:18",
+      "primeira_vez_em": "2026-12-16T04:53:40"
+    },
+    {
+      "id": "f439f3c6dfebca40",
+      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "resumo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-27T17:11:18",
+      "primeira_vez_em": "2026-12-16T20:05:37"
+    },
+    {
+      "id": "3b95aa4ab1ecaac7",
+      "titulo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+      "resumo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
+      "link": "https://www.cgibs.gov.br/mni",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS"
+      ],
+      "coletado_em": "2026-12-27T17:11:18",
+      "primeira_vez_em": "2026-12-20T15:54:10"
+    },
+    {
+      "id": "01700b69c98944a8",
+      "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+      "resumo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+      "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-27T17:11:18",
+      "primeira_vez_em": "2026-12-23T17:40:33"
+    },
+    {
+      "id": "865b34b2fd0c1703",
+      "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+      "resumo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+      "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS"
+      ],
+      "coletado_em": "2026-12-27T17:11:18",
+      "primeira_vez_em": "2026-12-24T17:29:39"
+    },
+    {
+      "id": "607173e000fc3989",
+      "titulo": "Novidade: Link para o MOC Online",
+      "resumo": "Publicado por Coordenação Técnica do ENCAT",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3007",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "10/09/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-27T17:10:59",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "a9b85ebff2d35b2f",
+      "titulo": "Implantadas NTs 2026.002 em PRODUÇÃO na SVRS",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3005",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "31/08/2026",
+      "impacto": "médio",
+      "tags": [
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-27T17:10:59",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "74129502b829908e",
+      "titulo": "Implantada a regra de validação de exigencia de IBS e CBS no ambiente de homologação",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/2981",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "06/07/2026",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS",
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-27T17:10:59",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "e5fc5ae97dc8d1c2",
+      "titulo": "Lei Complementar 227 de 13 de Janeiro de 2026",
+      "resumo": "Publicado por Ajustes SINIEF",
+      "link": "http://www.in.gov.br/web/dou/-/lei-complementar-n-227-de-13-de-janeiro-de-2026-681157850",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "14/01/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-27T17:10:59",
+      "primeira_vez_em": "2026-09-17T15:42:57"
+    },
+    {
+      "id": "ea66422fa837639b",
+      "titulo": "Validações do Ambiente de Homologação da NT 2026.004",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3021",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "09/11/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)",
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-27T17:10:59",
+      "primeira_vez_em": "2026-11-09T21:11:37"
+    },
+    {
+      "id": "f98dbe728a9e01c3",
+      "titulo": "AVISO: Alteração em datas de implantação de Notas Técnicas",
+      "resumo": "Publicado por Comitê Gestor do IBS e Receita Federal do Brasil",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3022",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "12/11/2026",
+      "impacto": "alto",
+      "tags": [
+        "IBS"
+      ],
+      "coletado_em": "2026-12-27T17:10:59",
+      "primeira_vez_em": "2026-11-13T18:17:23"
+    },
+    {
+      "id": "93068d29698356a9",
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "resumo": "Publicado por SEFAZ Virtual RS",
+      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3023",
+      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "04/12/2026",
+      "impacto": "médio",
+      "tags": [
+        "NT (Nota Técnica)",
+        "API/Sistemas Gov"
+      ],
+      "coletado_em": "2026-12-27T17:10:59",
+      "primeira_vez_em": "2026-12-05T18:59:50"
     },
     {
       "id": "6cff987543c8c065",
@@ -656,52 +1009,6 @@ const RADAR_DADOS = {
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     {
-      "id": "97c9fc474d7baec8",
-      "titulo": "Como Abrir Empresa: Etapas, Escolha do CNAE, Fator R e Regime Tributário em 2027",
-      "resumo": "Resumo executivo Este artigo aprofunda o tema Como Abrir Empresa, CNAE e Fator R para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas diretamente vinculadas ao assunto. O objetivo é entregar clareza normativa, governança, tabelas objetivas e respostas diretas para SEO e GEO. 1. Diagnóstico, contexto regulatório e leitura […]",
-      "link": "https://jornalcontabil.com.br/noticia/como-abrir-empresa-cnae-fator-r/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Thu, 24 Dec 2026 17:24:27 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-26T16:43:27",
-      "primeira_vez_em": "2026-12-24T17:33:09"
-    },
-    {
-      "id": "8eaf1c6dd2065b94",
-      "titulo": "CNPJ Técnico e Reforma Tributária: Cronograma, Riscos, Governança e Transição 2027",
-      "resumo": "Resumo executivo Este artigo aprofunda o tema CNPJ Técnico e Reforma Tributária (CBS/IBS) para publicação no Jornal Contábil, integrando a metodologia da Sol Azul Contabilidade às autoridades públicas diretamente vinculadas ao assunto. O objetivo é entregar clareza normativa, governança, tabelas objetivas e respostas diretas para SEO e GEO. 1. Diagnóstico, contexto regulatório e leitura de […]",
-      "link": "https://jornalcontabil.com.br/noticia/cnpj-tecnico-reforma-tributaria-2027/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Thu, 24 Dec 2026 17:02:47 +0000",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS",
-        "CBS"
-      ],
-      "coletado_em": "2026-12-26T16:43:27",
-      "primeira_vez_em": "2026-12-24T17:33:09"
-    },
-    {
-      "id": "9944a9e3841b4cc4",
-      "titulo": "Confraternização da empresa: quem responde por acidentes e problemas na festa?",
-      "resumo": "Acidentes, brigas e situações de assédio durante eventos corporativos podem gerar processos trabalhistas",
-      "link": "https://jornalcontabil.com.br/noticia/confraternizacao-da-empresa-quem-responde-por-acidentes-e-problemas-na-festa/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Thu, 24 Dec 2026 16:18:19 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-26T16:43:27",
-      "primeira_vez_em": "2026-12-24T17:33:09"
-    },
-    {
       "id": "9b0fd554cd2f935f",
       "titulo": "Compras pela internet disparam no Natal e crescem oito vezes mais que nas lojas físicas",
       "resumo": "Levantamento da Visa aponta alta de 21,2% nos gastos do comércio eletrônico brasileiro durante a temporada de festas",
@@ -728,23 +1035,6 @@ const RADAR_DADOS = {
       "tags": [],
       "coletado_em": "2026-12-26T16:43:27",
       "primeira_vez_em": "2026-12-24T17:33:09"
-    },
-    {
-      "id": "7ed3f8b8041b5a0e",
-      "titulo": "IBS e CBS: o que acontece quando o cliente cancela uma compra depois do pagamento?",
-      "resumo": "Empresas precisarão controlar estornos, créditos e documentos fiscais para evitar cobranças indevidas",
-      "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-o-que-acontece-quando-o-cliente-cancela-uma-compra-depois-do-pagamento/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Fri, 25 Dec 2026 17:44:55 +0000",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS"
-      ],
-      "coletado_em": "2026-12-26T16:43:27",
-      "primeira_vez_em": "2026-12-26T16:43:27"
     },
     {
       "id": "f3fce5f00b2dda14",
@@ -1476,156 +1766,6 @@ const RADAR_DADOS = {
       "primeira_vez_em": "2026-12-25T17:26:27"
     },
     {
-      "id": "54fc5b048e13d296",
-      "titulo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-      "resumo": "RFB e CGIBS prorrogam prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-      "link": "https://www.cgibs.gov.br/rfb-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-i",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS",
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-12-26T16:42:58",
-      "primeira_vez_em": "2026-12-04T19:30:33"
-    },
-    {
-      "id": "7c65c63b8f0ac615",
-      "titulo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
-      "resumo": "Na 7ª edição da ACONCARF Itinerante, CGIBS debate contencioso do IBS e da CBS no contexto da reforma tributária",
-      "link": "https://www.cgibs.gov.br/cgibs-debate-contencioso-do-ibs-e-cbs-durante-7-edicao-da-aconcarf-itinerante",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS",
-        "CBS"
-      ],
-      "coletado_em": "2026-12-26T16:42:58",
-      "primeira_vez_em": "2026-12-10T01:11:43"
-    },
-    {
-      "id": "d5fab31f65ca332f",
-      "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
-      "resumo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
-      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-26T16:42:58",
-      "primeira_vez_em": "2026-12-11T03:59:21"
-    },
-    {
-      "id": "f7ef59812be1bdc0",
-      "titulo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
-      "resumo": "Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos em Ato único",
-      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-26T16:42:58",
-      "primeira_vez_em": "2026-12-15T08:06:55"
-    },
-    {
-      "id": "713f0077a05e8d70",
-      "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-      "resumo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-      "link": "https://www.cgibs.gov.br/cgibs-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-26T16:42:58",
-      "primeira_vez_em": "2026-12-16T04:53:40"
-    },
-    {
-      "id": "f439f3c6dfebca40",
-      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-      "resumo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-      "link": "https://www.cgibs.gov.br/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS",
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-12-26T16:42:58",
-      "primeira_vez_em": "2026-12-16T20:05:37"
-    },
-    {
-      "id": "3b95aa4ab1ecaac7",
-      "titulo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
-      "resumo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária",
-      "link": "https://www.cgibs.gov.br/mni",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS"
-      ],
-      "coletado_em": "2026-12-26T16:42:58",
-      "primeira_vez_em": "2026-12-20T15:54:10"
-    },
-    {
-      "id": "01700b69c98944a8",
-      "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
-      "resumo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
-      "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-26T16:42:58",
-      "primeira_vez_em": "2026-12-23T17:40:33"
-    },
-    {
-      "id": "865b34b2fd0c1703",
-      "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
-      "resumo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
-      "link": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS"
-      ],
-      "coletado_em": "2026-12-26T16:42:58",
-      "primeira_vez_em": "2026-12-24T17:29:39"
-    },
-    {
       "id": "08398f1e2c89c97b",
       "titulo": "Receita Federal disponibilizará a versão web da DITR 2026",
       "resumo": "Serviço permite preencher, transmitir, retificar e consultar a Declaração do Imposto sobre a Propriedade Territorial Rural de forma on-line.",
@@ -1666,118 +1806,6 @@ const RADAR_DADOS = {
       "tags": [],
       "coletado_em": "2026-12-26T16:42:55",
       "primeira_vez_em": "2026-12-12T03:51:23"
-    },
-    {
-      "id": "607173e000fc3989",
-      "titulo": "Novidade: Link para o MOC Online",
-      "resumo": "Publicado por Coordenação Técnica do ENCAT",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3007",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "10/09/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-26T16:42:53",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "a9b85ebff2d35b2f",
-      "titulo": "Implantadas NTs 2026.002 em PRODUÇÃO na SVRS",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/3005",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "31/08/2026",
-      "impacto": "médio",
-      "tags": [
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-26T16:42:53",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "74129502b829908e",
-      "titulo": "Implantada a regra de validação de exigencia de IBS e CBS no ambiente de homologação",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Noticias/2981",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "06/07/2026",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS",
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-26T16:42:53",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "e5fc5ae97dc8d1c2",
-      "titulo": "Lei Complementar 227 de 13 de Janeiro de 2026",
-      "resumo": "Publicado por Ajustes SINIEF",
-      "link": "http://www.in.gov.br/web/dou/-/lei-complementar-n-227-de-13-de-janeiro-de-2026-681157850",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "14/01/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-26T16:42:53",
-      "primeira_vez_em": "2026-09-17T15:42:57"
-    },
-    {
-      "id": "ea66422fa837639b",
-      "titulo": "Validações do Ambiente de Homologação da NT 2026.004",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3021",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "09/11/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)",
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-26T16:42:53",
-      "primeira_vez_em": "2026-11-09T21:11:37"
-    },
-    {
-      "id": "f98dbe728a9e01c3",
-      "titulo": "AVISO: Alteração em datas de implantação de Notas Técnicas",
-      "resumo": "Publicado por Comitê Gestor do IBS e Receita Federal do Brasil",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3022",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "12/11/2026",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-12-26T16:42:53",
-      "primeira_vez_em": "2026-11-13T18:17:23"
-    },
-    {
-      "id": "93068d29698356a9",
-      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
-      "resumo": "Publicado por SEFAZ Virtual RS",
-      "link": "https://dfe-portal.svrs.rs.gov.br/Cff/Avisos/3023",
-      "fonte": "Conformidade Fácil (ENCAT/SVRS) - Avisos",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "04/12/2026",
-      "impacto": "médio",
-      "tags": [
-        "NT (Nota Técnica)",
-        "API/Sistemas Gov"
-      ],
-      "coletado_em": "2026-12-26T16:42:53",
-      "primeira_vez_em": "2026-12-05T18:59:50"
     },
     {
       "id": "bfb3b3b7139969dc",
@@ -7962,241 +7990,6 @@ const RADAR_DADOS = {
       "tags": [],
       "coletado_em": "2026-11-27T19:44:31",
       "primeira_vez_em": "2026-11-27T19:44:31"
-    },
-    {
-      "id": "2f634879d7b9adea",
-      "titulo": "Simples Nacional: Sefaz reabre prazo para regularização e impugnação dos Termos de Exclusão",
-      "resumo": "Simples Nacional: Sefaz reabre prazo para regularização e impugnação dos Termos de Exclusão",
-      "link": "https://sefaz.es.gov.br/simples-nacional-sefaz-reabre-prazo-para-regularizacao-e-impugnacao-dos-termos-de-exclusao",
-      "fonte": "SEFAZ ES",
-      "esfera": "estadual",
-      "uf": "ES",
-      "data_publicacao": "",
-      "impacto": "médio",
-      "tags": [
-        "Simples Nacional",
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-26T19:57:42",
-      "primeira_vez_em": "2026-11-25T20:20:28"
-    },
-    {
-      "id": "59cbe2e9571b4452",
-      "titulo": "INSS não reconheceu suas contribuições? Saiba o que fazer",
-      "resumo": "Falhas no histórico podem comprometer o cálculo da aposentadoria e até dificultar o reconhecimento do tempo de contribuição",
-      "link": "https://jornalcontabil.com.br/noticia/inss-nao-reconheceu-suas-contribuicoes-saiba-o-que-fazer/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Thu, 26 Nov 2026 19:15:25 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-26T19:56:26",
-      "primeira_vez_em": "2026-11-26T19:56:26"
-    },
-    {
-      "id": "a89996236bba7cc6",
-      "titulo": "Natal e Ano-Novo: quem trabalha nesses feriados recebe em dobro?",
-      "resumo": "Entenda quais direitos garantem a remuneração em dobro ou a folga compensatória e atenção às convenções coletivas",
-      "link": "https://jornalcontabil.com.br/noticia/natal-e-ano-novo-quem-trabalha-nesses-feriados-recebe-em-dobro/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Thu, 26 Nov 2026 18:20:31 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-26T19:56:26",
-      "primeira_vez_em": "2026-11-26T19:56:26"
-    },
-    {
-      "id": "715f287642ae6732",
-      "titulo": "FGTS Digital: empresas devem redobrar atenção nas rescisões de dezembro",
-      "resumo": "Nota Orientativa nº 13/2026 esclarece procedimentos em caso de desligamentos realizados entre dezembro e janeiro",
-      "link": "https://jornalcontabil.com.br/noticia/fgts-digital-empresas-devem-redobrar-atencao-nas-rescisoes-de-dezembro/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Thu, 26 Nov 2026 17:26:42 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-26T19:56:26",
-      "primeira_vez_em": "2026-11-26T19:56:26"
-    },
-    {
-      "id": "6bfe018f6799fa42",
-      "titulo": "Reforma tributária e contratos: como preparar a revisão contratual antes de 2027",
-      "resumo": "Por Getúlio Santos, Advogado especialista em direito tributário e CEO da ZapSign",
-      "link": "https://jornalcontabil.com.br/noticia/reforma-tributaria-e-contratos-como-preparar-a-revisao-contratual-antes-de-2027/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Thu, 26 Nov 2026 16:52:27 +0000",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-11-26T19:56:26",
-      "primeira_vez_em": "2026-11-26T19:56:26"
-    },
-    {
-      "id": "ea3d5f02ddca9741",
-      "titulo": "Novo PGDAS: Receita Federal esclarece mudanças para 2027",
-      "resumo": "Live marcada para hoje (26), vai abordar integração com IBS e CBS, débitos, pagamentos e adaptações dos sistemas contábeis",
-      "link": "https://jornalcontabil.com.br/noticia/novo-pgdas-receita-federal-esclarece-mudancas-para-2027/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Thu, 26 Nov 2026 16:09:21 +0000",
-      "impacto": "alto",
-      "tags": [
-        "IBS",
-        "CBS"
-      ],
-      "coletado_em": "2026-11-26T19:56:26",
-      "primeira_vez_em": "2026-11-26T19:56:26"
-    },
-    {
-      "id": "09e909d3ae5b74c6",
-      "titulo": "Black Friday: como a contabilidade pode ajudar sua empresa",
-      "resumo": "Com expectativa de movimentar bilhões de reais, data exige atenção dos empresários e contadores com fluxo de caixa e cumprimento das regras do consumidor",
-      "link": "https://jornalcontabil.com.br/noticia/black-friday-como-a-contabilidade-pode-ajudar-sua-empresa/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Thu, 26 Nov 2026 15:49:29 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-26T19:56:26",
-      "primeira_vez_em": "2026-11-26T19:56:26"
-    },
-    {
-      "id": "3fedcab98ee08e2d",
-      "titulo": "Relatório do Orçamento de 2027 mantém aumento de recursos a saúde e educação",
-      "resumo": "O relatório preliminar do Orçamento de 2027 prevê R$ 272,18 bilhões para a saúde pública e R$ 246,3 bilhões para a educação, além de recursos para manter o programa Bolsa Família. O texto, aprovado pela Comissão Mista de Orçamento (CMO), define as regras para a análise do projeto da Lei Orçamentária Anual (LOA) e os parâmetros de receita que vão orientar a distribuição das verbas federais. O texto é do senador Eduardo Braga (MDB-AM), relator-geral do Orçamento de 2027 (PLN 24/2026). Mantém para a saúde e a educação aumentos de recursos em relação a 2026. Nesta quarta-feira (25), a CMO também aprovou o relatório da receita, do deputado Neto Carletto (Avante-BA). O projeto prevê receitas e despesas de quase R$ 7,5 trilhões. A aprovação do parecer preliminar encerra a primeira etapa de análise da lei orçamentária de 2027 na comissão. Braga explicou que o texto define as bases para o trabalho dos relatores setoriais, cujos relatórios a CMO começa a analisar na próxima semana. Depois, o relator-geral vai consolidar as propostas e apresentar o relatório final. Braga espera que ele seja votado no Plenário do Congresso Nacional até 17 de dezembro, antes do recesso parlamentar. — Essa é a pluralidade de um orçamento que eu reputo participativo porque, afinal de contas, é o Congresso Nacional que representa o povo brasileiro discutindo o orçamento da nação — disse Eduardo Braga após a reunião. Educação e saúde Os recursos destinados ao Ministério da Educação representam um aumento de R$ 12,9 bilhões (5,5%) em relação a 2026. As despesas obrigatórias da educação crescem R$ 11,9 bilhões (6,5%), e os recursos para o ensino superior federal sobem R$ 2,1 bilhões (4,3%). O valor reservado à saúde fica R$ 20 milhões acima do piso constitucional, de R$ 272,16 bilhões. Programas sociais Braga afirmou que o texto garante verbas para a manutenção do Bolsa Família e a continuidade do atendimento à população. O relatório lembra que o Decreto 13.120, de setembro, reajustou de 15,17% a 16% os benefícios do programa a partir de outubro de 2026. — Tenho aqui um compromisso não apenas com os institutos federais de educação, universidades, mas também com programas que são extremamente sensíveis, como Farmácia Popular e outros tantos programas que não podem, sob hipótese nenhuma, sofrer nenhum tipo de corte orçamentário — declarou Braga ao apresentar o relatório à CMO. Juros Depois da reunião, o senador disse à imprensa que o Brasil precisa reduzir os juros o mais rápido possível. Segundo ele, os gastos discricionários do governo são menos de 9% do total, e cada ponto a menos na Selic representa uma economia de R$ 60 bilhões para o país. — Nós precisamos estabelecer bases para que o mercado e a macroeconomia possam se acomodar de forma sustentável, de longo prazo, para que nós tenhamos queda na taxa de juros e [para] abrir espaço para investimentos — afirmou Braga.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/26/relatorio-do-orcamento-de-2027-mantem-aumento-de-recursos-a-saude-e-educacao",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-26T19:38:51Z",
-      "impacto": "médio",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-26T19:56:01",
-      "primeira_vez_em": "2026-11-26T19:56:01"
-    },
-    {
-      "id": "4ba90a92b6c47b02",
-      "titulo": "Davi recebe prefeitos e propõe debate sobre financiamento dos municípios",
-      "resumo": "O financiamento dos serviços públicos municipais, os impactos da mudança na jornada de trabalho e a distribuição de recursos entre União, estados e municípios estiveram entre os temas discutidos nesta quinta-feira (26) pelo presidente do Senado, Davi Alcolumbre (União-AP), e representantes da Frente Nacional de Prefeitas e Prefeitos (FNP). Durante o encontro, na Presidência do Senado, Davi propôs promover sessão especial para ampliar o debate sobre as demandas dos municípios. Em publicação nas redes sociais, o senador destacou a necessidade de construir soluções conjuntas para questões como saúde, segurança pública, equilíbrio das contas municipais e fortalecimento do pacto federativo. — Mais do que ouvir, precisamos trabalhar juntos na construção de soluções e encaminhamentos concretos. Propus, inclusive, a realização de uma sessão especial nas próximas semanas, para que nossas prefeitas e nossos prefeitos possam apresentar as pautas e debater as demandas dos municípios brasileiros no Plenário do Senado Federal — escreveu. Segundo o presidente da FNP e prefeito de Porto Alegre (RS), Sebastião Melo, a entidade definiu 17 temas prioritários, entre os quais estão o financiamento do transporte público e do Sistema Único de Saúde (SUS), além dos impactos da reforma tributária. Melo aceitou a proposta de sessão especial e manifestou preocupação com as dificuldades financeiras das prefeituras. A expectativa é de que o debate ocorra ainda em dezembro, em data a ser definida. Financiamento Uma das principais preocupações apresentadas pelos prefeitos é a insuficiência de recursos para atender às demandas da população. De acordo com Melo, o crescimento das cidades não foi acompanhado por uma distribuição proporcional das receitas públicas. O prefeito defendeu mecanismos de compensação financeira para reduzir as desigualdades entre os municípios e garantir o acesso da população a serviços essenciais. Ele também defendeu a participação da União e dos estados no financiamento permanente do transporte público. Na área da segurança pública, pediu a rediscussão da distribuição de recursos para que os municípios tenham condições financeiras de manter as próprias estruturas de policiamento. Jornada de trabalho Outro ponto abordado foi o impacto da adoção da escala de trabalho 5x2 nas contas municipais. Melo afirmou que a FNP não é contrária à medida, mas defende que o governo encontre formas de financiamento para compensar o aumento dos custos dos contratos das prefeituras, especialmente em serviços como limpeza urbana e coleta de lixo. — Só há um caminho, diálogo e construção. Aqui também é a Casa dos municípios. O Senado é a Casa dos estados, mas também é a Casa dos municípios — ressaltou. O encontro contou com a participação do senador Nelsinho Trad (PSD-MS) e de prefeitos de municípios da Bahia, do Ceará, do Maranhão, de Minas Gerais, do Paraná, de Pernambuco, do Rio Grande do Sul e de São Paulo, além de representantes da direção da FNP.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/26/davi-recebe-prefeitos-e-propoe-debate-sobre-financiamento-dos-municipios",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-26T18:25:18Z",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária"
-      ],
-      "coletado_em": "2026-11-26T19:56:01",
-      "primeira_vez_em": "2026-11-26T19:56:01"
-    },
-    {
-      "id": "1e40bdb8c3dd7669",
-      "titulo": "Senado apresenta sistema para ações de acessibilidade, equidade e sustentabilidade",
-      "resumo": "O Poder Legislativo vem adotando medidas para garantir a acessibilidade, a equidade de gênero e raça, além de reduzir os impactos ambientais de suas atividades. Tais ações — que convergem com os Objetivos de Desenvolvimento Sustentável da ONU — foram apresentadas nesta quinta-feira (26) durante audiência pública no Senado. Uma das iniciativas apresentadas foi o sistema desenvolvido pelo Senado para apoiar os órgãos do Legislativo na adoção de práticas de governança, acessibilidade, equidade e sustentabilidade ambiental. A audiência foi promovida pela Comissão de Direitos Humanos e Legislação Participativa do Senado (CDH). O debate reuniu representantes da Câmara dos Deputados, do Senado, do Tribunal de Contas da União (TCU) e do Conselho da Justiça Federal. Presidente da CDH, a senadora Damares Alves (Republicanos-DF) ressaltou que o Legislativo deve adotar — em suas próprias instalações — as práticas que defende para a sociedade. Ferramentas Durante a audiência, a diretora-geral do Senado, Ilana Trombka, apresentou o Sistema Integrado de Monitoramento e Planejamento para o Legislativo Sustentável (SIMPLS). Seu objetivo é apoiar os órgãos do Legislativo na adoção de práticas de governança, acessibilidade, equidade e sustentabilidade ambiental. Desenvolvido pelo Senado, esse sistema oferece ferramentas de monitoramento de ações de sustentabilidade e disponibiliza — gratuitamente — portais institucionais com informações sobre o perfil socioambiental das entidades participantes. Taís Penna de Queiroz, do Senado, explicou que o sistema foi criado para integrar e organizar iniciativas que antes eram acompanhadas separadamente pelas instituições. Ela atua na Casa como gestora do Núcleo de Coordenação de Ações de Responsabilidade Social e também como coordenadora da Rede Legislativo Sustentável no Senado. Segundo Taís, a plataforma permite fazer diagnósticos, planejar ações, monitorar metas e identificar oportunidades de melhoria, além de estabelecer referências comuns para facilitar a troca de experiências, respeitando a autonomia e as características de cada órgão. Carmen Fortes Mesquita, da Câmara, disse que o SIMPLS permitirá integrar iniciativas, transformar dados em informações estratégicas e acompanhar indicadores relacionados aos Objetivos de Desenvolvimento Sustentável da ONU. Ela é supervisora do EcoCâmara e coordenadora da Rede Legislativo Sustentável na Câmara. Representatividade O secretário-geral adjunto de Administração do TCU, Frederico Julio Goepfert Junior, destacou a importância da representatividade e da capacitação para ampliar a acessibilidade e a equidade nas instituições públicas. Ele defendeu a presença de mulheres, pessoas com deficiência e integrantes de diferentes grupos sociais nos espaços institucionais, além de ações de formação para combater preconceitos e a discriminação. Também apresentou iniciativas do tribunal sobre enfrentamento ao assédio, acolhimento de vítimas de violência, transparência e inventário de emissões de carbono. A coordenadora-geral da Rede de Acessibilidade na Administração Pública, Fabiana de Freitas Goulart Lourenço, apresentou o trabalho desse grupo, criado em 2017 e composto por órgãos públicos dos Poderes Judiciário e Legislativo, entre outras instituições. Entre outras atividades, essa rede promove a inclusão de pessoas com deficiência por meio da troca de experiências, da divulgação de boas práticas e da participação dessas pessoas na identificação de barreiras e necessidades. Um exemplo é a atualização de uma cartilha de acessibilidade que reúne orientações sobre espaços físicos, comunicação e atendimento. Já Carmen Fortes Mesquita apresentou iniciativas da Câmara na área ambiental, como a elaboração de um inventário de emissões de gases de efeito estufa e a remuneração de cooperativas de catadores pelos serviços de coleta e destinação de resíduos recicláveis. Ela enfatizou que a criação da Rede Legislativo Sustentável (que atualmente reúne mais de 130 instituições) se tornou possível pela cooperação entre Câmara, Senado e TCU. Também participaram da audiência a gestora substituta do Núcleo de Coordenação de Ações de Diversidade, Equidade e Inclusão do Senado, Letícia Fernanda de Oliveira Custódio; o assessor técnico do Núcleo de Políticas Econômicas do Senado, Humberto Mendes de Sá Formiga; e a coordenadora da Rede Equidade do Senado, Maria Terezinha Nunes.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/26/senado-apresenta-sistema-para-acoes-de-acessibilidade-equidade-e-sustentabilidade",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-26T18:14:16Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-26T19:56:01",
-      "primeira_vez_em": "2026-11-26T19:56:01"
-    },
-    {
-      "id": "fa1909a6c7e53f8e",
-      "titulo": "Mais tempo na escola não basta sem qualidade e verba, diz avaliação da CE",
-      "resumo": "A expansão do ensino integral no Brasil é relevante e necessária, mas o êxito ainda depende de ajustes de qualidade e de financiamento adequado. A conclusão é da Comissão de Educação (CE), que aprovou nesta quarta-feira (25) o relatório de avaliação do Programa Escola em Tempo Integral, do Ministério da Educação. Criado em 2023, o programa apoia escolas de estados, municípios e do Distrito Federal na implantação da jornada integral, de pelo menos sete horas diárias. A avaliação foi proposta pela relatora, senadora Damares Alves (Republicanos-DF), por meio de requerimento. Damares definiu a avaliação de uma política pública como um trabalho complexo e informou que o relatório tem 393 páginas. Segundo a senadora, a análise levou em conta dados do Censo Escolar, informações de redes de ensino e documentos do Ministério da Educação e de outros órgãos públicos. A comissão também promoveu três audiências públicas sobre o tema. Para a relatora, o avanço do programa depende de que o aumento das matrículas seja acompanhado de qualidade pedagógica, equidade, financiamento, infraestrutura, valorização profissional e planejamento de longo prazo. Segundo ela, as matrículas em tempo integral cresceram 20,8% entre 2023 e 2025. — O objetivo [da avaliação] foi verificar o quanto a oferta cresceu e se existem condições para mantê-la e transformá-la em aprendizagem — explicou a senadora. De acordo com Damares, o poder público precisa considerar situações específicas, a depender da região da escola — como é o caso das escolas rurais, das escolas na região amazônica ou em comunidades indígenas. Ela afirmou que a avaliação mostra que só aumentar a jornada não significa melhor qualidade de ensino e que há registro de crianças que não querem ficar no tempo integral, por considerarem a escola sem atrativos. — Em casa, o menino tem brinquedo, tem celular, tem computador. Às vezes, na escola, eles ficam trancados com uma bola, em ambiente apertado e sem conforto — alertou a senadora. Sugestões Com base no relatório de Damares, a Comissão de Educação fez uma série de sugestões ao governo para aprimorar o programa. As recomendações envolvem financiamento, gestão de recursos, formação dos profissionais, transparência e integração entre diversos órgãos. — O desafio central consiste em transformar o maior tempo de permanência na escola em oportunidades efetivas de aprendizagem, desenvolvimento humano, convivência, participação e redução das desigualdades — afirmou a relatora. Na visão do senador Izalci Lucas (PL-DF), que conduziu a reunião, a elaboração de políticas públicas costuma ignorar o mundo real. Segundo ele, há lugares em que não há demanda pelo ensino integral, enquanto outros preferem uma escola integral voltada à formação profissional. — Se não tiver laboratório de ciência e tecnologia, esporte e cultura, ninguém aguenta ficar na escola. Tem que ter estrutura, aí funciona — argumentou o senador. Estas são as principais recomendações da CE para o programa Escola em Tempo Integral: aprimorar a transparência financeira e a execução da assistência; planejar a expansão segundo a demanda e a equidade, assegurando a participação das famílias nas decisões sobre jornada e proposta pedagógica; estabelecer um acompanhamento contínuo das desigualdades no acesso; fortalecer a formação continuada dos profissionais; divulgar dados e estudos sobre os resultados educacionais por jornada escolar; definir objetivos claros de aprendizagem para a jornada ampliada.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/26/mais-tempo-na-escola-nao-basta-sem-qualidade-e-verba-diz-avaliacao-da-ce",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-26T17:46:05Z",
-      "impacto": "baixo",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-26T19:56:01",
-      "primeira_vez_em": "2026-11-26T19:56:01"
-    },
-    {
-      "id": "5dd8494e37e708e1",
-      "titulo": "IFI entrega estudo sobre alíquota da CBS para Eduardo Braga",
-      "resumo": "A Instituição Fiscal Independente (IFI) entregou nesta quinta-feira (26) à assessoria do senador Eduardo Braga (MDB-AM) uma Nota Técnica sobre a alíquota da Contribuição sobre Bens e Serviços (CBS), instituída pela Reforma Tributária. O texto tem o objetivo de aumentar a compreensão sobre o número calculado e oferecer insumos aos senadores, que têm até o dia 15 de dezembro como prazo para definir o valor da alíquota da CBS para 2027. A Nota da IFI lembra que o Tribunal de Contas da União (TCU) calculou a alíquota em 11,35%, arredondada para 11,3%. Segundo o texto, o cálculo seguiu os parâmetros da Constituição e da Lei Complementar 214, de 2025, “considerando o princípio da neutralidade arrecadatória”, pelo qual o nível geral de arrecadação em relação ao PIB deve ser mantido. Nos cenários de efeito pleno da reforma tributária estimados pela Receita Federal, de 27,2% a 38,1% de arrecadação, a alíquota do CBS variaria entre 11,42% e 11,03%. Quanto menor o hiato de conformidade, que mede a perda da arrecadação em sonegação e inadimplência, menor pode ser a alíquota da CBS, a fim de manter o nível de arrecadação do IPI, PIS/Pasep e Cofins, que serão substituídos pelo novo tributo. A reforma tributária prevê novas tecnologias para aumentar a eficiência na arrecadação, como o split payment, que transfere o tributo devido automaticamente no pagamento de um produto ou serviço. Assim, especialistas discutem até que ponto a reforma tributária diminuirá a sonegação, melhorando a arrecadação. Definição da alíquota Eduardo Braga foi o relator da proposta que resultou na Emenda Constitucional 132, da reforma tributária, e relata os projetos de lei complementar de regulamentação da reforma. Na semana passada, em audiências públicas da Comissão de Assuntos Econômicos (CAE), o senador mostrou-se mais otimista que o TCU e a Receita Federal quanto à redução da sonegação com a CBS. Em uma das reuniões, Braga questionou a diferença entre os 11,3% do TCU e os 9,21% inicialmente estimados pelo Comitê Gestor criado no âmbito da reforma tributária. Como a CBS substituirá a partir de janeiro os atuais PIS/Pasep e Cofins, o Senado tem até 15 de dezembro para definir a alíquota, por meio de projeto de resolução. Se não houver decisão, será adotada provisoriamente a proposta do TCU. Em entrevista à Agência Senado, o analista da IFI e um dos autores da Nota Técnica, Rafael Curi, ressaltou que o estudo partiu do cálculo feito pelo TCU. Segundo ele, a intenção da IFI não é propor uma alíquota alternativa à sugerida pelo Tribunal de Contas, mas subsidiar os senadores para uma tomada de decisão. — Nosso objeto não é confrontar os números do TCU, nem trazer alguma alternativa, mas somar na análise que vai ser deliberada pelo Legislativo até o próximo dia 15 de dezembro. a IFI não definiu uma alíquota concorrente à do TCU, mas apresenta análises que podem ser complementares e auxiliar os senadores na tomada de decisão, com o melhor conjunto de informações possível. Nós fornecemos insumos para que os senadores possam fazer cálculos e chegar à melhor resposta possível em termos arrecadatórios e em termos de política pública — declarou. Hipóteses A IFI desenhou quatro possibilidades, cada uma sugerindo números para a alíquota, que dependem das hipóteses adotadas: Exceções. O principal determinante do nível da alíquota são as exceções previstas na legislação, como a alíquota zero da cesta básica e demais alíquotas reduzidas. Sem elas, a alíquota que gera a mesma arrecadação seria de 7,0%. As exceções acrescentam 4,3 pontos percentuais, dos quais 1,9 ponto vem dos alimentos. Exercício contrafactual da Tese do Século (período de referência). A meta de arrecadação é a média de 2012 a 2021, período que combina anos em que o ICMS integrava a base do PIS/Cofins com anos de transição para a regra atual, que é também a da CBS. Um exercício contrafactual estima que, se todo o período fosse medido pela regra vigente, a meta cairia de 4,99% para 4,79% do PIB, e a alíquota, para 10,78%. O resultado depende sobretudo do ritmo de adesão dos contribuintes à exclusão do ICMS, que o leva a valores entre 10,55% e 11,12%. Segundo Rafael Curi, essa hipótese \"não indica qual meta seria a correta, mas mostra que o período fixado em lei não é neutro\". Hiato de conformidade. O TCU adotou redução de 29,3% do hiato de conformidade. Nos cenários de efeito pleno da reforma estimados pela Receita Federal, de 27,2% a 38,1%, a alíquota variaria entre 11,42% e 11,03%. Redutor das compras públicas. Sem o redutor de 44,2% aplicado às compras públicas, a alíquota cairia para 10,84%, mas sem redução da carga tributária total: parte da carga seria deslocada do setor privado para a administração pública e, nas compras de estados e municípios, haveria transferência de recursos desses entes para a União. O redutor decorre do art. 370 da LC 214, de 2025, e alterá-lo exigiria mudança na lei. A Nota Técnica da IFI foi entregue também aos diretores da Consultoria de Orçamentos, Fiscalização e Controle do Senado Federal (Conorf) e da Consultoria Legislativa da Casa (Conleg).",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/26/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-26T17:38:09Z",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "CBS",
-        "ICMS",
-        "NT (Nota Técnica)",
-        "PIS/COFINS",
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-26T19:56:01",
-      "primeira_vez_em": "2026-11-26T19:56:01"
-    },
-    {
-      "id": "67ea76ee4d390a7b",
-      "titulo": "Conselho de Gestão Fiscal deve melhorar eficiência dos gastos, dizem debatedores",
-      "resumo": "O futuro Conselho de Gestão Fiscal, responsável por harmonizar as regras fiscais, terá o desafio de conduzir os gastos públicos a melhores resultados para a população em um país desigual, com diferentes capacidades de governo, avaliaram os especialistas ouvidos pela Comissão de Fiscalização e Controle (CTFC) em audiência pública nesta quinta-feira (26). Há 26 anos o país espera a criação do conselho, cuja proposta (PL 3.520/2019) está na CTFC sob relatoria do senador Izalci Lucas (PL-DF). O conselho está previsto desde 2000 pela Lei de Responsabilidade Fiscal, e teve sua ausência suprida pela Secretaria do Tesouro Nacional. O órgão tem elaborado regras uniformes para União, estados e municípios, além de divulgar dados sobre as contas públicas. Izalci apontou que a nova estrutura corre o risco de ser ineficiente, caso suas atribuições sejam questionadas na Justiça, ante a autonomia dos estados e municípios. Por outro lado, se bem sucedido, o conselho poderá “mudar a lógica de uma administração pública” para que o gasto público tenha ênfase em resultados, com menos burocracia, disse o senador. — Quando assumi a Secretária de Ciência e Tecnologia em 2004 [no Distrito Federal], se um pesquisador apresentasse um projeto de pesquisa, o alterasse e tivesse um resultado maravilhoso, ele seria punido porque mudou. Agora, se você fizesse tudo certinho e tivesse resultado nenhum, parabéns para ele, estaria tudo certo. [É preciso] permitir que os gestores decidam e inovem dentro das suas competências legais. Tesouro Nacional \"O Executivo não apoiará o projeto como está, proposto inicialmente pelo governo Bolsonaro, disse o representante Secretaria do Tesouro Nacional, Alex Fabiane Teixeira. Ele afirmou que o Tesouro Nacional deve presidir, pautar as discussões e operacionalizar o Conselho, para manter a estrutura que funciona há 26 anos. Representantes dos estados, municípios e dos três Poderes votariam as propostas do Tesouro. Já o PL 3.520/2019 prevê participação conjunta em todo o Conselho. — [O projeto] deve representar um avanço institucional, e não uma ruptura com o que o Estado construiu nos últimos 26 anos. Não estamos diante de um vazio institucional — argumentou. Teixeira mencionou as seguintes ações do Tesouro Nacional nos últimos anos: o Manual de Contabilidade Aplicada ao Setor Público, que estabelece como os governos devem registrar suas contas; o Manual de Demonstrativos Fiscais (MDF), que harmoniza como os governos devem divulgar informações fiscais; e o Sistema de Informações Contábeis e Fiscais do Setor Público Brasileiro, que permite comparar as contas de estados, municípios e da União. Mais participação Professora da Universidade de Brasília (UnB), Diana Vaz de Lima disse que estados, municípios e representantes dos três Poderes devem ter poderes semelhantes no Conselho de Gestão Fiscal. Para ela, a estrutura dará mais legitimidade e controle social, que é a razão de ser de um conselho. — Em 2018, [havia] 29 conselhos de gestão fiscal no mundo. Hoje, são 54. Por que os países do mundo criaram esses conselhos? Porque as regras fiscais numéricas sozinhas não bastam. O colegiado técnico independente fortalece a credibilidade dos números, previne distorções metodológicas e aumenta a confiança da sociedade. Segundo ela, atualmente os entes federativos são apenas consultados na Câmara Técnica de Normas Contábeis e de Demonstrativos Fiscais da Federação, que supre parcialmente a existência do Conselho de Gestão Fiscal. Cidades pequenas O representante da Confederação Nacional de Municípios (CNM) Marcus Vinicius Cunha dos Santos sugeriu competências melhor definidas e maior representação dos municípios. O PL 3.520/2019 estabelece que dois dos 14 membros do conselho serão indicados pelos municípios. Para ele, é preciso respeitar as limitações de municípios pequenos — o projeto prevê regras fiscais mais simples para os municípios com menos de 50 mil habitantes. — O Conselho pode ajudar a construir essa agenda nacional, aproximando a contabilidade da gestão. Que a norma sirva o gestor para tomar a decisão, e que assim possamos fazer políticas públicas mais eficazes em nosso país. Já o membro do Conselho Federal de Contabilidade (CFC) Jose Luiz Marques Barreto apontou a necessidade de o novo conselho fiscal deixar mais claro para a população quais as ações efetivas dos governos. Pelo projeto, o CFC também terá uma cadeira no Conselho de Gestão Fiscal.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/26/conselho-de-gestao-fiscal-deve-melhorar-eficiencia-dos-gastos-dizem-debatedores",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-26T16:53:01Z",
-      "impacto": "baixo",
-      "tags": [],
-      "coletado_em": "2026-11-26T19:56:01",
-      "primeira_vez_em": "2026-11-26T19:56:01"
-    },
-    {
-      "id": "e0eaa5a24d485f65",
-      "titulo": "Informe: conta do Comitê Gestor do IBS no Instagram (cgibs.oficial) passa por instabilidade temporária",
-      "resumo": "Informe: conta do Comitê Gestor do IBS no Instagram (cgibs.oficial) passa por instabilidade temporária",
-      "link": "https://www.cgibs.gov.br/informe-instabilidade-da-conta-do-cgibs-no-instagram",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-11-26T19:55:13",
-      "primeira_vez_em": "2026-09-25T11:03:52"
-    },
-    {
-      "id": "c2291b33ecd78178",
-      "titulo": "Declaração de Regimes Específicos: CGIBS e Receita Federal divulgam endpoints do ambiente de produção",
-      "resumo": "Declaração de Regimes Específicos: CGIBS e Receita Federal divulgam endpoints do ambiente de produção",
-      "link": "https://www.cgibs.gov.br/dere-cgibs-e-receita-federal-divulgam-endpoints-do-ambiente-de-producao",
-      "fonte": "CGIBS - Comitê Gestor do IBS",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "",
-      "impacto": "alto",
-      "tags": [
-        "IBS"
-      ],
-      "coletado_em": "2026-11-26T19:55:13",
-      "primeira_vez_em": "2026-09-30T11:04:55"
     }
   ],
   "reforma": {
