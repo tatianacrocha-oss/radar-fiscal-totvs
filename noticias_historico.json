@@ -11,7 +11,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:30",
+      "coletado_em": "2026-12-29T18:25:14",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "a9b85ebff2d35b2f": {
@@ -27,7 +27,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-28T21:15:30",
+      "coletado_em": "2026-12-29T18:25:14",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "74129502b829908e": {
@@ -45,7 +45,7 @@
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-28T21:15:30",
+      "coletado_em": "2026-12-29T18:25:14",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "e5fc5ae97dc8d1c2": {
@@ -59,7 +59,7 @@
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:30",
+      "coletado_em": "2026-12-29T18:25:14",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "08398f1e2c89c97b": {
@@ -73,7 +73,7 @@
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:31",
+      "coletado_em": "2026-12-29T18:25:15",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "246d24ac1d0cd774": {
@@ -87,7 +87,7 @@
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:31",
+      "coletado_em": "2026-12-29T18:25:15",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "0c1964e9f04584db": {
@@ -219,7 +219,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:49",
+      "coletado_em": "2026-12-29T18:25:33",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "c3ebc4e3910e68c9": {
@@ -235,7 +235,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:49",
+      "coletado_em": "2026-12-29T18:25:33",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "cf3d354183a6412b": {
@@ -251,7 +251,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:49",
+      "coletado_em": "2026-12-29T18:25:33",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "77284a5831435b93": {
@@ -267,7 +267,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:52",
+      "coletado_em": "2026-12-29T18:25:35",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "8edf3d8590ef2ea3": {
@@ -283,7 +283,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:52",
+      "coletado_em": "2026-12-29T18:25:35",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "1c95e3cfa05a4c5c": {
@@ -299,7 +299,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:54",
+      "coletado_em": "2026-12-29T18:25:37",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "f3fce5f00b2dda14": {
@@ -315,7 +315,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:56",
+      "coletado_em": "2026-12-29T18:25:39",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "6cff987543c8c065": {
@@ -329,7 +329,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:16:55",
+      "coletado_em": "2026-12-29T18:26:42",
       "primeira_vez_em": "2026-09-17T15:43:33"
     },
     "f94584d6e23d07ae": {
@@ -345,7 +345,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:19:48",
+      "coletado_em": "2026-12-29T18:29:43",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "c4bd59e18d311f35": {
@@ -361,7 +361,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-28T21:19:48",
+      "coletado_em": "2026-12-29T18:29:43",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "ce7ddd9753d793fb": {
@@ -377,7 +377,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-28T21:19:50",
+      "coletado_em": "2026-12-29T18:29:44",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "da3b5c5a1cc32cf3": {
@@ -393,7 +393,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-28T21:19:50",
+      "coletado_em": "2026-12-29T18:29:44",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "be8638660c3332cb": {
@@ -407,7 +407,7 @@
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:19:51",
+      "coletado_em": "2026-12-29T18:29:46",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "5794323834606a06": {
@@ -423,7 +423,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-28T21:19:51",
+      "coletado_em": "2026-12-29T18:29:46",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "bc7500769f467d84": {
@@ -439,7 +439,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-28T21:19:51",
+      "coletado_em": "2026-12-29T18:29:46",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "552f0735a0423c26": {
@@ -453,7 +453,7 @@
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:19:53",
+      "coletado_em": "2026-12-29T18:29:47",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     "58e10eba2750e488": {
@@ -469,7 +469,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-28T21:19:55",
+      "coletado_em": "2026-12-29T18:29:49",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     "a4607235adf1b80f": {
@@ -485,7 +485,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-28T21:19:56",
+      "coletado_em": "2026-12-29T18:29:50",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     "b676f2adf3c22d0a": {
@@ -501,7 +501,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-28T21:19:58",
+      "coletado_em": "2026-12-29T18:29:52",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     "5af4c5ee52d4ce9c": {
@@ -515,7 +515,7 @@
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:20:00",
+      "coletado_em": "2026-12-29T18:29:54",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "a454d4d897b3839f": {
@@ -529,7 +529,7 @@
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:20:00",
+      "coletado_em": "2026-12-29T18:29:54",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "23085cc0899edc3f": {
@@ -543,7 +543,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:20:00",
+      "coletado_em": "2026-12-29T18:29:54",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "fd3d7b1235ebc490": {
@@ -559,7 +559,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-28T21:20:00",
+      "coletado_em": "2026-12-29T18:29:54",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "98a8cf0b506f52a9": {
@@ -573,7 +573,7 @@
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:20:00",
+      "coletado_em": "2026-12-29T18:29:54",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "7ce12346e4b886ec": {
@@ -587,7 +587,7 @@
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:20:00",
+      "coletado_em": "2026-12-29T18:29:54",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "2d256ec029c6add1": {
@@ -603,7 +603,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-28T21:20:02",
+      "coletado_em": "2026-12-29T18:29:57",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     "e31b387cddf7fd5d": {
@@ -617,7 +617,7 @@
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:20:04",
+      "coletado_em": "2026-12-29T18:29:58",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "c067fe8403247755": {
@@ -633,7 +633,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-28T21:20:04",
+      "coletado_em": "2026-12-29T18:29:58",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "4cb90c79835b4cd1": {
@@ -649,7 +649,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-28T21:20:05",
+      "coletado_em": "2026-12-29T18:30:00",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "485fb61a2a751098": {
@@ -663,7 +663,7 @@
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:20:05",
+      "coletado_em": "2026-12-29T18:30:00",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "0b1cf5b29af11e57": {
@@ -679,7 +679,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-28T21:20:05",
+      "coletado_em": "2026-12-29T18:30:00",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "875f51f99732d992": {
@@ -798,7 +798,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:49",
+      "coletado_em": "2026-12-29T18:25:33",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     "a7086811f0b75d7a": {
@@ -853,16 +853,19 @@
     },
     "4d16eb417e6f99c9": {
       "id": "4d16eb417e6f99c9",
-      "titulo": "Notícias Avanços e aprendizados: TI da Sefaz realiza 3ª Reunião de Alinhamento Estratégico de 2026 28/12/2026 – 08h58",
-      "resumo": "Notícias Avanços e aprendizados: TI da Sefaz realiza 3ª Reunião de Alinhamento Estratégico de 2026 28/12/2026 – 08h58",
+      "titulo": "Notícias Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária 29/12/2026 – 09h22",
+      "resumo": "Notícias Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária 29/12/2026 – 09h22",
       "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
       "fonte": "SEFAZ CE",
       "esfera": "estadual",
       "uf": "CE",
-      "data_publicacao": "28/12/2026",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-12-28T21:16:55",
+      "data_publicacao": "29/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "IBS"
+      ],
+      "coletado_em": "2026-12-29T18:26:42",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1f588e686ac5fd39": {
@@ -876,7 +879,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:16:55",
+      "coletado_em": "2026-12-29T18:26:42",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1bd01ac5c48ef90c": {
@@ -954,7 +957,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:47",
+      "coletado_em": "2026-12-29T18:25:31",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     "f1f55e6a5414bb73": {
@@ -1123,7 +1126,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:49",
+      "coletado_em": "2026-12-29T18:25:33",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     "ddaabbaff7082b26": {
@@ -1139,7 +1142,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:52",
+      "coletado_em": "2026-12-29T18:25:35",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     "6b9079cf79ed3957": {
@@ -1155,7 +1158,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-28T21:19:50",
+      "coletado_em": "2026-12-29T18:29:44",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     "d2e13a6d9d9cb7d7": {
@@ -1205,7 +1208,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-28T21:20:09",
+      "coletado_em": "2026-12-29T18:30:04",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     "31cc03ec2cb09e32": {
@@ -1250,7 +1253,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-28T21:15:30",
+      "coletado_em": "2026-12-29T18:25:14",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     "467ddb5152fb2f50": {
@@ -1282,7 +1285,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-28T21:15:30",
+      "coletado_em": "2026-12-29T18:25:14",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     "0d76d57b3e694039": {
@@ -2582,7 +2585,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:47",
+      "coletado_em": "2026-12-29T18:25:31",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "8bcce2d42fae7330": {
@@ -2599,7 +2602,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:47",
+      "coletado_em": "2026-12-29T18:25:31",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "d022dbd4a680d79a": {
@@ -2617,7 +2620,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-28T21:15:47",
+      "coletado_em": "2026-12-29T18:25:31",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "48a06d52fb5e99f9": {
@@ -2633,7 +2636,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:49",
+      "coletado_em": "2026-12-29T18:25:33",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     "7d500fd98b3a838c": {
@@ -2649,7 +2652,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:52",
+      "coletado_em": "2026-12-29T18:25:35",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     "e6ac9f42c3114246": {
@@ -2666,7 +2669,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-28T21:15:54",
+      "coletado_em": "2026-12-29T18:25:37",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     "28b77a5d1fe5fa6b": {
@@ -2819,7 +2822,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-28T21:15:35",
+      "coletado_em": "2026-12-29T18:25:19",
       "primeira_vez_em": "2026-12-04T19:30:33"
     },
     "adaabc48ea021ed2": {
@@ -3191,7 +3194,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-28T21:15:30",
+      "coletado_em": "2026-12-29T18:25:14",
       "primeira_vez_em": "2026-12-05T18:59:50"
     },
     "71654377b08ad95c": {
@@ -3640,7 +3643,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:47",
+      "coletado_em": "2026-12-29T18:25:31",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "64007d4dcc991ffe": {
@@ -4061,7 +4064,7 @@
         "IBS",
         "CBS"
       ],
-      "coletado_em": "2026-12-28T21:15:35",
+      "coletado_em": "2026-12-29T18:25:19",
       "primeira_vez_em": "2026-12-10T01:11:43"
     },
     "dab0c0e3015ea1ed": {
@@ -4393,7 +4396,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-28T21:15:35",
+      "coletado_em": "2026-12-29T18:25:19",
       "primeira_vez_em": "2026-12-11T03:59:21"
     },
     "73fa0443ced691ee": {
@@ -4739,7 +4742,7 @@
       "data_publicacao": "2026-12-10T19:10:40Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:31",
+      "coletado_em": "2026-12-29T18:25:15",
       "primeira_vez_em": "2026-12-12T03:51:23"
     },
     "ee4aeaadac7a2992": {
@@ -5076,7 +5079,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-28T21:15:35",
+      "coletado_em": "2026-12-29T18:25:19",
       "primeira_vez_em": "2026-12-15T08:06:55"
     },
     "81810d5352311fb4": {
@@ -5574,7 +5577,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:35",
+      "coletado_em": "2026-12-29T18:25:19",
       "primeira_vez_em": "2026-12-16T04:53:40"
     },
     "55653e9ca5148c98": {
@@ -5862,7 +5865,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-28T21:15:35",
+      "coletado_em": "2026-12-29T18:25:19",
       "primeira_vez_em": "2026-12-16T20:05:37"
     },
     "a5e532eabdea461d": {
@@ -6056,7 +6059,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-28T21:20:05",
+      "coletado_em": "2026-12-29T18:30:00",
       "primeira_vez_em": "2026-12-16T20:09:59"
     },
     "a48dae159f5b48d2": {
@@ -6087,7 +6090,7 @@
       "data_publicacao": "16/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:39",
+      "coletado_em": "2026-12-29T18:25:23",
       "primeira_vez_em": "2026-12-17T16:59:51"
     },
     "139b766d04efac45": {
@@ -6368,7 +6371,7 @@
       "data_publicacao": "17/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:39",
+      "coletado_em": "2026-12-29T18:25:23",
       "primeira_vez_em": "2026-12-18T16:33:07"
     },
     "6520cd2c58461c6e": {
@@ -6617,7 +6620,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:17:40",
+      "coletado_em": "2026-12-29T18:27:23",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     "73e23192a0e1aec3": {
@@ -6631,7 +6634,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:17:40",
+      "coletado_em": "2026-12-29T18:27:23",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     "d45b5c4e097973f0": {
@@ -6843,7 +6846,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:47",
+      "coletado_em": "2026-12-29T18:25:31",
       "primeira_vez_em": "2026-12-19T15:39:21"
     },
     "eb4d61fadeb2d591": {
@@ -6918,7 +6921,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-28T21:15:35",
+      "coletado_em": "2026-12-29T18:25:19",
       "primeira_vez_em": "2026-12-20T15:54:10"
     },
     "944a6b451f3913a4": {
@@ -7146,7 +7149,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:17:16",
+      "coletado_em": "2026-12-29T18:27:01",
       "primeira_vez_em": "2026-12-21T20:00:57"
     },
     "b418cf847639bce7": {
@@ -7160,7 +7163,7 @@
       "data_publicacao": "22/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:39",
+      "coletado_em": "2026-12-29T18:25:23",
       "primeira_vez_em": "2026-12-22T17:46:41"
     },
     "5da6e3ad6d2ba470": {
@@ -7176,7 +7179,7 @@
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-28T21:15:39",
+      "coletado_em": "2026-12-29T18:25:23",
       "primeira_vez_em": "2026-12-22T17:46:41"
     },
     "29608280fb8aef9e": {
@@ -7190,7 +7193,7 @@
       "data_publicacao": "21/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:41",
+      "coletado_em": "2026-12-29T18:25:24",
       "primeira_vez_em": "2026-12-22T17:46:42"
     },
     "593d0195596eafc0": {
@@ -7385,7 +7388,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:17:16",
+      "coletado_em": "2026-12-29T18:27:01",
       "primeira_vez_em": "2026-12-22T17:48:39"
     },
     "01700b69c98944a8": {
@@ -7401,7 +7404,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-28T21:15:35",
+      "coletado_em": "2026-12-29T18:25:19",
       "primeira_vez_em": "2026-12-23T17:40:33"
     },
     "0d85a83f82add06f": {
@@ -7504,7 +7507,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-28T21:15:35",
+      "coletado_em": "2026-12-29T18:25:19",
       "primeira_vez_em": "2026-12-24T17:29:39"
     },
     "97c9fc474d7baec8": {
@@ -7654,7 +7657,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-28T21:15:39",
+      "coletado_em": "2026-12-29T18:25:23",
       "primeira_vez_em": "2026-12-25T17:26:27"
     },
     "13c0034929c55f06": {
@@ -7668,7 +7671,7 @@
       "data_publicacao": "23/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:41",
+      "coletado_em": "2026-12-29T18:25:24",
       "primeira_vez_em": "2026-12-25T17:26:28"
     },
     "231058c84c682145": {
@@ -7682,7 +7685,7 @@
       "data_publicacao": "22/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:41",
+      "coletado_em": "2026-12-29T18:25:24",
       "primeira_vez_em": "2026-12-25T17:26:28"
     },
     "cf58e2d4c24a5bb9": {
@@ -7698,7 +7701,7 @@
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-28T21:15:41",
+      "coletado_em": "2026-12-29T18:25:24",
       "primeira_vez_em": "2026-12-25T17:26:28"
     },
     "20d25f4f8561e06b": {
@@ -7828,7 +7831,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:47",
+      "coletado_em": "2026-12-29T18:25:31",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     "f66ea29297d9d2a8": {
@@ -7846,7 +7849,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:47",
+      "coletado_em": "2026-12-29T18:25:31",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     "87bf6a0a2736ef1e": {
@@ -7863,7 +7866,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:47",
+      "coletado_em": "2026-12-29T18:25:31",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     "a791622fa71c2827": {
@@ -7879,7 +7882,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:47",
+      "coletado_em": "2026-12-29T18:25:31",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     "e208608e0036b55c": {
@@ -7895,7 +7898,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-28T21:15:49",
+      "coletado_em": "2026-12-29T18:25:33",
       "primeira_vez_em": "2026-12-25T17:26:37"
     },
     "a572ce6427728b25": {
@@ -7912,7 +7915,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-28T21:15:54",
+      "coletado_em": "2026-12-29T18:25:37",
       "primeira_vez_em": "2026-12-25T17:26:42"
     },
     "7ed3f8b8041b5a0e": {
@@ -7971,7 +7974,7 @@
       "data_publicacao": "28/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:39",
+      "coletado_em": "2026-12-29T18:25:23",
       "primeira_vez_em": "2026-12-28T21:15:39"
     },
     "85bcd88053d7467c": {
@@ -7987,7 +7990,7 @@
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-28T21:15:41",
+      "coletado_em": "2026-12-29T18:25:24",
       "primeira_vez_em": "2026-12-28T21:15:41"
     },
     "83dcd933fe1f081c": {
@@ -8003,7 +8006,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-28T21:15:41",
+      "coletado_em": "2026-12-29T18:25:24",
       "primeira_vez_em": "2026-12-28T21:15:41"
     },
     "1c8fe18e14b1dbaa": {
@@ -8017,7 +8020,7 @@
       "data_publicacao": "28/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:15:41",
+      "coletado_em": "2026-12-29T18:25:24",
       "primeira_vez_em": "2026-12-28T21:15:41"
     },
     "e82997d7be360b41": {
@@ -8151,7 +8154,7 @@
       "data_publicacao": "Mon, 28 Dec 2026 20:05:23 +0000",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-28T21:16:02",
+      "coletado_em": "2026-12-29T18:25:45",
       "primeira_vez_em": "2026-12-28T21:16:02"
     },
     "5c740449b850e43e": {
@@ -8240,8 +8243,224 @@
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-28T21:17:16",
+      "coletado_em": "2026-12-29T18:27:01",
       "primeira_vez_em": "2026-12-28T21:17:16"
+    },
+    "2354ab2cb4eeb089": {
+      "id": "2354ab2cb4eeb089",
+      "titulo": "Ministério da Fazenda divulga primeira avaliação dos efeitos econômicos da tributação de remessas internacionais",
+      "resumo": "Relatório apresenta dados sobre comércio eletrônico, arrecadação e emprego e será debatido com entidades representativas em fevereiro de 2027",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-divulga-primeira-avaliacao-dos-efeitos-economicos-da-tributacao-de-remessas-internacionais",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "29/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-29T18:25:24",
+      "primeira_vez_em": "2026-12-29T18:25:24"
+    },
+    "6e21069980fd3173": {
+      "id": "6e21069980fd3173",
+      "titulo": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas",
+      "resumo": "O Sistema Único de Saúde (SUS) deverá distribuir obrigatoriamente cordões de fita com desenhos de girassóis para identificar pessoas com deficiências ocultas. É o que determina a Lei 15.602, de 2026, publicada no Diário Oficial da União desta terça-feira (29). A nova lei, que já está em vigor, incluiu essa exigência no Estatuto da Pessoa com Deficiência. O cordão de girassóis é um símbolo usado para identificar pessoas com condições que não são facilmente percebidas, como transtorno do espectro autista (TEA), transtorno de déficit de atenção e hiperatividade (TDAH), ansiedade, depressão e epilepsia. O objetivo é facilitar a identificação dessas pessoas em espaços públicos e contribuir para que elas recebam atendimento adequado. A nova lei inclui o cordão entre os itens que devem ser oferecidos pelo SUS, ao lado de órteses, próteses, meios auxiliares de locomoção, medicamentos, insumos e fórmulas nutricionais. A distribuição deverá seguir as normas vigentes do Ministério da Saúde. Veto derrubado Essa lei teve origem em um projeto do deputado federal Capitão Alberto Neto (PL-AM): o PL 2.621/2023. O projeto, que contou com parecer favorável do senador Plínio Valério (PSDB-AM), foi aprovado pelo Congresso Nacional em novembro de 2025, mas em seguida foi integralmente vetado pela Presidência da Republica. No dia 17 deste mês, o Congresso derrubou esse veto e, como consequência, o texto foi promulgado — transformando-se na Lei 15.602, de 2026. Lurya Rocha, sob supervisão de Dante Accioly.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-29T18:16:55Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-29T18:25:28",
+      "primeira_vez_em": "2026-12-29T18:25:28"
+    },
+    "664fca1550f9562f": {
+      "id": "664fca1550f9562f",
+      "titulo": "Lei garante fala da defesa no julgamento de habeas corpus",
+      "resumo": "O direito à sustentação oral (fala da defesa aos juízes antes da decisão) no julgamento de habeas corpus agora é garantido na legislação. A regra está em lei publicada nesta terça-feira (29), no Diário Oficial da União. O habeas corpus é uma ação judicial destinada a proteger a liberdade de ir e vir. Segundo o Código de Processo Penal (CPP), esse instrumento pode ser usado quando uma pessoa sofre ou corre o risco de sofrer uma restrição ilegal à sua liberdade, como quando não há justa causa para a prisão ou quando alguém está preso além do prazo previsto em lei. Antes da alteração, alguns tribunais restringiam a palavra da defesa ou negavam a sustentação com base nos regimentos internos. Com a Lei 15.605, de 2026, quando o autor do pedido indicar na petição inicial a intenção de falar no julgamento, os tribunais serão obrigados a intimá-lo previamente e informar a data da sessão. O tempo de sustentação oral será o mesmo previsto no art. 937 do Código de Processo Civil: 15 minutos, com a possibilidade de fala por videoconferência. Além disso, a nova lei garante a sustentação oral no julgamento de recurso contra decisão individual de juiz ou relator que extinguir o habeas corpus. A norma teve origem no PL 2.231/2022, aprovado em dezembro pelo Senado. O projeto foi em apresentado pela senadora Professora Dorinha Seabra (União-TO) em 2012, quando era deputada, e teve como relator o senador Marcos Rogério (PL-RO).",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-29T18:15:14Z",
+      "impacto": "médio",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-29T18:25:28",
+      "primeira_vez_em": "2026-12-29T18:25:28"
+    },
+    "8ca0854e14bc5e5e": {
+      "id": "8ca0854e14bc5e5e",
+      "titulo": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
+      "resumo": "As jogadoras titulares e reservas da seleção brasileira feminina de futebol que participaram da Copa do Mundo de 1995 poderão receber um prêmio de R$ 500 mil cada. A medida está prevista em lei sancionada pelo presidente Luiz Inácio Lula da Silva e publicada no Diário Oficial da União desta terça-feira (29). O Ministério do Esporte fará o pagamento em parcela única, desde que haja disponibilidade orçamentária e financeira. Se a atleta já tiver falecido, os sucessores legais poderão receber o valor correspondente à sua parte, mediante alvará judicial, sem necessidade de inventário ou arrolamento. Em maio, o Congresso aprovou um projeto que deu origem à Lei 15.606, de 2026, garantindo o mesmo prêmio às jogadoras das seleções brasileiras que disputaram as Copas de 1988 e 1991. Para incluir as atletas de 1995, o senador Eduardo Gomes (PL-TO) apresentou uma emenda ao PL 1.315/2026, desmembrada em proposta própria (PL 2.653/2026), aprovada pela Comissão de Esporte (CEsp). Um total de 20 jogadoras participaram da Copa do Mundo Feminina da Fifa de 1995, na Suécia. São elas: Meg, Valéria, Elane, Solange, Leda Maria, Fanta, Pretinha, Cenira (capitã), Michael Jackson, Sissi, Roseli, Eliane, Nenê, Márcia Taffarel, Nalvina, Formiga, Yara, Cátia, Suzy e Tânia. Lurya Rocha, sob supervisão de Dante Accioly.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-29T18:08:02Z",
+      "impacto": "alto",
+      "tags": [],
+      "coletado_em": "2026-12-29T18:25:28",
+      "primeira_vez_em": "2026-12-29T18:25:28"
+    },
+    "454a290088bcda6e": {
+      "id": "454a290088bcda6e",
+      "titulo": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
+      "resumo": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 31 de dezembro de 2031 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A isenção reduz os custos logísticos e estimula a competitividade da navegação fluvial e de longo curso, especialmente em áreas com infraestrutura precária e que enfrentam desafios ambientais, como a Amazônia. Criado em 1958, o Adicional ao Frete para Renovação da Marinha Mercante é cobrado sobre o valor do frete no transporte de mercadorias por empresas de navegação que operam em portos brasileiros. Os recursos arrecadados vão para o Fundo da Marinha Mercante, destinado a financiar a expansão e modernização do setor. A Lei 15.599, de 2026, foi promulgada pelo presidente do Senado, Davi Alcolumbre, após o Congresso Nacional rejeitar o veto total do presidente da República, Luiz Inácio Lula da Silva, ao PL 1.765/2019. O projeto foi aprovado pelo Congresso no final de outubro de 2024 e foi vetado integralmente na época. O VET 27/2025 foi rejeitado pelos parlamentares em 17 de dezembro de 2026. A nova prorrogação da isenção na navegação de cargas com origem ou destino no Norte e Nordeste foi proposta pelo deputado Júnior Ferrari (PSD-PA). A isenção vem sendo prorrogada desde que completou dez anos de existência, em 2007. Emenda aprovada no Senado, do senador Eduardo Braga (MDB-AM), estendeu o prazo previsto no projeto original de 2027 para 2031. Relator da proposta na Comissão de Assuntos Econômicos (CAE), Braga argumentou que a medida é fundamental diante das fortes estiagens que atingiram a Amazônia nos últimos anos, além dos impactos econômicos causados pela pandemia tanto na região Norte quanto no Nordeste. A mudança também elimina um trecho que previa a redução gradual do benefício em pelo menos 10% ao ano, conforme constava na proposta original aprovada pela Câmara em 2022.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-29T17:56:32Z",
+      "impacto": "médio",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-29T18:25:28",
+      "primeira_vez_em": "2026-12-29T18:25:28"
+    },
+    "c6113c183343a9dc": {
+      "id": "c6113c183343a9dc",
+      "titulo": "Lei garante benefício social a trabalhador contratado por safra",
+      "resumo": "A remuneração dos trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais. A medida está prevista na Lei 15.600, de 2026, publicada no Diário Oficial da União (DOU) desta terça-feira (29). Na prática, o texto assegura ao trabalhador safrista o direito de continuar recebendo benefícios sociais, como o Bolsa Família, durante o período do contrato de safra. A nova lei também dispensa o empregador de abastecer o programa e-Social com informações relacionadas ao contrato de safra, para fins de manutenção dos benefícios sociais, enquanto não for criado campo específico nesse sistema. Essas informações deverão ser acessíveis ao órgão gestor do Bolsa Família. Safristas são os trabalhadores temporários em colheitas. Os contratos de safra são aqueles cuja duração varia conforme a atividade agrária, desde o preparo do solo até a colheita. Tramitação O projeto que deu origem à lei (PL 715/2023) é do deputado Zé Vítor (PL-MG) e foi aprovado na Câmara dos Deputados em junho de 2024. No Senado, foi aprovado em dezembro de 2025, com relatoria do senador Jaime Bagattoli (PL-RO). Como foi modificado pelos senadores, o texto foi enviado de volta à Câmara dos Deputados, onde teve a versão final aprovada em maio de 2026. O presidente da República, Luiz Inácio Lula da Silva, vetou o projeto na íntegra. Ele argumentou que a medida criaria despesa obrigatória de caráter continuado sem a apresentação da estimativa de impacto orçamentário e financeiro, sem a identificação da origem dos recursos para custeio e sem a demonstração de compatibilidade com as metas fiscais previstas na legislação. Porém, na sessão do Congresso Nacional de 17 de dezembro, o veto do Executivo foi derrubado. A lei foi promulgada pelo presidente do Senado, Davi Alcolumbre (União Brasil-AP), na segunda-feira (28). Com Agência Câmara",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-beneficio-social-a-trabalhador-contratado-por-safra",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-29T17:46:40Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-29T18:25:28",
+      "primeira_vez_em": "2026-12-29T18:25:28"
+    },
+    "1026e318236164e1": {
+      "id": "1026e318236164e1",
+      "titulo": "Toledo, no Paraná, recebe título de capital nacional da proteína animal",
+      "resumo": "Foi publicada no Diário Oficial da União desta terça-feira (29) a Lei 15.608, que dá ao município de Toledo, localizado no oeste paranaense, o título de Capital Nacional da Proteína Animal. A norma teve origem no PL 2.298/2024, projeto de lei apresentado pelo deputado federal Sérgio Souza (MDB-PR). No Senado, a proposta teve como relator o senador Zequinha Marinho (Podemos-PA). Estima-se que Toledo — que já tinha o título de Capital Paranaense do Agronegócio — alcançou mais de R$ 5 bilhões em valor bruto de produção agropecuária em 2025, além de liderar o ranking estadual pelo 13º ano consecutivo. A suinocultura e a avicultura responderam juntas por cerca de 71,29% do faturamento rural local. Em 2024, Toledo registrou o maior rebanho suíno do país, com quase 950 mil cabeças. No dia 9 de dezembro, quando o projeto foi aprovado pela Comissão de Agricultura do Senado (CRA), Zequinha Marinho, que é o presidente desse colegiado, informou que a produção agropecuária gera 37% dos postos de trabalho no município, com 25 mil vagas diretas ou indiretas, “e garante o fornecimento diário de proteína animal para mais de 10 milhões de pessoas”. Zequinha também registrou que Toledo tem cerca de 160 mil habitantes e fica a 540 quilômetros da capital Curitiba.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/toledo-no-parana-recebe-titulo-de-capital-nacional-da-proteina-animal",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-29T17:44:15Z",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-29T18:25:28",
+      "primeira_vez_em": "2026-12-29T18:25:28"
+    },
+    "c7b909088be6c2d8": {
+      "id": "c7b909088be6c2d8",
+      "titulo": "Lei garante assistência integral pelo SUS a vítimas de queimaduras",
+      "resumo": "Vítimas de queimaduras terão direito a tratamento integral pelo Sistema Único de Saúde (SUS), incluindo o cuidado com sequelas de qualquer natureza. É o que prevê uma lei publicada nesta terça-feira (29) no Diário Oficial da União, com dois vetos. A norma assegura o acesso aos recursos disponíveis para a reabilitação física, estética, psicológica, educacional e profissional. A assistência deverá abranger todas as etapas da recuperação, com a oferta dos recursos necessários a cada caso, sem qualquer forma de discriminação. A Lei 15.615, de 2026, entra em vigor em 30 dias. A norma teve origem no projeto de lei (PL) 4.558/2019, da Câmara dos Deputados. Relatada pelo senador Nelsinho Trad (PSD-MS), a matéria foi aprovada no Plenário em maio, com modificações, e retornou para análise dos deputados. Vetos O presidente Luiz Inácio Lula da Silva vetou dois dispositivos que tratavam do reconhecimento, como pessoas com deficiência, de vítimas de queimaduras que apresentam sequelas. Os vetos (VET 65/2026) serão analisados pelo Congresso Nacional, que poderá mantê-los ou derrubá-los. Um dos artigos vetados garantia às vítimas de queimaduras uma avaliação para determinar a gravidade das lesões e identificar a existência e o grau de eventual deficiência. O outro assegurava, uma vez constatada a deficiência, os mesmos direitos previstos na legislação para as demais pessoas com deficiência. Segundo o Executivo, os dispositivos restringiriam ao aspecto clínico uma avaliação que deve considerar também as barreiras sociais. O governo argumenta que a medida contraria o conceito de deficiência adotado pela legislação brasileira e pela Convenção Internacional sobre os Direitos das Pessoas com Deficiência.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-29T17:30:56Z",
+      "impacto": "alto",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-29T18:25:28",
+      "primeira_vez_em": "2026-12-29T18:25:28"
+    },
+    "c530c9b821a9de7b": {
+      "id": "c530c9b821a9de7b",
+      "titulo": "Estados têm novo prazo para uso de recursos destinados à internet em escolas públicas",
+      "resumo": "Os estados e o Distrito Federal têm novo prazo para aplicar os recursos da União destinados à ampliação do acesso à internet nas escolas públicas: até 31 de dezembro de 2028. O prazo anterior terminaria no fim deste ano. O dinheiro pode ser usado na contratação de serviços de conexão e na compra de equipamentos para estudantes e professores. A prorrogação está prevista na Lei 15.611, sancionada pelo presidente Luiz Inácio Lula da Silva na segunda-feira (28) e publicada no Diário Oficial da União desta terça-feira (29). Os recursos não utilizados até o final de 2028 ou empregados em desacordo com a legislação terão de ser devolvidos à União até 31 de março de 2029. Antes, o prazo para devolução era março de 2027. A nova lei teve origem em projeto de lei — o PL 5.756/2026 — da senadora Professora Dorinha Seabra (União-TO). O texto foi aprovado pelo Plenário do Senado em novembro, com parecer favorável do senador Flávio Arns (PSB-PR). Segundo Dorinha, cerca de R$ 1,8 bilhão ainda estava disponível nas contas dos estados e do Distrito Federal em agosto deste ano. O valor equivale a 51,6% do total originalmente repassado pela União. Entre os fatores que dificultaram a aplicação dos recursos, a senadora destacou a escassez de componentes eletrônicos no mercado mundial, que encareceu os equipamentos e atrasou as entregas. Os repasses, que inicialmente somavam R$ 3,5 bilhões, foram estabelecidos pela Lei 14.172, de 2021. A legislação prevê atendimento prioritário às escolas com alunos de famílias inscritas no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico) e às escolas localizadas em comunidades indígenas e quilombolas.",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/estados-tem-novo-prazo-para-uso-de-recursos-destinados-a-internet-em-escolas-publicas",
+      "fonte": "Senado Federal",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "2026-12-29T17:23:31Z",
+      "impacto": "alto",
+      "tags": [
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-29T18:25:28",
+      "primeira_vez_em": "2026-12-29T18:25:28"
+    },
+    "43ba1d87faddb99e": {
+      "id": "43ba1d87faddb99e",
+      "titulo": "IBS e CBS nas notas fiscais e as alíquotas que empresas devem informar em 2027",
+      "resumo": "Receita Federal esclareceu como ficará o preenchimento dos documentos fiscais durante os dois primeiros meses do ano",
+      "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nas-notas-fiscais-e-as-aliquotas-que-empresas-devem-informar-em-2027/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 29 Dec 2026 17:52:58 +0000",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-29T18:25:45",
+      "primeira_vez_em": "2026-12-29T18:25:45"
+    },
+    "4e850117efe94a18": {
+      "id": "4e850117efe94a18",
+      "titulo": "Contribuição do MEI maior em 2027. Veja novo valor a desembolsar",
+      "resumo": "Reajuste do salário mínimo aumenta a contribuição previdenciária dos microempreendedores; novos valores começam a valer na competência de janeiro",
+      "link": "https://jornalcontabil.com.br/noticia/contribuicao-do-mei-maior-em-2027-veja-novo-valor-a-desembolsar/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 29 Dec 2026 15:30:43 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-29T18:25:45",
+      "primeira_vez_em": "2026-12-29T18:25:45"
+    },
+    "9ffb987f7450d380": {
+      "id": "9ffb987f7450d380",
+      "titulo": "Anuidade CFC 2027 pode ser parcelada em até cinco vezes. Confira!",
+      "resumo": "Resolução estabelece condições para dividir o pagamento, prevê juros e multa e determina quando o parcelamento pode ser cancelado",
+      "link": "https://jornalcontabil.com.br/noticia/anuidade-cfc-2027-pode-ser-parcelada-em-ate-cinco-vezes-confira/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 29 Dec 2026 14:40:15 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Multa/Penalidade"
+      ],
+      "coletado_em": "2026-12-29T18:25:45",
+      "primeira_vez_em": "2026-12-29T18:25:45"
+    },
+    "bb430e181c3b264d": {
+      "id": "bb430e181c3b264d",
+      "titulo": "Aluguel de imóveis terá nota fiscal em 2027: veja quem precisa emitir",
+      "resumo": "Nova regra da Reforma Tributária prevê emissão de NFS-e para determinadas locações. Prazo mudou para março",
+      "link": "https://jornalcontabil.com.br/noticia/aluguel-de-imoveis-tera-nota-fiscal-em-2027-veja-quem-precisa-emitir/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 29 Dec 2026 13:23:13 +0000",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "NFSe",
+        "Prazo/Obrigação"
+      ],
+      "coletado_em": "2026-12-29T18:25:45",
+      "primeira_vez_em": "2026-12-29T18:25:45"
+    },
+    "96a19c8aa0e11594": {
+      "id": "96a19c8aa0e11594",
+      "titulo": "IBS e CBS: nova tabela inclui oito códigos de classificação tributária",
+      "resumo": "Atualização publicada em dezembro traz novos enquadramentos para operações fiscais e exige atenção de contadores",
+      "link": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-nova-tabela-inclui-oito-codigos-de-classificacao-tributaria/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Tue, 29 Dec 2026 12:47:00 +0000",
+      "impacto": "alto",
+      "tags": [
+        "IBS",
+        "CBS"
+      ],
+      "coletado_em": "2026-12-29T18:25:45",
+      "primeira_vez_em": "2026-12-29T18:25:45"
     }
   }
 }
