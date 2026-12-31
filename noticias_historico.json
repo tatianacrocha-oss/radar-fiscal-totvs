@@ -11,7 +11,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:28",
+      "coletado_em": "2026-12-31T18:19:02",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "a9b85ebff2d35b2f": {
@@ -27,7 +27,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-30T23:02:28",
+      "coletado_em": "2026-12-31T18:19:02",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "74129502b829908e": {
@@ -45,7 +45,7 @@
         "CBS",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-30T23:02:28",
+      "coletado_em": "2026-12-31T18:19:02",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "e5fc5ae97dc8d1c2": {
@@ -59,7 +59,7 @@
       "data_publicacao": "14/01/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:28",
+      "coletado_em": "2026-12-31T18:19:02",
       "primeira_vez_em": "2026-09-17T15:42:57"
     },
     "08398f1e2c89c97b": {
@@ -73,7 +73,7 @@
       "data_publicacao": "2026-07-22T16:51:56Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:30",
+      "coletado_em": "2026-12-31T18:19:04",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "246d24ac1d0cd774": {
@@ -87,7 +87,7 @@
       "data_publicacao": "2026-07-20T19:54:16Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:30",
+      "coletado_em": "2026-12-31T18:19:04",
       "primeira_vez_em": "2026-09-17T15:42:58"
     },
     "0c1964e9f04584db": {
@@ -219,7 +219,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:44",
+      "coletado_em": "2026-12-31T18:19:23",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "c3ebc4e3910e68c9": {
@@ -235,7 +235,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:44",
+      "coletado_em": "2026-12-31T18:19:23",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "cf3d354183a6412b": {
@@ -251,7 +251,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:44",
+      "coletado_em": "2026-12-31T18:19:23",
       "primeira_vez_em": "2026-09-17T15:43:11"
     },
     "77284a5831435b93": {
@@ -267,7 +267,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:46",
+      "coletado_em": "2026-12-31T18:19:25",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "8edf3d8590ef2ea3": {
@@ -283,7 +283,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:46",
+      "coletado_em": "2026-12-31T18:19:25",
       "primeira_vez_em": "2026-09-17T15:43:12"
     },
     "1c95e3cfa05a4c5c": {
@@ -299,7 +299,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:48",
+      "coletado_em": "2026-12-31T18:19:28",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "f3fce5f00b2dda14": {
@@ -315,7 +315,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:49",
+      "coletado_em": "2026-12-31T18:19:30",
       "primeira_vez_em": "2026-09-17T15:43:13"
     },
     "6cff987543c8c065": {
@@ -345,7 +345,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:06:34",
+      "coletado_em": "2026-12-31T18:23:36",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "c4bd59e18d311f35": {
@@ -361,7 +361,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-30T23:06:34",
+      "coletado_em": "2026-12-31T18:23:36",
       "primeira_vez_em": "2026-09-17T15:44:31"
     },
     "ce7ddd9753d793fb": {
@@ -377,7 +377,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-30T23:06:35",
+      "coletado_em": "2026-12-31T18:23:39",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "da3b5c5a1cc32cf3": {
@@ -393,7 +393,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-30T23:06:35",
+      "coletado_em": "2026-12-31T18:23:39",
       "primeira_vez_em": "2026-09-17T15:44:32"
     },
     "be8638660c3332cb": {
@@ -407,7 +407,7 @@
       "data_publicacao": "29/05/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:06:37",
+      "coletado_em": "2026-12-31T18:23:40",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "5794323834606a06": {
@@ -423,7 +423,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-30T23:06:37",
+      "coletado_em": "2026-12-31T18:23:40",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "bc7500769f467d84": {
@@ -439,7 +439,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-30T23:06:37",
+      "coletado_em": "2026-12-31T18:23:40",
       "primeira_vez_em": "2026-09-17T15:44:33"
     },
     "552f0735a0423c26": {
@@ -453,7 +453,7 @@
       "data_publicacao": "26/11/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:06:38",
+      "coletado_em": "2026-12-31T18:23:42",
       "primeira_vez_em": "2026-09-17T15:44:34"
     },
     "58e10eba2750e488": {
@@ -469,7 +469,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-30T23:06:39",
+      "coletado_em": "2026-12-31T18:23:44",
       "primeira_vez_em": "2026-09-17T15:44:35"
     },
     "a4607235adf1b80f": {
@@ -485,7 +485,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-30T23:06:41",
+      "coletado_em": "2026-12-31T18:23:46",
       "primeira_vez_em": "2026-09-17T15:44:36"
     },
     "b676f2adf3c22d0a": {
@@ -501,7 +501,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-30T23:06:42",
+      "coletado_em": "2026-12-31T18:23:48",
       "primeira_vez_em": "2026-09-17T15:44:37"
     },
     "5af4c5ee52d4ce9c": {
@@ -515,7 +515,7 @@
       "data_publicacao": "30/03/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:06:44",
+      "coletado_em": "2026-12-31T18:23:50",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "a454d4d897b3839f": {
@@ -529,7 +529,7 @@
       "data_publicacao": "04/05/2020",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:06:44",
+      "coletado_em": "2026-12-31T18:23:50",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "23085cc0899edc3f": {
@@ -543,7 +543,7 @@
       "data_publicacao": "10/09/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:06:44",
+      "coletado_em": "2026-12-31T18:23:50",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "fd3d7b1235ebc490": {
@@ -559,7 +559,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-30T23:06:44",
+      "coletado_em": "2026-12-31T18:23:50",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "98a8cf0b506f52a9": {
@@ -573,7 +573,7 @@
       "data_publicacao": "10/01/2024",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:06:44",
+      "coletado_em": "2026-12-31T18:23:50",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "7ce12346e4b886ec": {
@@ -587,7 +587,7 @@
       "data_publicacao": "15/12/2023",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:06:44",
+      "coletado_em": "2026-12-31T18:23:50",
       "primeira_vez_em": "2026-09-17T15:44:38"
     },
     "2d256ec029c6add1": {
@@ -603,7 +603,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-30T23:06:46",
+      "coletado_em": "2026-12-31T18:23:54",
       "primeira_vez_em": "2026-09-17T15:44:40"
     },
     "e31b387cddf7fd5d": {
@@ -617,7 +617,7 @@
       "data_publicacao": "19/10/2022",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:06:47",
+      "coletado_em": "2026-12-31T18:23:56",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "c067fe8403247755": {
@@ -633,7 +633,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-30T23:06:47",
+      "coletado_em": "2026-12-31T18:23:56",
       "primeira_vez_em": "2026-09-17T15:44:41"
     },
     "4cb90c79835b4cd1": {
@@ -649,7 +649,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-30T23:06:48",
+      "coletado_em": "2026-12-31T18:23:57",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "485fb61a2a751098": {
@@ -663,7 +663,7 @@
       "data_publicacao": "10/08/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:06:48",
+      "coletado_em": "2026-12-31T18:23:57",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "0b1cf5b29af11e57": {
@@ -679,7 +679,7 @@
       "tags": [
         "ICMS"
       ],
-      "coletado_em": "2026-12-30T23:06:48",
+      "coletado_em": "2026-12-31T18:23:57",
       "primeira_vez_em": "2026-09-17T15:44:42"
     },
     "875f51f99732d992": {
@@ -798,7 +798,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:44",
+      "coletado_em": "2026-12-31T18:19:23",
       "primeira_vez_em": "2026-10-02T11:04:32"
     },
     "a7086811f0b75d7a": {
@@ -853,19 +853,16 @@
     },
     "4d16eb417e6f99c9": {
       "id": "4d16eb417e6f99c9",
-      "titulo": "Notícias Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária 29/12/2026 – 09h22",
-      "resumo": "Notícias Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária 29/12/2026 – 09h22",
+      "titulo": "Notícias Sefaz Ceará lança balanço de gestão 2023-2026 31/12/2026 – 08h00",
+      "resumo": "Notícias Sefaz Ceará lança balanço de gestão 2023-2026 31/12/2026 – 08h00",
       "link": "https://www.ce.gov.br/sefaz/categoria/noticias/",
       "fonte": "SEFAZ CE",
       "esfera": "estadual",
       "uf": "CE",
-      "data_publicacao": "29/12/2026",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS"
-      ],
-      "coletado_em": "2026-12-29T18:26:42",
+      "data_publicacao": "31/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:20:43",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1f588e686ac5fd39": {
@@ -879,7 +876,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-29T18:26:42",
+      "coletado_em": "2026-12-31T18:20:43",
       "primeira_vez_em": "2026-10-09T11:06:21"
     },
     "1bd01ac5c48ef90c": {
@@ -957,7 +954,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:43",
+      "coletado_em": "2026-12-31T18:19:20",
       "primeira_vez_em": "2026-10-27T16:06:13"
     },
     "f1f55e6a5414bb73": {
@@ -1126,7 +1123,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:44",
+      "coletado_em": "2026-12-31T18:19:23",
       "primeira_vez_em": "2026-10-30T16:52:35"
     },
     "ddaabbaff7082b26": {
@@ -1142,7 +1139,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:46",
+      "coletado_em": "2026-12-31T18:19:25",
       "primeira_vez_em": "2026-10-30T16:52:36"
     },
     "6b9079cf79ed3957": {
@@ -1158,7 +1155,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-30T23:06:35",
+      "coletado_em": "2026-12-31T18:23:39",
       "primeira_vez_em": "2026-10-31T15:58:15"
     },
     "d2e13a6d9d9cb7d7": {
@@ -1179,20 +1176,16 @@
     },
     "a7d35459de90aef7": {
       "id": "a7d35459de90aef7",
-      "titulo": "Comunicados MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária 10/12/2026 – 16h28",
-      "resumo": "Comunicados MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária 10/12/2026 – 16h28",
+      "titulo": "Comunicados Sefaz-CE divulga valor da Ufirce para 2027 31/12/2026 – 07h50",
+      "resumo": "Comunicados Sefaz-CE divulga valor da Ufirce para 2027 31/12/2026 – 07h50",
       "link": "https://www.ce.gov.br/sefaz/categoria/comunicados/",
       "fonte": "SEFAZ CE",
       "esfera": "estadual",
       "uf": "CE",
-      "data_publicacao": "10/12/2026",
-      "impacto": "alto",
-      "tags": [
-        "Reforma Tributária",
-        "IBS",
-        "CBS"
-      ],
-      "coletado_em": "2026-12-16T04:55:06",
+      "data_publicacao": "31/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:20:43",
       "primeira_vez_em": "2026-11-03T18:11:07"
     },
     "609f3786f63814cd": {
@@ -1208,7 +1201,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-30T23:06:52",
+      "coletado_em": "2026-12-31T18:24:02",
       "primeira_vez_em": "2026-11-03T18:14:05"
     },
     "31cc03ec2cb09e32": {
@@ -1253,7 +1246,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-30T23:02:28",
+      "coletado_em": "2026-12-31T18:19:02",
       "primeira_vez_em": "2026-11-09T21:11:37"
     },
     "467ddb5152fb2f50": {
@@ -1285,7 +1278,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-30T23:02:28",
+      "coletado_em": "2026-12-31T18:19:02",
       "primeira_vez_em": "2026-11-13T18:17:23"
     },
     "0d76d57b3e694039": {
@@ -1598,198 +1591,6 @@
       "tags": [],
       "coletado_em": "2026-12-02T08:21:44",
       "primeira_vez_em": "2026-11-30T23:48:38"
-    },
-    "032912a238df8394": {
-      "id": "032912a238df8394",
-      "titulo": "Davi celebra indicação de Geraldo Alckmin para Ministério da Segurança Pública",
-      "resumo": "O presidente do Senado e do Congresso Nacional, Davi Alcolumbre, cumprimentou o vice-presidente da República, Geraldo Alckmin, pela indicação para comandar o futuro Ministério da Segurança Pública. O convite foi feito pelo presidente Luiz Inácio Lula da Silva nesta segunda-feira (30). O novo ministério começa a funcionar em 2027. Alcolumbre salientou que a criação da pasta é uma consequência da proposta de emenda à Constituição (PEC) 18/2025, conhecida como PEC da Segurança Pública. A matéria foi aprovada no início de novembro pelo Congresso Nacional e aguarda promulgação. Leia a íntegra da nota: Nota Cumprimento o vice-presidente da República, Geraldo Alckmin, pelo convite do presidente Lula para comandar o futuro Ministério da Segurança Pública, cuja criação sucede à aprovação da PEC da Segurança Pública pelo Congresso Nacional. Desejo êxito nessa missão e reafirmo a disposição do Parlamento para o diálogo e a cooperação em favor da segurança das famílias brasileiras. Davi Alcolumbre Presidente do Senado Federal e do Congresso Nacional",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/davi-celebra-indicacao-de-geraldo-alckmin-para-ministerio-da-seguranca-publica",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-30T23:31:31Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-30T23:49:25",
-      "primeira_vez_em": "2026-11-30T23:49:25"
-    },
-    "415c6407e2a59001": {
-      "id": "415c6407e2a59001",
-      "titulo": "Eunício Oliveira: (1952-2026)",
-      "resumo": "Eunício Oliveira: (1952-2026)",
-      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/11/eunicio-oliveira-1952-2026",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-30T21:31:05Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-30T23:49:25",
-      "primeira_vez_em": "2026-11-30T23:49:25"
-    },
-    "df74a90b53925913": {
-      "id": "df74a90b53925913",
-      "titulo": "Novo marco legal para sistema de pagamentos está na pauta da CCJ",
-      "resumo": "A Comissão de Constituição e Justiça (CCJ) pode votar nesta quarta-feira (2), em reunião marcada para as 9h, o projeto que cria um novo marco legal para o Sistema de Pagamentos Brasileiro (SPB). O sistema é responsável por intermediar as operações de transferência de fundos, valores mobiliários e outros ativos financeiros. O objetivo do PL 2.926/2023 é modernizar o sistema, aumentar a segurança das transações e ampliar o poder de regulação e fiscalização do Banco Central e da Comissão de Valores Mobiliários (CVM), em linha com as exigências internacionais. A proposta redefine as regras de funcionamento, fiscalização e gerenciamento de riscos no SPB e deixa mais claras as responsabilidades dos órgãos reguladores. A complexidade das operações financeiras e a necessidade de eficiência, rapidez e confiabilidade exigem que os sistemas das infraestruturas do mercado financeiro (IMFs) funcionem de forma integrada. As instituições que operam essas infraestruturas são responsáveis por intermediar as operações financeiras, do pagamento de boletos a negociações complexas de títulos e ativos. Pelo projeto, o Banco Central poderá definir quais operadoras de IMF serão consideradas sistemicamente importantes, como as que têm grande volume de operações. Essas instituições deverão contar com uma contraparte central ou com um garantidor para assegurar a liquidação das obrigações. A proposta, do Poder Executivo, já foi aprovada na Comissão de Assuntos Econômicos (CAE), com parecer favorável do senador Rogério Carvalho (PT-SE), que também é o relator na CCJ. No novo relatório, o senador ajustou um dispositivo para dar tratamento adequado ao registro público feito pelos serviços notariais e de registro, em especial pela Central Nacional de Serviços Eletrônicos Compartilhados. Se for aprovado na CCJ, o projeto segue para o Plenário. Violência política Também está na pauta o Projeto de Resolução do Senado (PRS) 59/2026, que muda o Código de Ética e Decoro Parlamentar do Senado para punir com suspensão ou cassação do mandato os senadores que praticarem violência política de gênero ou de raça contra mulheres parlamentares. Pelo texto, passa a ser infração assediar, constranger, humilhar, perseguir ou ameaçar, por qualquer meio, uma mulher com mandato eletivo, por ela ser mulher ou em razão de sua cor, raça ou etnia, com o objetivo de atrapalhar ou impedir o seu trabalho político. Na primeira infração, a punição será a suspensão temporária do mandato. Em caso de reincidência, o senador perderá o mandato. Os processos sobre esses casos terão prioridade no Conselho de Ética, com garantia do direito de defesa do acusado. O projeto é da senadora Leany Lemos (PSB-DF) e tem relatório favorável da senadora Eliziane Gama (PSD-MA). Depois da CCJ, o texto ainda precisa passar pela Comissão Diretora antes de ir à votação final no Plenário. Recém-nascidos Na mesma reunião, a comissão deve votar em turno suplementar o projeto que obriga maternidades públicas e privadas a coletar a impressão digital da mãe e a impressão da sola do pé do recém-nascido (PL 1.447/2026). Pelo texto, sempre que houver condições técnicas, a coleta deverá ser feita por sistema biométrico digital. Se não houver a tecnologia adequada, poderá ser usado o método de impressão por tinta ou carimbo. O projeto é da ex-senadora Margareth Buzetti (MT) e tem como relatora a senadora Roberta Acioly (Republicanos-RR). Como a CCJ aprovou em agosto um texto substitutivo da relatora, a proposta precisa passar por um turno suplementar de votação. A decisão da comissão é terminativa: se o texto for aprovado e não houver recurso para votação no Plenário, seguirá para a Câmara dos Deputados. Em vez de criar uma regra isolada, a relatora incluiu a exigência na lei que já trata da Declaração de Nascido Vivo (DNV), documento emitido pelo hospital logo após o parto. A DNV deverá ter, de preferência em formato eletrônico, um campo próprio para o registro da identificação digital que liga a mãe ao bebê, seguindo padrões técnicos definidos pelo Poder Executivo. A identificação digital, individualizada e rastreável, deverá ser usada exclusivamente para confirmar a identidade da mãe e do recém-nascido, evitar a falsificação de documentos e a troca de bebês e apoiar a identificação civil. O tratamento e o armazenamento dos dados deverão seguir a Lei Geral de Proteção de Dados Pessoais (LGPD), com finalidade específica e acesso restrito aos órgãos autorizados.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/novo-marco-legal-para-sistema-de-pagamentos-esta-na-pauta-da-ccj",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-30T21:07:25Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-30T23:49:25",
-      "primeira_vez_em": "2026-11-30T23:49:25"
-    },
-    "74496d51f68d2a81": {
-      "id": "74496d51f68d2a81",
-      "titulo": "Senado pode votar aumento de punição para uso de celular em presídios",
-      "resumo": "Entre os itens que podem ir a votação no Plenário do Senado na quinta (3), em sessão que começa às 11h, está uma proposta que dificulta o uso de celulares por facções criminosas nas prisões. É o PL 2.905/2022, projeto de lei que aumenta as punições para: quem levar esses aparelhos aos presídios, o detento em regime fechado que for flagrado com celular e o agente público que não impedir o acesso dos presos a tais equipamentos. O texto também prevê o cadastramento biométrico obrigatório dos presos; a inspeção de visitantes por escâneres e detectores; e investimentos em infraestrutura para a chamada \"revista invertida\", na qual o detento é revistado antes e depois de receber visitas. A proposta autoriza os diretores de presídios a destruir os celulares apreendidos — desde que haja aval da Justiça — e determina que as operadoras de telecomunicações terão de auxiliar os gestores prisionais a bloquear sinais para esses aparelhos. Além disso, o projeto aumenta a punição para o crime de constituição de milícia privada. A proposta (um substitutivo da Câmara dos Deputados ao PLS 179/2005, projeto apresentado pelo ex-senador Demóstenes Torres) foi aprovada no último dia 11 na Comissão de Constituição e Justiça do Senado (CCJ). Créditos extraordinários Também estão na pauta duas medidas provisórias (MPs) de créditos extraordinários — que são autorizações de despesa no Orçamento para situações imprevisíveis e urgentes não previstas na Lei Orçamentária Anual (LOA). A MP 1.389/2026 destina R$ 6,6 bilhões para o Ministério de Minas e Energia — mais especificamente, para a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP). Esse montante deve ser utilizado no pagamento de subvenções econômicas à produção e à importação de gasolina e óleo diesel. Já a MP 1.398/2026 destina R$ 300 milhões para o Ministério da Integração e do Desenvolvimento Regional. Os recursos devem financiar ações de proteção e defesa civil em municípios afetados por desastres climáticos em diferentes regiões do país. Alimentos Outro item na pauta é o PL 5.807/2025, projeto de lei que altera o Código Penal para tipificar o crime de posse de artefatos e embalagens destinados à falsificação de alimentos, bebidas e suplementos alimentares. Além disso, o texto amplia o alcance do crime de falsificação de produtos alimentícios (previsto no artigo 272 do Código Penal) ao incluir, expressamente, bebidas e suplementos alimentares entre os produtos cuja falsificação, corrupção, adulteração ou alteração podem resultar em responsabilização criminal. Mulheres O Plenário também pode votar o projeto de decreto legislativo que aprova o Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres do Mercosul e Estados Associados (PDL 274/2026). O acordo permite que uma mulher com medida protetiva contra violência de gênero em um país do Mercosul (ou estado associado) solicite que essa medida também tenha validade em outro país do bloco. Transportes Também está na pauta o projeto de lei complementar que prorroga, até janeiro de 2032, o prazo de isenção do Adicional ao Frete para a Renovação da Marinha Mercante para transportes marítimos e fluviais que tenham origem ou destino em portos das regiões Norte ou Nordeste (PLP 80/2026). Outro projeto de lei que pode ser votado pelo Plenário é o PL 1.134/2025, segundo o qual os padrões de segurança dos motoristas profissionais devem seguir exclusivamente as especificações dos fabricantes dos veículos, conforme aprovado pela autoridade competente.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-30T20:56:53Z",
-      "impacto": "alto",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-30T23:49:25",
-      "primeira_vez_em": "2026-11-30T23:49:25"
-    },
-    "e990a892e4bc21d5": {
-      "id": "e990a892e4bc21d5",
-      "titulo": "PEC do Fundo Constitucional do DF está na pauta do Plenário de quarta",
-      "resumo": "O Plenário do Senado pode votar nesta quarta-feira (2) proposta que garante na Constituição a correção anual dos repasses da União ao Fundo Constitucional do Distrito Federal (FCDF), que custeia as polícias e o Corpo de Bombeiros do Distrito Federal. A Proposta de Emenda à Constituição (PEC) 1/2025 prevê que os valores sejam atualizados pela variação da receita corrente líquida da União e busca dar mais autonomia ao governo distrital na organização e manutenção das polícias civil, penal e militar e do Corpo de Bombeiros. O primeiro signatário da PEC é o senador Izalci Lucas (PL-DF). Segundo ele, a estrutura atual ainda reflete distorções do modelo anterior à eleição direta para governador do Distrito Federal. Izalci argumenta que o modelo dificulta a autonomia administrativa e atrasa decisões essenciais, como a abertura de concursos e a execução de despesas. Na quarta-feira (25), o Plenário aprovou um calendário especial para a tramitação da proposta, o que deve agilizar a votação. Aprendiz Também pode ser votado na quarta o projeto que cria o Estatuto do Aprendiz e reorganiza as regras da aprendizagem profissional (PL 6.461/2019). O texto é do ex-deputado André de Paula, atual ministro da Agricultura, e tem como relator o senador Veneziano Vital do Rêgo (MDB-PB). O estatuto define a aprendizagem profissional como um contrato de trabalho voltado à formação técnico-profissional, que combina aulas teóricas e práticas com tarefas de complexidade progressiva. O texto traz regras sobre contrato, direitos, deveres e cotas, e prevê prioridade para pessoas em situação de vulnerabilidade ou risco social. Estatais Está na pauta ainda o PL 2.896/2022, que muda a Lei de Responsabilidade das Estatais. O projeto reduz de 36 meses para 30 dias a quarentena exigida de dirigentes partidários e de quem atuou em campanhas eleitorais antes de assumir cargos de direção em empresas estatais e agências reguladoras. A proposta foi apresentada pela então deputada Celina Leão, hoje governadora do Distrito Federal, e tem como relatora a senadora Eliziane Gama (PSD-MA). Equoterapia Outro item da pauta é o projeto que inclui a equoterapia na Política Nacional de Práticas Integrativas e Complementares do SUS (PL 3.446/2019). MPs Os senadores também devem analisar três medidas provisórias, já aprovadas pela Câmara: a MP 1.383/2026 destina R$ 360 milhões ao Ministério da Integração e do Desenvolvimento Regional para ações de proteção e defesa civil em emergências causadas por desastres naturais; a MP 1.384/2026 destina R$ 925 milhões aos ministérios do Desenvolvimento Agrário e do Desenvolvimento Social para enfrentar os impactos do El Niño em 2026 e 2027, com a formação de estoques públicos de alimentos e a distribuição de alimentos a populações em insegurança alimentar; a MP 1.397/2026 abre crédito extraordinário de R$ 6,5 bilhões para o Fundo de Garantia à Exportação, que financia exportadores e fornecedores afetados por restrições ao comércio internacional, como as impostas pelos Estados Unidos.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-30T20:09:23Z",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-30T23:49:25",
-      "primeira_vez_em": "2026-11-30T23:49:25"
-    },
-    "3d66efa9a3dc181c": {
-      "id": "3d66efa9a3dc181c",
-      "titulo": "MP que subsidia diesel é prorrogada; medida anterior perde a validade",
-      "resumo": "O Congresso Nacional prorrogou por mais 60 dias a medida provisória (MP) que destina R$ 7,52 bilhões a subsídios para produtores e importadores de combustíveis, a maior parte para o diesel. Outra MP com o mesmo objetivo, de R$ 3,33 bilhões, perdeu a validade sem ter sido votada. Os atos foram publicados no Diário Oficial da União desta segunda-feira (30). As duas medidas fazem parte do conjunto de MPs editadas pelo governo para conter os efeitos da alta internacional do petróleo sobre os preços dos combustíveis. A prorrogação da MP 1.395/2026 foi formalizada pela Mesa do Congresso. Publicada em 9 de outubro, a medida abre crédito extraordinário em favor do Ministério de Minas e Energia (MME) para o pagamento de subvenções econômicas a produtores e importadores de combustíveis. Do total, R$ 6,17 bilhões são destinados ao diesel rodoviário e R$ 1,35 bilhão a outros derivados de petróleo. A MP está na Comissão Mista de Orçamento (CMO). O relator é o deputado Hugo Leal (PSD-RJ), e o relator revisor, o senador Lucas Barreto (PSD-AP). A medida recebeu quatro emendas. Com a prorrogação, o Congresso tem até 18 de março de 2027 para votá-la. Validade A MP 1.380/2026, publicada em 23 de julho, perdeu a validade em 19 de novembro. Ela abria crédito extraordinário de R$ 3,33 bilhões para o MME financiar subvenções à produção e à importação de derivados de petróleo, incluindo o diesel rodoviário. A medida já havia sido prorrogada por 60 dias, mas não foi votada dentro do prazo constitucional. Na CMO, o relator era o deputado Igor Timo (União-MG), e o relator revisor, Lucas Barreto. O fim da vigência não anula automaticamente o que foi feito enquanto a MP estava em vigor. O Congresso tem até 28 de fevereiro de 2027 para aprovar um decreto legislativo que regule essas situações. Se não aprovar, elas continuam regidas pelo texto da MP.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-30T19:49:44Z",
-      "impacto": "médio",
-      "tags": [
-        "Prazo/Obrigação"
-      ],
-      "coletado_em": "2026-11-30T23:49:25",
-      "primeira_vez_em": "2026-11-30T23:49:25"
-    },
-    "77addb9607015763": {
-      "id": "77addb9607015763",
-      "titulo": "Lei cria campanha permanente de prevenção de engasgos",
-      "resumo": "Restaurantes, bares e lanchonetes terão de afixar cartazes com orientações sobre manobras de desengasgo. A exigência faz parte de uma campanha nacional permanente, criada pela Lei 15.556, de 2026, para divulgar informações sobre prevenção e primeiros socorros em casos de engasgo e obstrução das vias respiratórias. A campanha, chamada de “Recrutando anjos”, também prevê ações educativas nos meios de comunicação, capacitação de profissionais das redes de ensino e de saúde e distribuição de materiais informativos em escolas e estabelecimentos de saúde. A norma foi sancionada pelo presidente Luiz Inácio Lula da Silva e publicada nesta segunda-feira (30) no Diário Oficial da União. As medidas entram em vigor em 180 dias. A lei prevê ainda ações educativas para prevenir acidentes na primeira infância, período que vai do nascimento aos seis anos de idade. As iniciativas deverão ser promovidas por instituições que oferecem acompanhamento pré-natal e realizam partos e serão direcionadas a gestantes e acompanhantes. Para isso, a norma altera o Estatuto da Criança e do Adolescente (ECA). A medida tem origem no PL 1.435/2023, de autoria do deputado Capitão Alden (PL-BA). No Senado, a relatora, senadora Damares Alves (Republicanos-DF), apresentou parecer favorável na forma de um substitutivo (texto alternativo) que resgatou o conteúdo do PL 2.275/2022, da senadora Margareth Buzetti (PSD-MT), suplente do senador Carlos Fávaro (PSD-MT). A proposta de Buzetti havia sido aprovada pelo Senado em 2023, mas foi arquivada na Câmara dos Deputados. Posteriormente, os deputados aprovaram a campanha por meio do PL 1.435/2023.",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/lei-cria-campanha-permanente-de-prevencao-de-engasgos",
-      "fonte": "Senado Federal",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "2026-11-30T16:54:31Z",
-      "impacto": "alto",
-      "tags": [],
-      "coletado_em": "2026-11-30T23:49:25",
-      "primeira_vez_em": "2026-11-30T23:49:25"
-    },
-    "6302234ed8c068cc": {
-      "id": "6302234ed8c068cc",
-      "titulo": "Fisco esclarece quando condomínios terão de emitir nota fiscal",
-      "resumo": "Exigência ficará restrita a situações específicas previstas na legislação e Fisco prepara emissão simplificada pela NFS-e nacional",
-      "link": "https://jornalcontabil.com.br/noticia/fisco-esclarece-quando-condominios-terao-de-emitir-nota-fiscal/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 30 Nov 2026 20:11:07 +0000",
-      "impacto": "médio",
-      "tags": [
-        "NFSe"
-      ],
-      "coletado_em": "2026-11-30T23:49:41",
-      "primeira_vez_em": "2026-11-30T23:49:41"
-    },
-    "b9af0c4bcdbf9c18": {
-      "id": "b9af0c4bcdbf9c18",
-      "titulo": "FGTS de trabalhador falecido: quem pode sacar o dinheiro?",
-      "resumo": "Caixa exige documento que comprove a condição de dependente habilitado ou, na ausência dele, autorização judicial",
-      "link": "https://jornalcontabil.com.br/noticia/fgts-de-trabalhador-falecido-quem-pode-sacar-o-dinheiro/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 30 Nov 2026 20:03:31 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-30T23:49:41",
-      "primeira_vez_em": "2026-11-30T23:49:41"
-    },
-    "5956943d9c33d839": {
-      "id": "5956943d9c33d839",
-      "titulo": "Emprego temporário no fim do ano: 6 direitos de quem trabalha no comércio",
-      "resumo": "Contratações para atender ao movimento de Natal e Ano-Novo garantem direitos como FGTS, férias proporcionais, descanso semanal e horas extras",
-      "link": "https://jornalcontabil.com.br/noticia/emprego-temporario-no-fim-do-ano-6-direitos-de-quem-trabalha-no-comercio/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 30 Nov 2026 19:11:31 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-30T23:49:41",
-      "primeira_vez_em": "2026-11-30T23:49:41"
-    },
-    "d20a2f9c4c799957": {
-      "id": "d20a2f9c4c799957",
-      "titulo": "Simples Nacional: contador já deve preparar a DEFIS 2027",
-      "resumo": "Declaração referente ao ano-calendário de 2026 vence em 31 de março de 2027",
-      "link": "https://jornalcontabil.com.br/noticia/simples-nacional-contador-ja-deve-preparar-a-defis-2027/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 30 Nov 2026 18:06:14 +0000",
-      "impacto": "médio",
-      "tags": [
-        "Simples Nacional"
-      ],
-      "coletado_em": "2026-11-30T23:49:41",
-      "primeira_vez_em": "2026-11-30T23:49:41"
-    },
-    "b31bc043e1271957": {
-      "id": "b31bc043e1271957",
-      "titulo": "As melhores práticas de segurança para cadeias de suprimentos",
-      "resumo": "Poucos setores são tão vulneráveis (e atraentes para os hackers) quanto a cadeia de suprimentos. Conectando alvos importantes como armazéns, transportadoras e clientes, basta uma única violação para que toda a logística caia por terra. E o pior? Com a conectividade virtual dessas cadeias crescendo mais a cada dia, todas as etapas se tornam ainda […]",
-      "link": "https://jornalcontabil.com.br/noticia/as-melhores-praticas-de-seguranca-para-cadeias-de-suprimentos/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 30 Nov 2026 17:11:54 +0000",
-      "impacto": "médio",
-      "tags": [],
-      "coletado_em": "2026-11-30T23:49:41",
-      "primeira_vez_em": "2026-11-30T23:49:41"
-    },
-    "23e0b91b5f172a9f": {
-      "id": "23e0b91b5f172a9f",
-      "titulo": "13º salário: empresas têm até hoje para pagar a primeira parcela",
-      "resumo": "Empregadores que não realizarem o depósito dentro do calendário legal podem sofrer fiscalização e penalidades",
-      "link": "https://jornalcontabil.com.br/noticia/13o-salario-empresas-tem-ate-hoje-para-pagar-a-primeira-parcela/",
-      "fonte": "Jornal Contábil",
-      "esfera": "federal",
-      "uf": "",
-      "data_publicacao": "Mon, 30 Nov 2026 17:05:51 +0000",
-      "impacto": "alto",
-      "tags": [
-        "Multa/Penalidade"
-      ],
-      "coletado_em": "2026-11-30T23:49:41",
-      "primeira_vez_em": "2026-11-30T23:49:41"
     },
     "70f1a4c89d6625a2": {
       "id": "70f1a4c89d6625a2",
@@ -2391,7 +2192,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:43",
+      "coletado_em": "2026-12-31T18:19:20",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "8bcce2d42fae7330": {
@@ -2408,7 +2209,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:43",
+      "coletado_em": "2026-12-31T18:19:20",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "d022dbd4a680d79a": {
@@ -2426,7 +2227,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-30T23:02:43",
+      "coletado_em": "2026-12-31T18:19:20",
       "primeira_vez_em": "2026-12-03T13:00:37"
     },
     "48a06d52fb5e99f9": {
@@ -2442,7 +2243,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:44",
+      "coletado_em": "2026-12-31T18:19:23",
       "primeira_vez_em": "2026-12-03T13:00:40"
     },
     "7d500fd98b3a838c": {
@@ -2458,7 +2259,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:46",
+      "coletado_em": "2026-12-31T18:19:25",
       "primeira_vez_em": "2026-12-03T13:00:42"
     },
     "e6ac9f42c3114246": {
@@ -2475,7 +2276,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-30T23:02:48",
+      "coletado_em": "2026-12-31T18:19:28",
       "primeira_vez_em": "2026-12-03T13:00:45"
     },
     "28b77a5d1fe5fa6b": {
@@ -3000,7 +2801,7 @@
         "NT (Nota Técnica)",
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-30T23:02:28",
+      "coletado_em": "2026-12-31T18:19:02",
       "primeira_vez_em": "2026-12-05T18:59:50"
     },
     "71654377b08ad95c": {
@@ -3449,7 +3250,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:43",
+      "coletado_em": "2026-12-31T18:19:20",
       "primeira_vez_em": "2026-12-08T00:10:34"
     },
     "64007d4dcc991ffe": {
@@ -4548,7 +4349,7 @@
       "data_publicacao": "2026-12-10T19:10:40Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:30",
+      "coletado_em": "2026-12-31T18:19:04",
       "primeira_vez_em": "2026-12-12T03:51:23"
     },
     "ee4aeaadac7a2992": {
@@ -5383,7 +5184,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:32",
+      "coletado_em": "2026-12-31T18:19:08",
       "primeira_vez_em": "2026-12-16T04:53:40"
     },
     "55653e9ca5148c98": {
@@ -5671,7 +5472,7 @@
         "CBS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-30T23:02:32",
+      "coletado_em": "2026-12-31T18:19:08",
       "primeira_vez_em": "2026-12-16T20:05:37"
     },
     "a5e532eabdea461d": {
@@ -5865,7 +5666,7 @@
       "tags": [
         "API/Sistemas Gov"
       ],
-      "coletado_em": "2026-12-30T23:06:48",
+      "coletado_em": "2026-12-31T18:23:57",
       "primeira_vez_em": "2026-12-16T20:09:59"
     },
     "a48dae159f5b48d2": {
@@ -6426,7 +6227,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:04:38",
+      "coletado_em": "2026-12-31T18:21:31",
       "primeira_vez_em": "2026-12-18T16:35:24"
     },
     "73e23192a0e1aec3": {
@@ -6652,7 +6453,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:43",
+      "coletado_em": "2026-12-31T18:19:20",
       "primeira_vez_em": "2026-12-19T15:39:21"
     },
     "eb4d61fadeb2d591": {
@@ -6727,7 +6528,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-30T23:02:32",
+      "coletado_em": "2026-12-31T18:19:08",
       "primeira_vez_em": "2026-12-20T15:54:10"
     },
     "944a6b451f3913a4": {
@@ -6969,7 +6770,7 @@
       "data_publicacao": "22/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:36",
+      "coletado_em": "2026-12-31T18:19:12",
       "primeira_vez_em": "2026-12-22T17:46:41"
     },
     "5da6e3ad6d2ba470": {
@@ -6985,7 +6786,7 @@
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-30T23:02:36",
+      "coletado_em": "2026-12-31T18:19:12",
       "primeira_vez_em": "2026-12-22T17:46:41"
     },
     "29608280fb8aef9e": {
@@ -7194,7 +6995,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:04:17",
+      "coletado_em": "2026-12-31T18:21:01",
       "primeira_vez_em": "2026-12-22T17:48:39"
     },
     "01700b69c98944a8": {
@@ -7210,7 +7011,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-30T23:02:32",
+      "coletado_em": "2026-12-31T18:19:08",
       "primeira_vez_em": "2026-12-23T17:40:33"
     },
     "0d85a83f82add06f": {
@@ -7313,7 +7114,7 @@
         "Reforma Tributária",
         "IBS"
       ],
-      "coletado_em": "2026-12-30T23:02:32",
+      "coletado_em": "2026-12-31T18:19:08",
       "primeira_vez_em": "2026-12-24T17:29:39"
     },
     "97c9fc474d7baec8": {
@@ -7463,7 +7264,7 @@
       "tags": [
         "Reforma Tributária"
       ],
-      "coletado_em": "2026-12-30T23:02:36",
+      "coletado_em": "2026-12-31T18:19:12",
       "primeira_vez_em": "2026-12-25T17:26:27"
     },
     "13c0034929c55f06": {
@@ -7637,7 +7438,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:43",
+      "coletado_em": "2026-12-31T18:19:20",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     "f66ea29297d9d2a8": {
@@ -7655,7 +7456,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:43",
+      "coletado_em": "2026-12-31T18:19:20",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     "87bf6a0a2736ef1e": {
@@ -7672,7 +7473,7 @@
         "NFe",
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:43",
+      "coletado_em": "2026-12-31T18:19:20",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     "a791622fa71c2827": {
@@ -7688,7 +7489,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:43",
+      "coletado_em": "2026-12-31T18:19:20",
       "primeira_vez_em": "2026-12-25T17:26:35"
     },
     "e208608e0036b55c": {
@@ -7704,7 +7505,7 @@
       "tags": [
         "NT (Nota Técnica)"
       ],
-      "coletado_em": "2026-12-30T23:02:44",
+      "coletado_em": "2026-12-31T18:19:23",
       "primeira_vez_em": "2026-12-25T17:26:37"
     },
     "a572ce6427728b25": {
@@ -7721,7 +7522,7 @@
         "NT (Nota Técnica)",
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-30T23:02:48",
+      "coletado_em": "2026-12-31T18:19:28",
       "primeira_vez_em": "2026-12-25T17:26:42"
     },
     "7ed3f8b8041b5a0e": {
@@ -7780,7 +7581,7 @@
       "data_publicacao": "28/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:36",
+      "coletado_em": "2026-12-31T18:19:12",
       "primeira_vez_em": "2026-12-28T21:15:39"
     },
     "85bcd88053d7467c": {
@@ -8049,7 +7850,7 @@
         "Simples Nacional",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-30T23:04:17",
+      "coletado_em": "2026-12-31T18:21:01",
       "primeira_vez_em": "2026-12-28T21:17:16"
     },
     "2354ab2cb4eeb089": {
@@ -8281,7 +8082,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-30T23:02:32",
+      "coletado_em": "2026-12-31T18:19:08",
       "primeira_vez_em": "2026-12-30T23:02:32"
     },
     "195f3605222505d6": {
@@ -8297,7 +8098,7 @@
       "tags": [
         "IBS"
       ],
-      "coletado_em": "2026-12-30T23:02:32",
+      "coletado_em": "2026-12-31T18:19:08",
       "primeira_vez_em": "2026-12-30T23:02:32"
     },
     "ac6eb5fbfbbc8cab": {
@@ -8311,7 +8112,7 @@
       "data_publicacao": "30/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:36",
+      "coletado_em": "2026-12-31T18:19:12",
       "primeira_vez_em": "2026-12-30T23:02:36"
     },
     "35ef52ac5811f94c": {
@@ -8325,7 +8126,7 @@
       "data_publicacao": "30/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:37",
+      "coletado_em": "2026-12-31T18:19:13",
       "primeira_vez_em": "2026-12-30T23:02:37"
     },
     "5d4fe6578d34e522": {
@@ -8339,7 +8140,7 @@
       "data_publicacao": "30/12/2026",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:37",
+      "coletado_em": "2026-12-31T18:19:13",
       "primeira_vez_em": "2026-12-30T23:02:37"
     },
     "7b94b7e5119a5642": {
@@ -8355,7 +8156,7 @@
       "tags": [
         "Simples Nacional"
       ],
-      "coletado_em": "2026-12-30T23:02:37",
+      "coletado_em": "2026-12-31T18:19:13",
       "primeira_vez_em": "2026-12-30T23:02:37"
     },
     "399cd4f75a4bbea1": {
@@ -8434,7 +8235,7 @@
         "PIS/COFINS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-30T23:02:41",
+      "coletado_em": "2026-12-31T18:19:17",
       "primeira_vez_em": "2026-12-30T23:02:41"
     },
     "af015bbc0e78412c": {
@@ -8448,7 +8249,7 @@
       "data_publicacao": "2026-12-30T19:20:20Z",
       "impacto": "alto",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:41",
+      "coletado_em": "2026-12-31T18:19:17",
       "primeira_vez_em": "2026-12-30T23:02:41"
     },
     "0cc0b32d1cfef5c7": {
@@ -8462,7 +8263,7 @@
       "data_publicacao": "2026-12-30T18:39:37Z",
       "impacto": "alto",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:41",
+      "coletado_em": "2026-12-31T18:19:17",
       "primeira_vez_em": "2026-12-30T23:02:41"
     },
     "a3f7ee254e8cf2d5": {
@@ -8476,7 +8277,7 @@
       "data_publicacao": "2026-12-30T17:59:32Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:41",
+      "coletado_em": "2026-12-31T18:19:17",
       "primeira_vez_em": "2026-12-30T23:02:41"
     },
     "b8b616a7c194e4d6": {
@@ -8492,7 +8293,7 @@
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-30T23:02:41",
+      "coletado_em": "2026-12-31T18:19:17",
       "primeira_vez_em": "2026-12-30T23:02:41"
     },
     "88d5a2dbb8e6c1ac": {
@@ -8506,7 +8307,7 @@
       "data_publicacao": "2026-12-30T13:13:35Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:41",
+      "coletado_em": "2026-12-31T18:19:17",
       "primeira_vez_em": "2026-12-30T23:02:41"
     },
     "a7e4a91c2c2faa80": {
@@ -8522,7 +8323,7 @@
       "tags": [
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-30T23:02:41",
+      "coletado_em": "2026-12-31T18:19:17",
       "primeira_vez_em": "2026-12-30T23:02:41"
     },
     "3f86e5b3b326a2ba": {
@@ -8536,7 +8337,7 @@
       "data_publicacao": "2026-12-30T12:06:55Z",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:02:41",
+      "coletado_em": "2026-12-31T18:19:17",
       "primeira_vez_em": "2026-12-30T23:02:41"
     },
     "5e4d51e7beb7f97e": {
@@ -8640,7 +8441,7 @@
       "data_publicacao": "",
       "impacto": "médio",
       "tags": [],
-      "coletado_em": "2026-12-30T23:04:17",
+      "coletado_em": "2026-12-31T18:21:01",
       "primeira_vez_em": "2026-12-30T23:04:17"
     },
     "b9aa87c79efe1d09": {
@@ -8657,8 +8458,198 @@
         "ICMS",
         "Prazo/Obrigação"
       ],
-      "coletado_em": "2026-12-30T23:04:38",
+      "coletado_em": "2026-12-31T18:21:31",
       "primeira_vez_em": "2026-12-30T23:04:38"
+    },
+    "d4d06cd3e89a21c8": {
+      "id": "d4d06cd3e89a21c8",
+      "titulo": "Produção (beta) recebe os eventos transacionais em 01/01, e documentação técnica chega à versão 1.4.1",
+      "resumo": "Produção (beta) recebe os eventos transacionais em 01/01, e documentação técnica chega à versão 1.4.1",
+      "link": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:19:08",
+      "primeira_vez_em": "2026-12-31T18:19:08"
+    },
+    "c82c2e138cd42b6f": {
+      "id": "c82c2e138cd42b6f",
+      "titulo": "Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país com a chegada da Reforma",
+      "resumo": "Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país com a chegada da Reforma",
+      "link": "https://www.cgibs.gov.br/brasil-instala-comite-que-vai-unificar-a-interpretacao-dos-novos-tributos-em-todo-o-pais-na-reforma",
+      "fonte": "CGIBS - Comitê Gestor do IBS",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:19:08",
+      "primeira_vez_em": "2026-12-31T18:19:08"
+    },
+    "8146f8a6f60d9567": {
+      "id": "8146f8a6f60d9567",
+      "titulo": "PGFN abre consulta pública para ouvir cidadãos sobre Cadastro Positivo Fiscal",
+      "resumo": "Certificação Regularize+ será criada para reconhecer bons pagadores e conceder benefícios fiscais",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-abre-consulta-publica-para-ouvir-cidadaos-sobre-cadastro-positivo-fiscal",
+      "fonte": "PGFN",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "31/12/2026",
+      "impacto": "baixo",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:19:12",
+      "primeira_vez_em": "2026-12-31T18:19:12"
+    },
+    "1fc27993026a0709": {
+      "id": "1fc27993026a0709",
+      "titulo": "Reforma Tributária instala comitê para unificar a interpretação dos novos tributos",
+      "resumo": "Nova instância reúne Receita Federal a as administrações tributárias dos estados e dos municípios para garantir regras mais claras e uniformes, ampliar a segurança jurídica e prevenir conflitos tributários",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-instala-comite-para-unificar-a-interpretacao-dos-novos-tributos",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "31/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária"
+      ],
+      "coletado_em": "2026-12-31T18:19:13",
+      "primeira_vez_em": "2026-12-31T18:19:13"
+    },
+    "8205b49e69fb7b99": {
+      "id": "8205b49e69fb7b99",
+      "titulo": "Receita Federal divulga novo Perguntas e Respostas sobre a Reforma Tributária",
+      "resumo": "Material esclarece dúvidas sobre a transição para a CBS, aproveitamento de créditos tributários, Simples Nacional e outros temas relevantes para empresas e profissionais da contabilidade",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "31/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária",
+        "CBS",
+        "Simples Nacional"
+      ],
+      "coletado_em": "2026-12-31T18:19:13",
+      "primeira_vez_em": "2026-12-31T18:19:13"
+    },
+    "021af5c2dd701983": {
+      "id": "021af5c2dd701983",
+      "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+      "resumo": "Iniciativa reúne tecnologia, conhecimento técnico e colaboração institucional para esclarecer dúvidas dos profissionais da contabilidade sobre as novas regras tributárias",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "31/12/2026",
+      "impacto": "alto",
+      "tags": [
+        "Reforma Tributária"
+      ],
+      "coletado_em": "2026-12-31T18:19:13",
+      "primeira_vez_em": "2026-12-31T18:19:13"
+    },
+    "16c07afe8259469b": {
+      "id": "16c07afe8259469b",
+      "titulo": "Desoneração da gasolina será prorrogada até 31 de janeiro, com novo valor",
+      "resumo": "Desconto nos tributos federais passa a ser R$ 0,79 por litro; etanol segue com desoneração total",
+      "link": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/desoneracao-da-gasolina-sera-prorrogada-ate-31-de-janeiro-com-novo-valor",
+      "fonte": "Ministério da Fazenda",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "31/12/2026",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:19:13",
+      "primeira_vez_em": "2026-12-31T18:19:13"
+    },
+    "2c62e8efce0427bc": {
+      "id": "2c62e8efce0427bc",
+      "titulo": "Vai empreender em 2027? Saiba quanto reservar para começar",
+      "resumo": "Novos empresários precisam prever despesas operacionais, capital de giro e recursos para enfrentar os primeiros meses",
+      "link": "https://jornalcontabil.com.br/noticia/vai-empreender-em-2027-saiba-quanto-reservar-para-comecar/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 31 Dec 2026 16:58:59 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:19:36",
+      "primeira_vez_em": "2026-12-31T18:19:36"
+    },
+    "e36ff55c6489056b": {
+      "id": "e36ff55c6489056b",
+      "titulo": "Mega da Virada: o que fazer com R$ 1 bi e quanto o prêmio pode render",
+      "resumo": "Um único prêmio pode transformar o ganhador em proprietário de imóveis, empresas e investimentos capazes de gerar milhões de reais por mês",
+      "link": "https://jornalcontabil.com.br/noticia/mega-da-virada-o-que-fazer-com-r-1-bi-e-quanto-o-premio-pode-render/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 31 Dec 2026 16:46:20 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:19:36",
+      "primeira_vez_em": "2026-12-31T18:19:36"
+    },
+    "03bd8c7c55f45cf1": {
+      "id": "03bd8c7c55f45cf1",
+      "titulo": "Crédito pessoal: como acessar quando você precisa",
+      "resumo": "Quando surge uma emergência ou uma oportunidade que exige recursos financeiros imediatos, saber como aumentar o score de crédito para conseguir empréstimo pode fazer toda a diferença na aprovação e nas condições oferecidas pelas instituições financeiras. O crédito pessoal representa uma alternativa versátil para quem precisa de dinheiro rápido, seja para resolver imprevistos médicos, reformar […]",
+      "link": "https://jornalcontabil.com.br/noticia/credito-pessoal-como-acessar-quando-voce-precisa/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 31 Dec 2026 16:38:52 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:19:36",
+      "primeira_vez_em": "2026-12-31T18:19:36"
+    },
+    "ff79af693d9d4225": {
+      "id": "ff79af693d9d4225",
+      "titulo": "Empréstimo pessoal: como simular e escolher a melhor taxa",
+      "resumo": "Quando surge uma necessidade financeira inesperada ou você planeja realizar um projeto importante, o empréstimo pessoal pode ser uma solução prática e acessível. Antes de contratar qualquer crédito, é fundamental simular as condições oferecidas por diferentes instituições e comparar as taxas disponíveis no mercado. Assim como você pode aprender como solicitar o cartão de crédito […]",
+      "link": "https://jornalcontabil.com.br/noticia/emprestimo-pessoal-como-simular-e-escolher-a-melhor-taxa/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 31 Dec 2026 16:33:30 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:19:36",
+      "primeira_vez_em": "2026-12-31T18:19:36"
+    },
+    "de394443be7d840d": {
+      "id": "de394443be7d840d",
+      "titulo": "Conta digital: como abrir a sua em poucos minutos",
+      "resumo": "Abrir uma conta digital é uma das formas mais práticas e rápidas de começar a organizar sua vida financeira sem sair de casa. Esse tipo de conta oferece acesso a diversos serviços bancários pelo celular ou computador, com a vantagem de poder ser criada em minutos, sem burocracia e sem necessidade de ir até uma […]",
+      "link": "https://jornalcontabil.com.br/noticia/conta-digital-como-abrir-a-sua-em-poucos-minutos/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 31 Dec 2026 16:27:05 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:19:36",
+      "primeira_vez_em": "2026-12-31T18:19:36"
+    },
+    "26f6360093350149": {
+      "id": "26f6360093350149",
+      "titulo": "Por que uma alta em Wall Street pode render pouco para o investidor brasileiro",
+      "resumo": "Por décadas, a cotação do dólar ocupou um espaço privilegiado nos telejornais brasileiros. Em períodos de instabilidade econômica, a moeda americana servia de referência para empresários que precisavam importar equipamentos, famílias com viagens programadas e consumidores interessados no preço dos eletrônicos. Com a expansão das alternativas de investimento internacional, a mesma cotação passou a aparecer […]",
+      "link": "https://jornalcontabil.com.br/noticia/por-que-uma-alta-em-wall-street-pode-render-pouco-para-o-investidor-brasileiro/",
+      "fonte": "Jornal Contábil",
+      "esfera": "federal",
+      "uf": "",
+      "data_publicacao": "Thu, 31 Dec 2026 02:45:47 +0000",
+      "impacto": "médio",
+      "tags": [],
+      "coletado_em": "2026-12-31T18:19:36",
+      "primeira_vez_em": "2026-12-31T18:19:36"
     }
   }
 }
